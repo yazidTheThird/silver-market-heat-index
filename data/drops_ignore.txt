@@ -882,6 +882,10 @@ https://www.boldpreciousmetals.com/product/9253/2026-1-oz-perth-wonders-of-austr
 https://www.boldpreciousmetals.com/product/9254/2026-1-oz-perth-wonders-of-australia-outback-platinum-coin
 https://www.boldpreciousmetals.com/product/9255/2026-1-oz-australian-koala-silver-coin
 https://www.boldpreciousmetals.com/product/9256/2026-1-kilo-australian-koala-silver-coin
+https://www.boldpreciousmetals.com/product/9258/1-10-oz-bull-and-bear-silver-round-gsm
+https://www.boldpreciousmetals.com/product/9259/1-2-oz-bull-and-bear-silver-round-gsm
+https://www.boldpreciousmetals.com/product/9260/1-4-oz-bull-and-bear-silver-round-gsm
+https://www.boldpreciousmetals.com/product/9262/100-gm-100-x-1gm-scottsdale-prepper-gold-bar
 https://www.boldpreciousmetals.com/product/9276/2025-1-oz-south-africa-krugerrand-silver-coin-impaired
 https://www.boldpreciousmetals.com/product/9301/1-oz-australian-kangaroo-platinum-coin-bu-random-date
 https://www.boldpreciousmetals.com/product/9303/100-gram-random-secondary-market-silver-bar
@@ -1261,6 +1265,7 @@ https://www.chards.co.uk/2017-gold-kangaroo-nugget-half-ounce-bullion-coin/782
 https://www.chards.co.uk/2017-gold-kangaroo-nugget-one-ounce-bullion-coin/783
 https://www.chards.co.uk/2017-gold-kangaroo-nugget-quarter-ounce-bullion-coin/781
 https://www.chards.co.uk/2017-gold-kangaroo-nugget-tenth-ounce-bullion-coin/780
+https://www.chards.co.uk/2017-gold-sovereign-elizabeth-ii-unc/845
 https://www.chards.co.uk/2017-silver-koala-one-kg-bullion-coin/773
 https://www.chards.co.uk/2017-silver-koala-one-ounce-bullion-coin/772
 https://www.chards.co.uk/2017-silver-kookaburra-one-kg-bullion-coin/769
@@ -2204,6 +2209,7 @@ https://www.mdm.de/1oz-silbermuenze-2026-martial-eagle
 https://www.mdm.de/1oz-silbermuenze-gluecks-kleeblatt
 https://www.mdm.de/1oz-silbermuenze-kanada-2026-triple-maple
 https://www.mdm.de/1oz-silbermuenze-ounce-of-luck
+https://www.mdm.de/1oz-silver-eagle-muenze-usa-stempelglanz
 https://www.mdm.de/2-1-2-euro-belgien-2021-messing-bierkultur
 https://www.mdm.de/2-dm-ahren-komplett
 https://www.mdm.de/2-euro-2021-belgien-bleu
@@ -2287,6 +2293,7 @@ https://www.mdm.de/2-euro-gedenkmuenze-portugal-2024-olympische-spiele
 https://www.mdm.de/2-euro-gedenkmuenze-san-marino-2023-kupfer-nickel-perugino-1-1
 https://www.mdm.de/2-euro-gedenkmuenze-san-marino-2023-kupfer-nickel-signorelli-1-1
 https://www.mdm.de/2-euro-gedenkmuenze-spanien-2019-altstadt-avila
+https://www.mdm.de/2-euro-gedenkmuenze-spanien-2022-500-jahre-weltumsegelung
 https://www.mdm.de/2-euro-gedenkmuenze-vatikan-2023-kupfer-nickel-alessandro-manzoni-1-1
 https://www.mdm.de/2-euro-gedenkmuenzen-30j-mauerfall
 https://www.mdm.de/2-euro-gedenkmuenzen-bundesrat
@@ -2356,6 +2363,7 @@ https://www.mdm.de/2-euro-luxemburg-erbgrossherzog-guillaume-2006
 https://www.mdm.de/2-euro-luxemburg-grossherzog-henri-2004
 https://www.mdm.de/2-euro-luxemburg-henri-adolphe-2005
 https://www.mdm.de/2-euro-luxemburg-jahrestag-thronbesteigung-2015
+https://www.mdm.de/2-euro-luxemburg-jean-2021
 https://www.mdm.de/2-euro-malta-2009-10-jahre-waehrungsunion
 https://www.mdm.de/2-euro-malta-2011-wahl-volksvertreter
 https://www.mdm.de/2-euro-malta-2012-10-jahre-euro
@@ -2563,6 +2571,7 @@ https://www.mdm.de/20-euro-muenze-fussball-europameisterschaft-2020-gruppe
 https://www.mdm.de/20-euro-silber-gedenkmuenze-2016-ernst-litfass
 https://www.mdm.de/20-euro-silber-gedenkmuenze-2017-grimms-maerchen-bremer-stadtmusikanten
 https://www.mdm.de/20-euro-silber-gedenkmuenze-2021-50-jahre-die-sendung-mit-der-maus-st
+https://www.mdm.de/20-euro-silber-gedenkmuenze-2022-grimms-maerchen-rumpelstilzchen-pp
 https://www.mdm.de/20-euro-silber-gedenkmuenze-2024-grundgesetz-st-pp
 https://www.mdm.de/20-euro-silber-gedenkmuenze-2024-kaestner-st-pp
 https://www.mdm.de/20-euro-silber-gedenkmuenze-2024-kant-st-pp
@@ -2600,6 +2609,7 @@ https://www.mdm.de/2010-10-euro-silber-gedenkmunze-200-geburtstag-robert-schuman
 https://www.mdm.de/2010-offizielle-10-euro-silber-gedenkmunze-100-geburtstag-konrad-zuse
 https://www.mdm.de/2011-10-euro-gedenkmuenze-frauenfussball-wm-5443
 https://www.mdm.de/2019-stahl-tresor-kavent-muenz-zubehoer
+https://www.mdm.de/2022-20-225j-droste-pp
 https://www.mdm.de/2023-nfl-game-coin-frankfurt-games-miami-dolphins-vs-kansas-city-chiefs
 https://www.mdm.de/2023-silber-jubilaeumsausgabe-40-jahre-tabaluga
 https://www.mdm.de/2023-silber-maus-und-elefant
@@ -2626,6 +2636,7 @@ https://www.mdm.de/25-schilling-goldmuenze-oesterreich
 https://www.mdm.de/25er-pack-27mm-kapseln-leuchtturm
 https://www.mdm.de/2euro-2026-irland-50-jahre-u2
 https://www.mdm.de/2euro-belgien-2026-staatsbahnen
+https://www.mdm.de/2euro-estland-2022-literatur-gesellschaft
 https://www.mdm.de/2euro-finnland-2025-100j-leichtathletikspiele
 https://www.mdm.de/2euro-frankreich-2025-notre-dame
 https://www.mdm.de/2euro-gedenkmuenze-frankreich-30jahre-mauerfall
@@ -2857,6 +2868,7 @@ https://www.mdm.de/bund-5-dm-fichte-vz-st-1990
 https://www.mdm.de/bund-5-dm-markgraf-von-baden
 https://www.mdm.de/bund-5-dm-schiller
 https://www.mdm.de/bund-7-geisslein-20-euro-2020-pp
+https://www.mdm.de/bund-kursmuenzenserie-2022-adfgj-st
 https://www.mdm.de/bund-kursmuenzenserie-2023-adfgj-st-und-pp-1
 https://www.mdm.de/bund-schloesser-in-bruehl-100-euro-2018
 https://www.mdm.de/bundesbarren-gold-sparplan-monatlich-3-1
@@ -2983,10 +2995,12 @@ https://www.mdm.de/die-neuen-deutschen-20-euro-silber-gedenkmuenzen-2018
 https://www.mdm.de/die-offizielle-2-euro-gedenkmuenze-marianne-eiffelturm-zu-paris-2024
 https://www.mdm.de/die-offizielle-deutsche-100-euro-gold-muenze-faust-2023
 https://www.mdm.de/die-offizielle-deutsche-100-euro-goldmuenze-2022-freiheit
+https://www.mdm.de/die-offizielle-deutsche-20-euro-goldmuenze-kegelrobbe-2022
 https://www.mdm.de/die-offizielle-deutsche-50-euro-goldmuenze-deutschland-2024-mobilitaet
 https://www.mdm.de/die-offizielle-deutsche-50-euro-goldmuenze-orchesterhorn-2020
 https://www.mdm.de/die-offiziellen-deutschen-20-euro-silber-gedenkmuenzen-mit-farbveredelung-gruppe
 https://www.mdm.de/die-offiziellen-deutschen-silber-neuheiten-in-polierte-platte-alle-kommenden-ausgaben
+https://www.mdm.de/die-perfekte-geld-anlage-tafelbarren-gold-depot-5-x-1-g
 https://www.mdm.de/die-schlacht-zur-rettung-europas-1687
 https://www.mdm.de/digitale-muenzwaagen-libra
 https://www.mdm.de/doppelgulden-koenig-ludwig-i-von-bayern
@@ -3052,6 +3066,7 @@ https://www.mdm.de/feingold-barren-geburtstag
 https://www.mdm.de/feingold-barren-zur-hochzeit
 https://www.mdm.de/feingoldbarren-1175-jahre-essen-helmut-rahn
 https://www.mdm.de/feingoldbarren-1175-jahre-essen-ruhrpott-barren
+https://www.mdm.de/feingoldbarren-40-jahre-ddr
 https://www.mdm.de/feingoldbarren-abschied-dmark
 https://www.mdm.de/feingoldbarren-hochzeit-geburt-weihnachten-glueck
 https://www.mdm.de/feingoldbarren-reserva-helvetia
@@ -3272,8 +3287,11 @@ https://www.mdm.de/grossbritannien-2027-jahr-des-schafes
 https://www.mdm.de/grossbritannien-2027-sovereign-silber-gold
 https://www.mdm.de/grossbritannien-3-pence-1911-1920-georg-v
 https://www.mdm.de/grossbritannien-gedenkmuenze-spice-girls
+https://www.mdm.de/grossbritannien-shilling-1838-1872-queen-victoria
 https://www.mdm.de/grossbritannien-victoria-penny
+https://www.mdm.de/hall-of-fame-sporttaler-30mm-ag333
 https://www.mdm.de/hamburg-historische-silbermuenze
+https://www.mdm.de/harry-potter-gedenkmuenzen-vier-hauswappen
 https://www.mdm.de/herr-der-ringe-goldmuenze-anduril
 https://www.mdm.de/herr-der-ringe-goldmuenze-blatt-von-lorien
 https://www.mdm.de/herr-der-ringe-goldmuenze-flagge-von-rohan
@@ -3342,6 +3360,7 @@ https://www.mdm.de/kursmuenzensatz-baby-2027-oesterreich
 https://www.mdm.de/kursmuenzensatz-deutsches-kaiserreich-wilhelm-2
 https://www.mdm.de/kursmuenzensets-deutschland-2024-1-1
 https://www.mdm.de/kursmuenzensets-deutschland-2025
+https://www.mdm.de/led-kassette-5x10-euro
 https://www.mdm.de/led-taschenlupe-pocket
 https://www.mdm.de/leucht-vista-album-2-euro-muenzen-brd
 https://www.mdm.de/leuchtturm-doppeltes-munztaschenalbum
@@ -3748,6 +3767,7 @@ https://www.mdm.de/spanien-2025-2-euro-salamanca-altstadt
 https://www.mdm.de/spanien-2euro-muenze-mudejar-architektur
 https://www.mdm.de/spanien-4-muenzen-aus-4-epochen
 https://www.mdm.de/spanien-5p-1888-1892-alfonso-xiii-baby
+https://www.mdm.de/sparplan-silber-bausteine-1
 https://www.mdm.de/spice-girls-muenzen-grossbritannien2026
 https://www.mdm.de/star-wars-barren-battle-of-hoth
 https://www.mdm.de/star-wars-barren-darth-vader-fe-vs
@@ -3831,6 +3851,7 @@ https://www.perthmint.com/shop/bullion/bullion-coins/Australian-Kangaroo-2025-1-
 https://www.perthmint.com/shop/bullion/bullion-coins/Australian-Kangaroo-2025-1-2oz-Gold-Bullion-Coin-en.aspx
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-brumby-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-brumby-2026-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2026-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2026-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2026-1-2oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2026-1oz-silver-bullion-coins-in-tube/
@@ -3842,11 +3863,13 @@ https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2027-1o
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2027-1oz-platinum-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2027-1oz-silver-bullion-coin-in-tube/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2027-1oz-silver-individual-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-koala-2026-1-kilo-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-koala-2026-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kookaburra-2026-1-10oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kookaburra-2026-1-10oz-platinum-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-swan-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-wedge-tailed-eagle-2026-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/chinese-myths-and-legends-double-phoenix-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/chinese-myths-and-legends-dragon-and-horse-2026-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/dragon-2026-1oz-gold-rectangular-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/dragon-2026-1oz-silver-rectangular-bullion-coins-in-tube/
