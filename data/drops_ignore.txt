@@ -954,6 +954,7 @@ https://www.chards.co.uk/05oz-gold-bullion-best-value-coin/743
 https://www.chards.co.uk/1-gram-gold-bullion-bar/632
 https://www.chards.co.uk/1-ounce-gold-coin-best-value-minty/490
 https://www.chards.co.uk/1-oz-krugerrand-gold-bullion-coin/558
+https://www.chards.co.uk/100g-gold-bullion-bar-best-value/840
 https://www.chards.co.uk/10g-gram-gold-bullion-bar/493
 https://www.chards.co.uk/1842-gold-full-sovereign-victoria-london-mint/11102
 https://www.chards.co.uk/1843-gold-sovereign-victoria-london-mint/10595
@@ -1081,6 +1082,7 @@ https://www.chards.co.uk/1931-gold-sovereign-george-v-south-africa/6006
 https://www.chards.co.uk/1932-gold-sovereign-george-v-south-africa/6004
 https://www.chards.co.uk/1957-gold-sovereign-elizabeth-ii/6003
 https://www.chards.co.uk/1958-gold-sovereign-elizabeth-ii/5951
+https://www.chards.co.uk/1959-gold-sovereign-elizabeth-ii/5989
 https://www.chards.co.uk/1962-gold-sovereign-elizabeth-ii/7907
 https://www.chards.co.uk/1963-gold-sovereign-elizabeth-ii/6002
 https://www.chards.co.uk/1964-gold-sovereign-elizabeth-ii/6001
@@ -2215,6 +2217,8 @@ https://www.mdm.de/2-euro-2025-100-geburtstag-theodorakis
 https://www.mdm.de/2-euro-50-jahre-elysee-vertrag
 https://www.mdm.de/2-euro-andorra-2016-25-jahre-rundfunk
 https://www.mdm.de/2-euro-andorra-2020-2-ibero-amerika-gipfel
+https://www.mdm.de/2-euro-andorra-2021-kroenung-meritxell
+https://www.mdm.de/2-euro-andorra-2021-senioren
 https://www.mdm.de/2-euro-andorra-2024-gedenkmuenze-100-jahre-skisport
 https://www.mdm.de/2-euro-andorra-2024-gedenkmuenze-uci-mountainbike-wm
 https://www.mdm.de/2-euro-belgien-2007-roemische-vertraege
@@ -2558,6 +2562,7 @@ https://www.mdm.de/20-euro-kulturhauptstadt-chemnitz
 https://www.mdm.de/20-euro-muenze-fussball-europameisterschaft-2020-gruppe
 https://www.mdm.de/20-euro-silber-gedenkmuenze-2016-ernst-litfass
 https://www.mdm.de/20-euro-silber-gedenkmuenze-2017-grimms-maerchen-bremer-stadtmusikanten
+https://www.mdm.de/20-euro-silber-gedenkmuenze-2021-50-jahre-die-sendung-mit-der-maus-st
 https://www.mdm.de/20-euro-silber-gedenkmuenze-2024-grundgesetz-st-pp
 https://www.mdm.de/20-euro-silber-gedenkmuenze-2024-kaestner-st-pp
 https://www.mdm.de/20-euro-silber-gedenkmuenze-2024-kant-st-pp
@@ -2615,6 +2620,7 @@ https://www.mdm.de/25-dollar-salomonen-2023-gold-eiffelturm-diskuswerfer
 https://www.mdm.de/25-euro-muenze-deutschland
 https://www.mdm.de/25-euro-silber-gedenkmuenze-2025-heilige-drei-koenige-st-pp
 https://www.mdm.de/25-euro-silber-gedenkmuenze-adventskranz-st-pp
+https://www.mdm.de/25-euro-silber-gedenkmuenze-weihnachten-geburt-christi
 https://www.mdm.de/25-euro-silber-gedenkmuenze-weihnachten-schwibbogen-st-pp
 https://www.mdm.de/25-schilling-goldmuenze-oesterreich
 https://www.mdm.de/25er-pack-27mm-kapseln-leuchtturm
@@ -2663,6 +2669,7 @@ https://www.mdm.de/35-euro-gedenkmuenze-2027-100-jahre-urauffuehrung-des-films-m
 https://www.mdm.de/35-euro-gedenkmuenze-2027-hermann-hesse-st-pp
 https://www.mdm.de/35-euro-gedenkmuenze-2027-int-gartenausstellung-st-pp
 https://www.mdm.de/35-euro-gedenkmuenze-2027-tamara-danz-st-pp-1
+https://www.mdm.de/3d-magnet-die-maus
 https://www.mdm.de/3d-pyramiden-gizeh-silberbarren
 https://www.mdm.de/4-euro-italien-2025-gedenkmuenze-campari
 https://www.mdm.de/4-euro-silbermuenze-italien-olympia-2026
@@ -2693,6 +2700,7 @@ https://www.mdm.de/5-euro-muenze-italien-2021-silber-ennio-morricone-1-1
 https://www.mdm.de/5-euro-muenze-italien-2023-silber-dante-alighieri
 https://www.mdm.de/5-euro-muenze-oesterreich-2026-hasentrio
 https://www.mdm.de/5-euro-muenzen-insekten-st-pp-1
+https://www.mdm.de/5-euro-serie-klimazonen-erde-komplett
 https://www.mdm.de/5-g-feingoldbarren-vier-jahreszeiten
 https://www.mdm.de/5-g-goldbarren-40-jahre-ddr
 https://www.mdm.de/5-gramm-feingoldbarren-petersdom
@@ -2716,6 +2724,7 @@ https://www.mdm.de/5-unzen-gb-silbermuenze-iron-maiden
 https://www.mdm.de/5-unzen-silbermuenze-marilyn-monroe
 https://www.mdm.de/50-cent-muenze-kanada-2023-vernickelter-stahl-queen-elizabeth
 https://www.mdm.de/50-euro-deutschland-2021-goldmuenzen-pauke
+https://www.mdm.de/50-euro-deutschland-2022-goldmuenze-konzertgitarre
 https://www.mdm.de/50-euro-deutschland-2023-2027-goldmuenze-deutsches-handwerk-ernaehrung
 https://www.mdm.de/50-euro-frankreich-2023-silber-olympia-maskottchen
 https://www.mdm.de/50-euro-gold-frankreich-tour-de-france
@@ -2802,6 +2811,7 @@ https://www.mdm.de/bayern-luitpold-2-mark-1911-j-48
 https://www.mdm.de/bayern-otto-3-mark-j-47-1908-1913
 https://www.mdm.de/bayern-taler-silber-praegung
 https://www.mdm.de/bayern-vereinstaler-maximilian-ii
+https://www.mdm.de/belg-2021-2-500-j-charles
 https://www.mdm.de/belgien-2019-2-euro-gedenkmuenze-bruegel
 https://www.mdm.de/belgien-2019-pieter-bruegel
 https://www.mdm.de/belgien-pieter-bruegel-2019
@@ -2970,7 +2980,9 @@ https://www.mdm.de/die-neue-deutsche-20-euro-gold-gedenkmuenze-heimische-voegel-
 https://www.mdm.de/die-neue-offizielle-deutsche-100-euro-goldmuenze-2021-1
 https://www.mdm.de/die-neue-offizielle-deutsche-100-euro-goldmuenze-ab-2020
 https://www.mdm.de/die-neuen-deutschen-20-euro-silber-gedenkmuenzen-2018
+https://www.mdm.de/die-offizielle-2-euro-gedenkmuenze-marianne-eiffelturm-zu-paris-2024
 https://www.mdm.de/die-offizielle-deutsche-100-euro-gold-muenze-faust-2023
+https://www.mdm.de/die-offizielle-deutsche-100-euro-goldmuenze-2022-freiheit
 https://www.mdm.de/die-offizielle-deutsche-50-euro-goldmuenze-deutschland-2024-mobilitaet
 https://www.mdm.de/die-offizielle-deutsche-50-euro-goldmuenze-orchesterhorn-2020
 https://www.mdm.de/die-offiziellen-deutschen-20-euro-silber-gedenkmuenzen-mit-farbveredelung-gruppe
@@ -2980,6 +2992,7 @@ https://www.mdm.de/digitale-muenzwaagen-libra
 https://www.mdm.de/doppelgulden-koenig-ludwig-i-von-bayern
 https://www.mdm.de/doppeltaler-frankfurt-1860-1866
 https://www.mdm.de/drachme-thrakien-apollonia-410-350-v-chr-silber-medusa
+https://www.mdm.de/dresden-zwinger-au9999-pp
 https://www.mdm.de/drittes-reich-1-reichsmark-1933-39-j-354-1
 https://www.mdm.de/drittes-reich-1-reichsmark-1936
 https://www.mdm.de/drittes-reich-1-reichsmark-1939
@@ -3111,6 +3124,7 @@ https://www.mdm.de/gedenkpraegung-gold-silber-weltmeister-basketball-2023
 https://www.mdm.de/gedenkpraegung-gold-wikinger
 https://www.mdm.de/geldstuecke-500-mark-und-200-mark
 https://www.mdm.de/germanicus-kupfer-sehr-schoen-roemisches-reich
+https://www.mdm.de/geschenkidee-glueckspfennig-echtes-gold
 https://www.mdm.de/gja2025-75-jahre-hilfe-und-einsatz-au
 https://www.mdm.de/gja2025-wildtier-alpenschneehase-au
 https://www.mdm.de/gja2026-25j-abschied-d-mark-au-17mm-evk
@@ -3289,6 +3303,7 @@ https://www.mdm.de/jahrgangssatz-der-deutschen-silber-gedenkmuenzen-2021-in-stem
 https://www.mdm.de/jahrgangssatz-der-deutschen-silber-gedenkmuenzen-2024
 https://www.mdm.de/japan-meji-2-bu-1868-69-fb-21-allg-exp
 https://www.mdm.de/japan-silbermuenze-shu
+https://www.mdm.de/japan-strahlensonne-50-sen-1906-12-km-31
 https://www.mdm.de/jubilaeumsbarren-gold-trabant-35-jahre-fall-der-mauer-1-1
 https://www.mdm.de/judaea-koenig-herodes-prutah-40-4v-chr
 https://www.mdm.de/kaiser-goetter-und-legionen-fuenf-echte-roemische-muenzen
@@ -3347,6 +3362,7 @@ https://www.mdm.de/lt-ultra-perfekt-kapseln-38-7-mm-10er
 https://www.mdm.de/lt-ultra-perfekt-kapseln-40-6-mm-10er
 https://www.mdm.de/lt-volterra-etui-fuer-silberbarren
 https://www.mdm.de/lt-volterra-muenzetui-fuer-1-slab
+https://www.mdm.de/lt-volterra-uno-praegende-frauen
 https://www.mdm.de/luxemburg-2020-2-euro-prinz-henri-200-geburtstag
 https://www.mdm.de/madonnentaler-1787-1799-silber-kurfuerst-karl-theodor-bayern
 https://www.mdm.de/magnet-himmelsscheibe-von-nebra
@@ -3359,13 +3375,18 @@ https://www.mdm.de/marcus-aurelius
 https://www.mdm.de/massive-goldpraegungen-zu-goldmark-und-semperoper
 https://www.mdm.de/mdm-diamanten
 https://www.mdm.de/mdm-diamanten-farbe-d
+https://www.mdm.de/mdm-diamanten-farbe-d-1
+https://www.mdm.de/mdm-diamanten-farbe-e-1-1
 https://www.mdm.de/mdm-diamanten-farbe-g
+https://www.mdm.de/mdm-diamanten-farbe-g-1
 https://www.mdm.de/mdm-feingold-geschenkbarren-alles-gute-geschenkverpackung
 https://www.mdm.de/mdm-feinsilber-geschenkbarren-alles-gute-gluecksmotiv
 https://www.mdm.de/mdm-frei-haus
+https://www.mdm.de/mdm-goldbarren-20g-in-kapsel
 https://www.mdm.de/mdm-kleinbrillanten
 https://www.mdm.de/mehlhausen-handbuch-zur-munzpflege
 https://www.mdm.de/meissner-groschen-silbermuenze-mittelalter
+https://www.mdm.de/micky-in-deutschland
 https://www.mdm.de/milder-muenzreiniger
 https://www.mdm.de/mini-muenzkoffer
 https://www.mdm.de/monaco-2017-2-euro-200-jahre-fuerstliche-karabinierskompanie
@@ -3374,6 +3395,7 @@ https://www.mdm.de/monaco-2025-gedenkmuenze-carlades
 https://www.mdm.de/mongolische-feingoldmuenze-jahr-des-pferdes
 https://www.mdm.de/monkey-money-8-muenzen-und-8-briefmarken
 https://www.mdm.de/muenchen-meine-isarperle-1
+https://www.mdm.de/muenz-etui-nobile-fuer-einen-goldbarren-im-hochformat
 https://www.mdm.de/muenz-etuis-silbermuenzen
 https://www.mdm.de/muenzalbum-2-euro-muenzen-vista
 https://www.mdm.de/muenzalbum-presso-2-euro
@@ -3560,6 +3582,7 @@ https://www.mdm.de/roemisches-reich-maximinus-i-sesterz
 https://www.mdm.de/roemisches-reich-muenze-hadrian-as
 https://www.mdm.de/romisches-kaiserreich-konstantin-der-grosse
 https://www.mdm.de/royal-tudor-beasts-muenzen-greyhound
+https://www.mdm.de/russland-1rubel-1895-1915-nikolaus-ii
 https://www.mdm.de/russland-rubel-katharina-die-2-silbermuenze-1762-1796
 https://www.mdm.de/sachsen-2-mark-1909
 https://www.mdm.de/sachsen-albert-10-mark-j-263
@@ -3724,6 +3747,7 @@ https://www.mdm.de/spanien-2021-2-euro-muenze-altstadt-von-toledo
 https://www.mdm.de/spanien-2025-2-euro-salamanca-altstadt
 https://www.mdm.de/spanien-2euro-muenze-mudejar-architektur
 https://www.mdm.de/spanien-4-muenzen-aus-4-epochen
+https://www.mdm.de/spanien-5p-1888-1892-alfonso-xiii-baby
 https://www.mdm.de/spice-girls-muenzen-grossbritannien2026
 https://www.mdm.de/star-wars-barren-battle-of-hoth
 https://www.mdm.de/star-wars-barren-darth-vader-fe-vs
@@ -3767,6 +3791,7 @@ https://www.mdm.de/vatikan-2017-2-1950-jahre-martyrium-st
 https://www.mdm.de/vatikan-2017-2-euro-100-jahre-der-erscheinungen-von-fatima
 https://www.mdm.de/vatikan-2019-gruendung-vatikanstadt-2euro
 https://www.mdm.de/vatikan-2020-2-euro-johannes-paul-ii-100-jahre
+https://www.mdm.de/vatikan-2021-2euro-dante-alighieri
 https://www.mdm.de/vatikan-sixtinische-kapelle-2019-kupfer-nickel-stempelglanz-euro
 https://www.mdm.de/velours-muenzbeutel-schwarz-blau-1-1
 https://www.mdm.de/vergoldete-3-unzen-silbermuenze-wm2026
