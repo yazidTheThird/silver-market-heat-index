@@ -493,6 +493,7 @@ https://thecoinshop.com.au/product/centenary-of-powered-flight-2010-pnc-1-coin/
 https://thecoinshop.com.au/product/legendary-warriors-julius-caesar-1oz-999-silver-229-95/
 https://thecoinshop.com.au/product/silver-legendary-warrior-leonidas-round-1oz-229-95/
 https://thecoinshop.com.au/product/wessex-mint-1-gram-silver-bar/
+https://www.apmex.com/product/337015/2027-canada-500-coin-silver-maple-leaf-monster-box-sealed
 https://www.boldpreciousmetals.com/product/1066/silver-5-oz-lincoln-wheat-cent-round
 https://www.boldpreciousmetals.com/product/1369/gold-bar-credit-suisse-20-gram
 https://www.boldpreciousmetals.com/product/1396/gold-bar-our-choice-5-oz
@@ -888,7 +889,15 @@ https://www.boldpreciousmetals.com/product/9259/1-2-oz-bull-and-bear-silver-roun
 https://www.boldpreciousmetals.com/product/9260/1-4-oz-bull-and-bear-silver-round-gsm
 https://www.boldpreciousmetals.com/product/9261/1-oz-british-britannia-platinum-coin-bu-random-date
 https://www.boldpreciousmetals.com/product/9262/100-gm-100-x-1gm-scottsdale-prepper-gold-bar
+https://www.boldpreciousmetals.com/product/9272/silver-austrian-philharmonic-random-date-1-oz-impaired
 https://www.boldpreciousmetals.com/product/9276/2025-1-oz-south-africa-krugerrand-silver-coin-impaired
+https://www.boldpreciousmetals.com/product/9277/1-oz-perth-kangaroo-silver-coin-random-impaired
+https://www.boldpreciousmetals.com/product/9278/2-oz-texas-silver-round-gsm-impaired
+https://www.boldpreciousmetals.com/product/9279/5-oz-buffalo-copper-round-golden-state-mint-impaired
+https://www.boldpreciousmetals.com/product/9282/silver-1-oz-engelhard-prospector-round-impaired
+https://www.boldpreciousmetals.com/product/9283/2024-10-oz-british-tudor-beasts-dragon-silver-coin-impaired
+https://www.boldpreciousmetals.com/product/9284/20-oz-scottsdale-imperium-collection-xx-silver-bar-impaired
+https://www.boldpreciousmetals.com/product/9285/1-oz-christmas-barn-holiday-wishes-silver-round-impaired
 https://www.boldpreciousmetals.com/product/9288/1-oz-american-silver-eagle-bu-random-type-1-impaired
 https://www.boldpreciousmetals.com/product/9301/1-oz-australian-kangaroo-platinum-coin-bu-random-date
 https://www.boldpreciousmetals.com/product/9303/100-gram-random-secondary-market-silver-bar
@@ -1177,18 +1186,22 @@ https://www.chards.co.uk/2004-silver-britannia-one-ounce-bullion-coin/739
 https://www.chards.co.uk/2004-silver-eagle-one-ounce-bullion-coin/716
 https://www.chards.co.uk/2005-gold-sovereign-elizabeth-ii-unc/614
 https://www.chards.co.uk/2005-silver-eagle-one-ounce-bullion-coin/718
+https://www.chards.co.uk/2006-gold-half-sovereign-elizabeth-ii-unc/860
 https://www.chards.co.uk/2006-gold-sovereign-elizabeth-ii-unc/788
 https://www.chards.co.uk/2006-silver-eagle-one-ounce-bullion-coin/717
 https://www.chards.co.uk/2006-silver-maple-one-ounce-bullion-coin/752
+https://www.chards.co.uk/2007-gold-half-sovereign-elizabeth-ii-unc/858
 https://www.chards.co.uk/2007-gold-sovereign-elizabeth-ii-unc/787
 https://www.chards.co.uk/2007-silver-eagle-one-ounce-bullion-coin/719
 https://www.chards.co.uk/2007-silver-maple-one-ounce-bullion-coin/751
+https://www.chards.co.uk/2008-gold-half-sovereign-elizabeth-ii-unc/854
 https://www.chards.co.uk/2008-gold-sovereign-elizabeth-ii-unc-london/313
 https://www.chards.co.uk/2008-silver-britannia-one-ounce-bullion-coin/737
 https://www.chards.co.uk/2008-silver-eagle-one-ounce-bullion-coin/723
 https://www.chards.co.uk/2008-silver-kookaburra-one-ounce-bullion-coin/536
 https://www.chards.co.uk/2008-silver-maple-1-oz-olympic-games/748
 https://www.chards.co.uk/2008-silver-philharmonic-one-ounce-bullion-coin/728
+https://www.chards.co.uk/2009-gold-half-sovereign-elizabeth-ii-unc/853
 https://www.chards.co.uk/2009-gold-sovereign-elizabeth-ii-uncirculated/786
 https://www.chards.co.uk/2009-silver-eagle-one-ounce-bullion-coin/724
 https://www.chards.co.uk/2009-silver-koala-one-ounce-bullion-coin/556
@@ -2046,6 +2059,7 @@ https://www.mdm.de/10-euro-polymer-2019
 https://www.mdm.de/10-euro-polymer-2020
 https://www.mdm.de/10-euro-polymer-2021
 https://www.mdm.de/10-euro-polymer-2022
+https://www.mdm.de/10-euro-polymer-2023
 https://www.mdm.de/10-euro-silber-gedenkmuenze-2011-automobil
 https://www.mdm.de/10-euro-silber-gedenkmuenzen-deutschland-st-2002-2010-komplett
 https://www.mdm.de/10-euro-silber-gedenkmunze-100-jahre-u-bahn
@@ -2238,6 +2252,7 @@ https://www.mdm.de/2-euro-belgien-2014-100-jahre-weltkrieg
 https://www.mdm.de/2-euro-belgien-2014-rotes-kreuz
 https://www.mdm.de/2-euro-belgien-2015-jahr-der-entwicklung
 https://www.mdm.de/2-euro-belgien-2023-cu-ni-jan-van-eyck
+https://www.mdm.de/2-euro-belgien-gedenkmuenze-2022-gesundheitswesen
 https://www.mdm.de/2-euro-belgien-wiedereroeffnung-atomium-2006
 https://www.mdm.de/2-euro-bfr-2019-malta-ta-hagrat
 https://www.mdm.de/2-euro-deutschland-2009-10-jahre-waehrungsunion
@@ -2295,10 +2310,12 @@ https://www.mdm.de/2-euro-gedenkmuenze-griechenland-2018-kostis-palamas
 https://www.mdm.de/2-euro-gedenkmuenze-irland-2019-100jahre-dail-eireann
 https://www.mdm.de/2-euro-gedenkmuenze-italien-2022-170-jahre-polizia-di-stato
 https://www.mdm.de/2-euro-gedenkmuenze-lettland-2016-vidzeme
+https://www.mdm.de/2-euro-gedenkmuenze-oesterreich-erasmus
 https://www.mdm.de/2-euro-gedenkmuenze-portugal-2016-olympische-spiele-1
 https://www.mdm.de/2-euro-gedenkmuenze-portugal-2024-olympische-spiele
 https://www.mdm.de/2-euro-gedenkmuenze-san-marino-2023-kupfer-nickel-perugino-1-1
 https://www.mdm.de/2-euro-gedenkmuenze-san-marino-2023-kupfer-nickel-signorelli-1-1
+https://www.mdm.de/2-euro-gedenkmuenze-slowakei-2022-35-jahre-erasmus-programm
 https://www.mdm.de/2-euro-gedenkmuenze-spanien-2019-altstadt-avila
 https://www.mdm.de/2-euro-gedenkmuenze-spanien-2022-500-jahre-weltumsegelung
 https://www.mdm.de/2-euro-gedenkmuenze-vatikan-2023-kupfer-nickel-alessandro-manzoni-1-1
@@ -2318,6 +2335,7 @@ https://www.mdm.de/2-euro-griechenland-2013-platonische-akademie-athen
 https://www.mdm.de/2-euro-griechenland-2014-150-jahrestag-vereinigung-ionische-inseln
 https://www.mdm.de/2-euro-griechenland-2014-400-todestag-dominikos-theotokopoulos
 https://www.mdm.de/2-euro-griechenland-2019-100ter-geburtstag-manolis-andronikos
+https://www.mdm.de/2-euro-griechenland-2022-200-jahre-erste-verfassung
 https://www.mdm.de/2-euro-griechenland-2024-50j-wiederherstellung-demokratie
 https://www.mdm.de/2-euro-griechenland-2024-penelope-delta
 https://www.mdm.de/2-euro-irland-2007-roemische-vertraege
@@ -2418,6 +2436,7 @@ https://www.mdm.de/2-euro-muenze-deutschland-2023-kupfer-nickel-elbphilharmonie-
 https://www.mdm.de/2-euro-muenze-deutschland-2024-cu-ni-mecklenburg-vorpommern-1-1
 https://www.mdm.de/2-euro-muenze-frankreich-2016-mitterrand
 https://www.mdm.de/2-euro-muenze-frankreich-2023-kupfer-nickel-rugby-world-cup-1-1
+https://www.mdm.de/2-euro-muenze-griechenland-2021-200-jahre-griechische-revolution
 https://www.mdm.de/2-euro-muenze-griechenland-2023-kupfer-nickel-150-geburtstag-caratheodory-1-1
 https://www.mdm.de/2-euro-muenze-griechenland-2023-kupfer-nickel-maria-callas-1-1
 https://www.mdm.de/2-euro-muenze-irland-2023-kupfer-nickel-50-jahrestag-eu-beitritt-1-1
@@ -2480,6 +2499,7 @@ https://www.mdm.de/2-euro-pp-bfr-2020-deutschland-schloss-sanssouci-komplett
 https://www.mdm.de/2-euro-pp-bfr-2021-deutschland-sachsen-anhalt-komplett
 https://www.mdm.de/2-euro-pp-bfr-2022-deutschland-erasmus-komplett
 https://www.mdm.de/2-euro-pp-bfr-2022-deutschland-thueringen-komplett
+https://www.mdm.de/2-euro-pp-bfr-2023-deutschland-hamburg-elbphilharmonie-komplett
 https://www.mdm.de/2-euro-san-marino-2007-guiseppe-garibaldi
 https://www.mdm.de/2-euro-san-marino-2008-interkultureller-dialog
 https://www.mdm.de/2-euro-san-marino-2009-kreativitaet-innovation
@@ -2557,6 +2577,7 @@ https://www.mdm.de/20-dollar-cookinseln-2024-cyber-queen-wiedergeburt
 https://www.mdm.de/20-euro-2016-rotkaeppchen
 https://www.mdm.de/20-euro-2019-100-jahre-frauenwahlrecht
 https://www.mdm.de/20-euro-2019-farbveredelung-weimarer-reichsverfassung-st-pp
+https://www.mdm.de/20-euro-2023-hans-im-glueck
 https://www.mdm.de/20-euro-deutschland-2017-silber-muenze-300-geburtstag-johann-joachim-winckelmann
 https://www.mdm.de/20-euro-deutschland-2018-silber-muenze-800-jahre-hansestadt-rostock
 https://www.mdm.de/20-euro-deutschland-2019-jahrgangssatz
@@ -2643,6 +2664,7 @@ https://www.mdm.de/25-schilling-goldmuenze-oesterreich
 https://www.mdm.de/25er-pack-27mm-kapseln-leuchtturm
 https://www.mdm.de/2euro-2026-irland-50-jahre-u2
 https://www.mdm.de/2euro-belgien-2026-staatsbahnen
+https://www.mdm.de/2euro-bundeslaender-album
 https://www.mdm.de/2euro-estland-2022-literatur-gesellschaft
 https://www.mdm.de/2euro-finnland-2025-100j-leichtathletikspiele
 https://www.mdm.de/2euro-frankreich-2025-notre-dame
@@ -2691,6 +2713,7 @@ https://www.mdm.de/3d-magnet-die-maus
 https://www.mdm.de/3d-pyramiden-gizeh-silberbarren
 https://www.mdm.de/4-euro-italien-2025-gedenkmuenze-campari
 https://www.mdm.de/4-euro-silbermuenze-italien-olympia-2026
+https://www.mdm.de/40-jahre-ddr-goldbarren-trabant
 https://www.mdm.de/5-britische-banknoten
 https://www.mdm.de/5-dm-1975-2001-cu-ni-bundesrepublik-deutschland
 https://www.mdm.de/5-dm-humboldt-vz-st
@@ -3174,6 +3197,7 @@ https://www.mdm.de/gold-gedenkpraegung-deutscher-reichstag
 https://www.mdm.de/gold-gedenkpraegung-harry-potter-harry-ron-hermine
 https://www.mdm.de/gold-gedenkpraegung-harry-potter-hogwarts
 https://www.mdm.de/gold-gedenkpraegung-nebra-25-jahre-faszination
+https://www.mdm.de/gold-gedenkpraegung-team-deutschland-in-paris-2024
 https://www.mdm.de/gold-gedenkpraegung-unsere-streitkraefte
 https://www.mdm.de/gold-looney-tunes-party
 https://www.mdm.de/gold-mainzelmaennchen-fussball-europameisterschaft-2024
@@ -3303,6 +3327,7 @@ https://www.mdm.de/grossbritannien-victoria-penny
 https://www.mdm.de/hall-of-fame-sporttaler-30mm-ag333
 https://www.mdm.de/hamburg-historische-silbermuenze
 https://www.mdm.de/harry-potter-gedenkmuenzen-vier-hauswappen
+https://www.mdm.de/harry-potter-schokofrosch-praegung
 https://www.mdm.de/herr-der-ringe-goldmuenze-anduril
 https://www.mdm.de/herr-der-ringe-goldmuenze-blatt-von-lorien
 https://www.mdm.de/herr-der-ringe-goldmuenze-flagge-von-rohan
@@ -3374,6 +3399,7 @@ https://www.mdm.de/kursmuenzensets-deutschland-2024-1-1
 https://www.mdm.de/kursmuenzensets-deutschland-2025
 https://www.mdm.de/led-kassette-5x10-euro
 https://www.mdm.de/led-taschenlupe-pocket
+https://www.mdm.de/lettland2021-2-anerkennunglettl-c-n-bfr
 https://www.mdm.de/leucht-vista-album-2-euro-muenzen-brd
 https://www.mdm.de/leuchtturm-doppeltes-munztaschenalbum
 https://www.mdm.de/leuchtturm-munzpoliertuch
@@ -3571,6 +3597,7 @@ https://www.mdm.de/pink-floyd-1-40-unzen-goldmuenze
 https://www.mdm.de/pink-floyd-5-unzen-silbermuenze
 https://www.mdm.de/polen-4-muenzen-aus-4-epochen
 https://www.mdm.de/portugal-1968-silbermuenze-pedro-alvares-cabral
+https://www.mdm.de/portugal-2-euro-35-jahre-erasmus
 https://www.mdm.de/portugal-2019-2-euro-bfr-500j-weltumsegelung
 https://www.mdm.de/portugal-2020-2-euro-730-jahre-universitaet-coimbra
 https://www.mdm.de/portugal-600-jahre-endeckung-madeira-2019-2-euro-muenze
@@ -3631,6 +3658,7 @@ https://www.mdm.de/san-marino-2019-2-euro-leonardo-da-vinci
 https://www.mdm.de/san-marino-2020-2-euro-gedenkmuenze-250-todestag-giovanni-battista-tiepolo
 https://www.mdm.de/san-marino-2021-gedenkmuenze-450-geburtstag-von-caravaggio
 https://www.mdm.de/san-marino-500-todestag-von-raffael-2020-2-euro
+https://www.mdm.de/san-marino2022-2-pierodellafrancesca-st
 https://www.mdm.de/schmuck-armbanduhr-golden-eagle-usa
 https://www.mdm.de/schutzengel-goldbarren-1-200oz
 https://www.mdm.de/schwedische-wrackmuenze-aus-dem-17-jahrhundert
@@ -3880,10 +3908,12 @@ https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2027-1o
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2027-1oz-platinum-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2027-1oz-silver-bullion-coin-in-tube/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2027-1oz-silver-individual-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-koala-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-koala-2026-1-kilo-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-koala-2026-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kookaburra-2026-1-10oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kookaburra-2026-1-10oz-platinum-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-kookaburra-2026-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-swan-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-wedge-tailed-eagle-2026-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/chinese-myths-and-legends-double-phoenix-2025-1oz-silver-bullion-coin/
