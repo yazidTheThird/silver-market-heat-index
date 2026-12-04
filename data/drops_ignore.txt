@@ -881,8 +881,11 @@ https://www.boldpreciousmetals.com/product/9122/2026-1-10-oz-australian-kookabur
 https://www.boldpreciousmetals.com/product/9124/2026-25-gram-canada-maple-leaf-gold-coin-25x1-gram
 https://www.boldpreciousmetals.com/product/9135/2026-1-oz-austrian-silver-philharmonic-monster-box
 https://www.boldpreciousmetals.com/product/9140/2026-1-oz-south-africa-krugerrand-silver-monster-box
+https://www.boldpreciousmetals.com/product/9149/2024-1-oz-dominica-coat-of-arms-gold-coin
 https://www.boldpreciousmetals.com/product/9150/2-oz-bull-and-bear-silver-round-gsm
 https://www.boldpreciousmetals.com/product/9160/5-oz-bull-and-bear-silver-round-gsm
+https://www.boldpreciousmetals.com/product/9161/2024-1-oz-jesus-collection-the-creator-gold-coin
+https://www.boldpreciousmetals.com/product/9162/2024-1-5-oz-jesus-collection-the-creator-gold-coin
 https://www.boldpreciousmetals.com/product/9164/2025-1-oz-cayman-islands-loggerhead-turtle-gold-coin
 https://www.boldpreciousmetals.com/product/9165/2025-1-oz-cayman-islands-marlin-gold-coin
 https://www.boldpreciousmetals.com/product/9166/2025-1-oz-cayman-islands-stingray-gold-coin
@@ -1089,18 +1092,23 @@ https://www.chards.co.uk/1902-gold-sovereign-edward-vii-sydney/6013
 https://www.chards.co.uk/1903-gold-sovereign-edward-vii-london/6027
 https://www.chards.co.uk/1903-gold-sovereign-edward-vii-perth/6032
 https://www.chards.co.uk/1903-gold-sovereign-edward-vii-sydney/6034
+https://www.chards.co.uk/1903-sovereign-edward-vii-melbourne-mint/11078
 https://www.chards.co.uk/1904-gold-sovereign-edward-vii-london/6036
 https://www.chards.co.uk/1904-gold-sovereign-edward-vii-melbourne/6037
 https://www.chards.co.uk/1904-gold-sovereign-edward-vii-perth/6038
 https://www.chards.co.uk/1904-gold-sovereign-edward-vii-sydney/6039
 https://www.chards.co.uk/1905-gold-sovereign-edward-vii-melbourne/6041
+https://www.chards.co.uk/1905-gold-sovereign-edward-vii-perth/19297
 https://www.chards.co.uk/1905-gold-sovereign-edward-vii-sydney/6043
+https://www.chards.co.uk/1905-sovereign-royal-mint-edward-vii/11076
 https://www.chards.co.uk/1906-gold-sovereign-edward-vii-london/6046
 https://www.chards.co.uk/1906-gold-sovereign-edward-vii-melbourne/6049
 https://www.chards.co.uk/1906-gold-sovereign-edward-vii-perth/6050
 https://www.chards.co.uk/1906-gold-sovereign-edward-vii-sydney/6051
 https://www.chards.co.uk/1907-gold-sovereign-edward-vii-london/6052
 https://www.chards.co.uk/1907-gold-sovereign-edward-vii-melbourne/6053
+https://www.chards.co.uk/1907-gold-sovereign-edward-vii-perth/19298
+https://www.chards.co.uk/1907-gold-sovereign-edward-vii-sydney/6061
 https://www.chards.co.uk/1908-gold-sovereign-edward-vii-london/6062
 https://www.chards.co.uk/1908-gold-sovereign-edward-vii-melbourne/6063
 https://www.chards.co.uk/1908-gold-sovereign-edward-vii-perth/6078
@@ -1112,6 +1120,7 @@ https://www.chards.co.uk/1909-gold-sovereign-edward-vii-sydney/6083
 https://www.chards.co.uk/1910-gold-sovereign-edward-vii-london/6084
 https://www.chards.co.uk/1910-gold-sovereign-edward-vii-melbourne/6085
 https://www.chards.co.uk/1910-gold-sovereign-edward-vii-perth/6086
+https://www.chards.co.uk/1910-gold-sovereign-edward-vii-sydney/6087
 https://www.chards.co.uk/1911-gold-sovereign-george-v-canada/6074
 https://www.chards.co.uk/1911-gold-sovereign-george-v-london/6073
 https://www.chards.co.uk/1911-gold-sovereign-george-v-melbourne/6075
@@ -1372,6 +1381,7 @@ https://www.chards.co.uk/2017-silver-one-ounce-kangaroo-one-ounce-bullion-coin/7
 https://www.chards.co.uk/2017-silver-panda-thirty-gram-bullion-coin/893
 https://www.chards.co.uk/2017-silver-queens-beasts-griffin-two-ounce-griffin-coin/991
 https://www.chards.co.uk/2017-silver-year-of-the-rooster-one-ounce-bullion-coin/763
+https://www.chards.co.uk/2017-spink-coins-of-england-and-the-uk/1011
 https://www.chards.co.uk/2025-1-ounce-platinum-tudor-beasts-panther-pre-owned/22920
 https://www.chards.co.uk/2025-1-ounce-silver-bullion-coin-eagle-us-mint-pre-owned/23372
 https://www.chards.co.uk/2025-1-oz-white-greyhound-of-richmond-gold-bullion-coin/21327
@@ -3518,6 +3528,7 @@ https://www.mdm.de/kanada-2025-diamantherz-silbermuenze
 https://www.mdm.de/kanada-2025-silbermuenze-biber-multilayered
 https://www.mdm.de/kanada-2026-gold-maple-leaf-goldmuenze
 https://www.mdm.de/kanada-2026-treasured-maple-leaf
+https://www.mdm.de/kapseln-diverse
 https://www.mdm.de/kapseln-grosspackungen-2
 https://www.mdm.de/kassette-fur-das-sammelgebiet-bundesrepublik-deutschland
 https://www.mdm.de/kassette-komplettsatz-goldmuenzen
@@ -3621,6 +3632,7 @@ https://www.mdm.de/muenze-james-bond-5-pounds-grossbritannien
 https://www.mdm.de/muenze-litauen-2019-ku-ni-2-euro-volkslieder-sutartines
 https://www.mdm.de/muenze-loewe-von-punjab
 https://www.mdm.de/muenze-luxemburg-2019-ku-ni-2-euro-100-jahre-thronbesteigung
+https://www.mdm.de/muenze-reinigungsbad
 https://www.mdm.de/muenzen-kapseln-10er-pack-leuchtturm-30mm
 https://www.mdm.de/muenzenkoffer-aluminium-perfekt-fuer-10-und-20-euro-muenzen
 https://www.mdm.de/muenzenkoffer-aluminium-perfekt-fuer-10-und-20-euro-muenzen-1
@@ -3814,6 +3826,7 @@ https://www.mdm.de/san-marino-2021-gedenkmuenze-450-geburtstag-von-caravaggio
 https://www.mdm.de/san-marino-500-todestag-von-raffael-2020-2-euro
 https://www.mdm.de/san-marino-kursmuenzensatz-5-euro
 https://www.mdm.de/san-marino2022-2-pierodellafrancesca-st
+https://www.mdm.de/sandmaennchen-schlaf-gut-1-50-unze-gold
 https://www.mdm.de/schmuck-armbanduhr-golden-eagle-usa
 https://www.mdm.de/schutzengel-goldbarren-1-200oz
 https://www.mdm.de/schwedische-wrackmuenze-aus-dem-17-jahrhundert
@@ -3955,7 +3968,9 @@ https://www.mdm.de/silbernote-grossbritannien-james-bond-007-casino-royal
 https://www.mdm.de/silbernote-grossbritannien-offizielles-filmplakat-james-bond-007-skyfall
 https://www.mdm.de/silbernote-james-bond-007-offizielles-filmplakat-quantum-of-solace
 https://www.mdm.de/silberparabel-fall-des-osmanischen-reiches
+https://www.mdm.de/silberpraegung-50-jahre-moppi
 https://www.mdm.de/silberpraegung-50-jahre-playmobil
+https://www.mdm.de/silberpraegung-bayern-mark
 https://www.mdm.de/silberpraegung-hill-spencer-rechte-linke-hand
 https://www.mdm.de/silberpraegung-mainzelmaennchen
 https://www.mdm.de/silberpraegung-mainzelmaennchen-pyramide
@@ -3999,6 +4014,7 @@ https://www.mdm.de/terence-hill-flatbed-schluesselanhaenger
 https://www.mdm.de/tetradrachme-aegypten-maximianus-herculius
 https://www.mdm.de/thrakien-istros-pfeilspitzengeld
 https://www.mdm.de/thrakien-olbia-delfingeld-5-jhdt-v-chr
+https://www.mdm.de/tilly-pig-sparschweine-star-wars
 https://www.mdm.de/ultraschallreiniger-sauber
 https://www.mdm.de/ungar-freiheitskaempfer-lajos-kossuth
 https://www.mdm.de/unsere-sandmaennchen-silberkollektion-17
