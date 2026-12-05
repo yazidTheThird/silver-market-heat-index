@@ -883,6 +883,7 @@ https://www.boldpreciousmetals.com/product/9135/2026-1-oz-austrian-silver-philha
 https://www.boldpreciousmetals.com/product/9140/2026-1-oz-south-africa-krugerrand-silver-monster-box
 https://www.boldpreciousmetals.com/product/9149/2024-1-oz-dominica-coat-of-arms-gold-coin
 https://www.boldpreciousmetals.com/product/9150/2-oz-bull-and-bear-silver-round-gsm
+https://www.boldpreciousmetals.com/product/9153/2024-1-oz-ec8-montserrat-starfish-gold-coin
 https://www.boldpreciousmetals.com/product/9157/2024-1-oz-ec8-st-vincent-the-grenadines-paddleboard-couple-gold-coin
 https://www.boldpreciousmetals.com/product/9160/5-oz-bull-and-bear-silver-round-gsm
 https://www.boldpreciousmetals.com/product/9161/2024-1-oz-jesus-collection-the-creator-gold-coin
@@ -1267,6 +1268,7 @@ https://www.chards.co.uk/2002-gold-half-sovereign-shield-back-elizabeth-ii-unc/8
 https://www.chards.co.uk/2002-gold-sovereign-elizabeth-ii-unc/790
 https://www.chards.co.uk/2002-silver-britannia-one-ounce-coin/742
 https://www.chards.co.uk/2002-silver-eagle-one-ounce-bullion-coin/714
+https://www.chards.co.uk/2002-silver-maple-one-ounce-coin/1070
 https://www.chards.co.uk/2003-gold-half-sovereign-elizabeth-ii-unc/866
 https://www.chards.co.uk/2003-gold-sovereign-elizabeth-ii-unc/789
 https://www.chards.co.uk/2003-silver-eagle-one-ounce-bullion-coin/715
@@ -1274,9 +1276,11 @@ https://www.chards.co.uk/2003-silver-maple-one-ounce-bullion-coin/753
 https://www.chards.co.uk/2004-gold-half-sovereign-elizabeth-ii-unc/864
 https://www.chards.co.uk/2004-silver-britannia-one-ounce-bullion-coin/739
 https://www.chards.co.uk/2004-silver-eagle-one-ounce-bullion-coin/716
+https://www.chards.co.uk/2004-silver-maple-one-ounce-coin/1069
 https://www.chards.co.uk/2005-elizabeth-ii-half-sovereign-gold-bullion-coin/862
 https://www.chards.co.uk/2005-gold-sovereign-elizabeth-ii-unc/614
 https://www.chards.co.uk/2005-silver-eagle-one-ounce-bullion-coin/718
+https://www.chards.co.uk/2005-silver-maple-one-ounce-coin/1071
 https://www.chards.co.uk/2006-gold-half-sovereign-elizabeth-ii-unc/860
 https://www.chards.co.uk/2006-gold-sovereign-elizabeth-ii-unc/788
 https://www.chards.co.uk/2006-silver-eagle-one-ounce-bullion-coin/717
@@ -3420,6 +3424,7 @@ https://www.mdm.de/goldbarren-saechsisches-staatsgold
 https://www.mdm.de/goldbarren-staatsbarren-au-2g-spigelgl
 https://www.mdm.de/goldbarren-weihnachtliche-krippenszenen
 https://www.mdm.de/goldbarren-wm-2026-deutschland
+https://www.mdm.de/goldbarrenmuenze-danke-coin-card
 https://www.mdm.de/goldmark-25-jahre-abschied-d-mark
 https://www.mdm.de/goldmark-deutschland-2001
 https://www.mdm.de/goldmuenze-10-mark-kaiser-wilhelm-i
@@ -3572,6 +3577,8 @@ https://www.mdm.de/krugerrand-1-50oz-suedafrika-2026
 https://www.mdm.de/kugelschreiber-himmelsscheibe-von-nebra
 https://www.mdm.de/kupfer-meunze-deutsch-ostafrika
 https://www.mdm.de/kupfer-nickel-muenze-belgien-2019-alexandre-lamfalussy-belgien-silber
+https://www.mdm.de/kupferausgabe-2028-freiheitsgoettin
+https://www.mdm.de/kupferausgabe-2028-freiheitsstatue
 https://www.mdm.de/kupfermuenze-roemisches-reich-claudius
 https://www.mdm.de/kursmuenzen-2026-san-marino
 https://www.mdm.de/kursmuenzen-2026-san-marino-biene
