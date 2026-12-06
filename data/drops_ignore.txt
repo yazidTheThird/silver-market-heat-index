@@ -881,6 +881,7 @@ https://www.boldpreciousmetals.com/product/9122/2026-1-10-oz-australian-kookabur
 https://www.boldpreciousmetals.com/product/9124/2026-25-gram-canada-maple-leaf-gold-coin-25x1-gram
 https://www.boldpreciousmetals.com/product/9135/2026-1-oz-austrian-silver-philharmonic-monster-box
 https://www.boldpreciousmetals.com/product/9140/2026-1-oz-south-africa-krugerrand-silver-monster-box
+https://www.boldpreciousmetals.com/product/9146/2024-1-oz-cayman-islands-loggerhead-turtle-gold-coin
 https://www.boldpreciousmetals.com/product/9147/2024-1-oz-ec8-anguilla-regatta-gold-coin
 https://www.boldpreciousmetals.com/product/9149/2024-1-oz-dominica-coat-of-arms-gold-coin
 https://www.boldpreciousmetals.com/product/9150/2-oz-bull-and-bear-silver-round-gsm
@@ -1213,6 +1214,7 @@ https://www.chards.co.uk/1979-silver-ten-roubles-russian-volleyball/567
 https://www.chards.co.uk/1979-silver-ten-roubles-russian-weightlifting/570
 https://www.chards.co.uk/1979-silver-ten-roubles-russian/568
 https://www.chards.co.uk/1980-gold-sovereign-elizabeth-ii/8121
+https://www.chards.co.uk/1980-quarter-ounce-krugerrand-gold-bullion-coin/1121
 https://www.chards.co.uk/1980-silver-five-roubles-russian-archery/588
 https://www.chards.co.uk/1980-silver-five-roubles-russian-gorodki-stick-throwing/591
 https://www.chards.co.uk/1980-silver-five-roubles-russian-gymnastics/589
@@ -1220,6 +1222,7 @@ https://www.chards.co.uk/1980-silver-five-roubles-russian/590
 https://www.chards.co.uk/1980-silver-ten-roubles-russian-reindeer-racing/573
 https://www.chards.co.uk/1981-gold-sovereign-elizabeth-ii/8122
 https://www.chards.co.uk/1982-gold-sovereign-elizabeth-ii-/8123
+https://www.chards.co.uk/1984-gold-krugerrand-quarter-ounce-coin/1126
 https://www.chards.co.uk/1986-silver-eagle-one-ounce-bullion-coin/697
 https://www.chards.co.uk/1987-gold-britannia-one-ounce-bullion-coin/1112
 https://www.chards.co.uk/1987-silver-eagle-one-ounce-bullion-coin/698
@@ -1237,10 +1240,12 @@ https://www.chards.co.uk/1992-silver-eagle-one-ounce-bullion-coin/703
 https://www.chards.co.uk/1992-silver-maple-one-ounce-coin/1063
 https://www.chards.co.uk/1993-silver-eagle-one-ounce-bullion-coin/705
 https://www.chards.co.uk/1993-silver-maple-one-ounce-bullion-coin/755
+https://www.chards.co.uk/1994-gold-quarter-ounce-krugerrand-coin-south-africa/1124
 https://www.chards.co.uk/1994-silver-eagle-one-ounce-bullion-coin/706
 https://www.chards.co.uk/1994-silver-maple-one-ounce-bullion-coin/754
 https://www.chards.co.uk/1995-silver-eagle-one-ounce-bullion-coin/707
 https://www.chards.co.uk/1995-silver-maple-one-ounce-coin/1062
+https://www.chards.co.uk/1996-gold-britannia-one-ounce-bullion-coin/1113
 https://www.chards.co.uk/1996-silver-eagle-one-ounce-bullion-coin/704
 https://www.chards.co.uk/1996-silver-maple-one-ounce-coin/1066
 https://www.chards.co.uk/1997-silver-eagle-one-ounce-bullion-coin/708
@@ -1248,6 +1253,7 @@ https://www.chards.co.uk/1997-silver-maple-one-ounce-coin/1067
 https://www.chards.co.uk/1998-silver-britannia-one-ounce-bullion-coin/738
 https://www.chards.co.uk/1998-silver-eagle-one-ounce-bullion-coin/709
 https://www.chards.co.uk/1998-silver-maple-one-ounce-coin/1065
+https://www.chards.co.uk/1999-half-ounce-gold-krugerrand-bullion-coin/1120
 https://www.chards.co.uk/1999-silver-eagle-one-ounce-bullion-coin/710
 https://www.chards.co.uk/1999-silver-maple-one-ounce-coin/1064
 https://www.chards.co.uk/1kg-gold-bullion-bar-best-value/559
@@ -2112,6 +2118,7 @@ https://www.mdm.de/1-10-unze-gold-kruegerrand-suedafrika-2026
 https://www.mdm.de/1-10-unze-goldbarren-fifa-2026
 https://www.mdm.de/1-1000-oz-goldmuenze-frohe-ostern
 https://www.mdm.de/1-2-dollar-silber-usa-1964-john-f-kennedy-vz-st
+https://www.mdm.de/1-2-dollar-silbermuenze-walking-liberty
 https://www.mdm.de/1-2-mark-und-1-mark-in-silber
 https://www.mdm.de/1-2-pond-1892-1897-suedafrika-kruegerpond
 https://www.mdm.de/1-2-taler-friedrich-christian-von-sachsen
@@ -2121,6 +2128,7 @@ https://www.mdm.de/1-200-unze-goldbarren-infinity
 https://www.mdm.de/1-200oz-bundesbarrren-2027
 https://www.mdm.de/1-200oz-gb-dt-vermoegensbarren-au
 https://www.mdm.de/1-200oz-gold-bundesbarren-2026
+https://www.mdm.de/1-4-dollar-silbermuenze-usa-washington
 https://www.mdm.de/1-4-reichstaler-des-alten-fritz-preussen-1764-1786
 https://www.mdm.de/1-4-unze-gold-gedenkmuenze-justice-league
 https://www.mdm.de/1-4-unze-gold-kruegerrand-suedafrika-2026
@@ -2263,6 +2271,7 @@ https://www.mdm.de/10g-feingoldbarren-1975-jahre-koeln
 https://www.mdm.de/15-cad-silbermuenze-kanada-2025-jahr-der-schlange
 https://www.mdm.de/15-cent-spanien-2025-goldmuenze-kaiseradler
 https://www.mdm.de/150-jahre-hauptstadt-rom
+https://www.mdm.de/15g-goldpraegung-300-jahre-frauenkirche-dresden
 https://www.mdm.de/16-schiffsmuenzen-verschiedene-laender
 https://www.mdm.de/18-jahrhundert-zinn-echte-pitis-muenze-suedsee-piraten
 https://www.mdm.de/1906-reich-baden-friedrich-i-2-mark
@@ -2357,6 +2366,7 @@ https://www.mdm.de/1g-goldbarren-silber-gold-weihnachten
 https://www.mdm.de/1kg-goldmuenze-2026-frankreich-mussee-d-orsay
 https://www.mdm.de/1kg-silber-suedafrika-2026-cheetah
 https://www.mdm.de/1kilo-silbermuenze-goetter-olymp
+https://www.mdm.de/1oz-ag-stranger-things-upside-down
 https://www.mdm.de/1oz-gold-fwc-2026-pokal-replik
 https://www.mdm.de/1oz-gold-wonders-of-australia-outback
 https://www.mdm.de/1oz-goldmuenze-italien-ferrari
@@ -2727,6 +2737,7 @@ https://www.mdm.de/2-euro-vatikan-vatikanstaat-2004
 https://www.mdm.de/2-euro-vatikan-weltjugendtag-koeln-2005
 https://www.mdm.de/2-euro-zypern-2012-10-jahre-euro
 https://www.mdm.de/2-euro-zypern-vorsitz-rat
+https://www.mdm.de/2-g-goldbarren-sicherheit-stabilitaet
 https://www.mdm.de/2-mark-silbermuenze-200-jahre-preussen
 https://www.mdm.de/2-mark-silbermuenze-deutsches-reich-1904
 https://www.mdm.de/2-mark-wuerttemberg
@@ -3254,6 +3265,7 @@ https://www.mdm.de/dt-reich-wuettemb-karl-5m-1876-88-j-173
 https://www.mdm.de/dukat-kaiserin-maria-theresia-gold-muenze
 https://www.mdm.de/echte-muenze-des-ersten-sultans-ghaznawidisches-reich
 https://www.mdm.de/echte-roemische-muenze-aus-dem-4-jh
+https://www.mdm.de/edle-holz-etuis-fuer-die-offiziellen-deutschen-100-euro-goldmuenzen
 https://www.mdm.de/ehrenpraegung-uwe-seeler-ag333-30mm
 https://www.mdm.de/ehrenpraegung-uwe-seeler-gold
 https://www.mdm.de/ehrenpraegungen-franz-beckenbauer-silber-gold-1-1
@@ -3433,7 +3445,9 @@ https://www.mdm.de/goldbarren-muensterland-kiepenkerl
 https://www.mdm.de/goldbarren-muenze-olympische-spiele-2026
 https://www.mdm.de/goldbarren-queen-king
 https://www.mdm.de/goldbarren-saechsisches-staatsgold
+https://www.mdm.de/goldbarren-schoen-dass-es-dich-gibt
 https://www.mdm.de/goldbarren-staatsbarren-au-2g-spigelgl
+https://www.mdm.de/goldbarren-star-wars-ueberraschung
 https://www.mdm.de/goldbarren-weihnachtliche-krippenszenen
 https://www.mdm.de/goldbarren-wm-2026-deutschland
 https://www.mdm.de/goldbarrenmuenze-danke-coin-card
@@ -3718,6 +3732,7 @@ https://www.mdm.de/nba-chicago-bulls-signature-court-poster
 https://www.mdm.de/nba-los-angeles-lakers-signature-court-poster
 https://www.mdm.de/nba-praegung-michael-jordan-im-rahmen
 https://www.mdm.de/nepal-gurkha-bullet-coin-album
+https://www.mdm.de/neupraegungen-gold-kursmuenzen-d-mark
 https://www.mdm.de/neupraegungen-reichsbanknoten-weimarer-republik
 https://www.mdm.de/nfl-game-coin-2025-denver-broncos
 https://www.mdm.de/nfl-game-coin-2025-los-angeles-rams
@@ -3782,6 +3797,7 @@ https://www.mdm.de/offizielle-5-dm-gedenkmunze-universitat-heidelberg
 https://www.mdm.de/offizielle-5-dm-gedenkmunze-walther-von-der-vogelweide
 https://www.mdm.de/offizielle-deutsche-kursmuenzensaetze-2020
 https://www.mdm.de/offizielle-deutschland-goldbarren-fifa-wm-2026
+https://www.mdm.de/offizielle-gedenkmuenzen-freddie-mercury
 https://www.mdm.de/offizielle-gold-gedenkpraegung-dfb-rudi-voeller
 https://www.mdm.de/offizielle-lizenzpraegung-wwe-legenden
 https://www.mdm.de/offizielle-olympia-silber-gedenkmuenzen
@@ -4180,6 +4196,13 @@ https://www.perthmint.com/shop/bullion/bullion-coins/next-generation-australian-
 https://www.perthmint.com/shop/bullion/bullion-coins/wonders-of-australia-the-outback-2026-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/wonders-of-australia-the-outback-2026-1oz-platinum-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/wonders-of-australia-the-outback-2026-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/cast-bars/1-kilo-gold-cast-bar/
+https://www.perthmint.com/shop/bullion/cast-bars/australian-origin-1-kilo-gold-cast-bar/
+https://www.perthmint.com/shop/bullion/cast-bars/perth-mint-1-kilo-silver-cast-bar/
+https://www.perthmint.com/shop/bullion/cast-bars/perth-mint-10oz-gold-cast-bar/
+https://www.perthmint.com/shop/bullion/cast-bars/perth-mint-1oz-gold-cast-bar/
+https://www.perthmint.com/shop/bullion/cast-bars/perth-mint-5-oz-gold-cast-bar/
+https://www.perthmint.com/shop/bullion/dragon-2022-1oz-silver-rectangular-bullion-coin-in-pouch/
 https://www.royalmint.com/annual-sets/2027-annual-sets/100-years-of-the-proms-on-the-bbc/
 https://www.royalmint.com/annual-sets/2027-annual-sets/100-years-of-the-ryder-cup/
 https://www.royalmint.com/annual-sets/2027-annual-sets/150-years-of-the-championships-wimbledon/
@@ -4392,3 +4415,4 @@ https://www.royalmint.com/shop/ancient-historic/trial-of-the-pyx/The-Sovereign-2
 https://www.royalmint.com/shop/books/Coins-of-England-and-the-United-Kingdom-Decimal-issue-2026/
 https://www.royalmint.com/shop/books/Coins-of-England-and-the-United-Kingdom-Pre-decimal-issue-2026/
 https://www.royalmint.com/shop/books/Coins-of-Scotland-Ireland-and-the-Islands-Jersey-Guernsey-Man-and-Lundy-Including-Anglo-Gallic-Coins-2026/
+https://www.royalmint.com/shop/world/2026-1oz-Silver-FIFA-World-Cup-Trophy-Replica/
