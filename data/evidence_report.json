@@ -55,10 +55,10 @@
       "confidence": "Insufficient evidence"
     }
   ],
-  "fresh_stores": 31,
+  "fresh_stores": 28,
   "configured_stores": 37,
-  "fresh_listings": 28971,
-  "tracked_listings": 35381,
+  "fresh_listings": 28880,
+  "tracked_listings": 35387,
   "horizon_days": 7,
   "note": "Store-listing availability; not unit sales. Same product at different stores counts as separate listings.",
   "sales": [],
@@ -67,12 +67,12 @@
   "methodology_version": 2,
   "snapshot": {
     "colorized_tracked": 3182,
-    "tracked": 35381,
-    "available": 13839,
-    "unavailable": 15132,
-    "unknown": 6410,
-    "colorized_available": 1134,
-    "colorized_unavailable": 1765
+    "tracked": 35387,
+    "available": 13776,
+    "unavailable": 15104,
+    "unknown": 6507,
+    "colorized_available": 1111,
+    "colorized_unavailable": 1733
   },
   "collectors": [
     {
@@ -93,7 +93,7 @@
     {
       "store": "https://bullionsharks.com",
       "tracked": 62,
-      "fresh": 55
+      "fresh": 22
     },
     {
       "store": "https://popcoins.store",
@@ -128,7 +128,7 @@
     {
       "store": "https://bullionexchanges.com",
       "tracked": 16,
-      "fresh": 11
+      "fresh": 0
     },
     {
       "store": "https://www.providentmetals.com",
@@ -147,7 +147,7 @@
     },
     {
       "store": "https://www.moderncoinmart.com",
-      "tracked": 3374,
+      "tracked": 3375,
       "fresh": 2799
     },
     {
@@ -233,32 +233,32 @@
     {
       "store": "https://www.govmint.com",
       "tracked": 465,
-      "fresh": 1
+      "fresh": 0
     },
     {
       "store": "https://www.perthmint.com",
       "tracked": 365,
-      "fresh": 173
+      "fresh": 180
     },
     {
       "store": "https://www.thecoinshop.com.au",
       "tracked": 75,
-      "fresh": 65
+      "fresh": 0
     },
     {
       "store": "https://www.royalmint.com",
       "tracked": 458,
-      "fresh": 183
+      "fresh": 189
     },
     {
       "store": "https://www.chards.co.uk",
-      "tracked": 302,
-      "fresh": 179
+      "tracked": 303,
+      "fresh": 180
     },
     {
       "store": "https://www.mdm.de",
-      "tracked": 496,
-      "fresh": 188
+      "tracked": 500,
+      "fresh": 193
     }
   ],
   "market": {
