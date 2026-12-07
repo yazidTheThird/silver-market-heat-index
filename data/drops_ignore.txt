@@ -1257,8 +1257,10 @@ https://www.chards.co.uk/1980-silver-ten-roubles-russian-reindeer-racing/573
 https://www.chards.co.uk/1981-gold-sovereign-elizabeth-ii/8122
 https://www.chards.co.uk/1982-gold-sovereign-elizabeth-ii-/8123
 https://www.chards.co.uk/1984-gold-krugerrand-quarter-ounce-coin/1126
+https://www.chards.co.uk/1986-gold-eagle-tenth-ounce-coin/1168
 https://www.chards.co.uk/1986-silver-eagle-one-ounce-bullion-coin/697
 https://www.chards.co.uk/1987-gold-britannia-one-ounce-bullion-coin/1112
+https://www.chards.co.uk/1987-gold-eagle-tenth-ounce-coin/1169
 https://www.chards.co.uk/1987-silver-eagle-one-ounce-bullion-coin/698
 https://www.chards.co.uk/1987-tenth-ounce-gold-britannia-coin/1109
 https://www.chards.co.uk/1988-silver-eagle-one-ounce-bullion-coin/699
@@ -1267,6 +1269,7 @@ https://www.chards.co.uk/1989-silver-eagle-one-ounce-bullion-coin/700
 https://www.chards.co.uk/1989-silver-maple-one-ounce-bullion-coin/758
 https://www.chards.co.uk/1990-silver-eagle-one-ounce-bullion-coin/701
 https://www.chards.co.uk/1990-silver-maple-one-ounce-bullion-coin/759
+https://www.chards.co.uk/1991-gold-eagle-tenth-ounce-coin/1166
 https://www.chards.co.uk/1991-silver-eagle-one-ounce-bullion-coin/702
 https://www.chards.co.uk/1991-silver-maple-one-ounce-bullion-coin/756
 https://www.chards.co.uk/1992-gold-1-oz-bullion-maple-leaf-coin-canada/1052
@@ -1280,6 +1283,7 @@ https://www.chards.co.uk/1994-silver-maple-one-ounce-bullion-coin/754
 https://www.chards.co.uk/1995-silver-eagle-one-ounce-bullion-coin/707
 https://www.chards.co.uk/1995-silver-maple-one-ounce-coin/1062
 https://www.chards.co.uk/1996-gold-britannia-one-ounce-bullion-coin/1113
+https://www.chards.co.uk/1996-gold-eagle-tenth-ounce-coin/1167
 https://www.chards.co.uk/1996-silver-eagle-one-ounce-bullion-coin/704
 https://www.chards.co.uk/1996-silver-maple-one-ounce-coin/1066
 https://www.chards.co.uk/1997-silver-eagle-one-ounce-bullion-coin/708
@@ -3158,6 +3162,7 @@ https://www.mdm.de/daenemark-20-kronen-1908-1912-friedrich-viii
 https://www.mdm.de/daenemark-kronen-1913-1917-christian-x-gruppe
 https://www.mdm.de/das-dunkle-zeitalter-mini-album
 https://www.mdm.de/das-papiergeld-der-samurai
+https://www.mdm.de/das-silber-des-koenigreichs-bayern
 https://www.mdm.de/ddr-175-todestag-kleist-1986-st
 https://www.mdm.de/ddr-25-jahre-nva-1981-st
 https://www.mdm.de/ddr-700-jahre-munzpragung-1981-st
@@ -3393,6 +3398,7 @@ https://www.mdm.de/fruehstuecksbrettchen-himmelsscheibe-von-nebra
 https://www.mdm.de/fussball-vize-europameister-frauen-silberpraegung
 https://www.mdm.de/gaius-julius-caesar-denar-elefant-49-48-v-chr
 https://www.mdm.de/gallienus-gegen-die-dreissig-tyrannen
+https://www.mdm.de/gb-1-200oz-weihnachten
 https://www.mdm.de/gb-4-muenzen-aus-4-epochen
 https://www.mdm.de/gb-koenigin-victoria-7-old-head-pennys
 https://www.mdm.de/gb-teilvergoldt-ag-observatorium-greenwich
@@ -3434,6 +3440,8 @@ https://www.mdm.de/gold-1-unze-suedafrika-2026-big-five-buffalo
 https://www.mdm.de/gold-60-jahre-bud-spencer-terence-hill-2019
 https://www.mdm.de/gold-anlage-depot-einzelne-feingoldbarren
 https://www.mdm.de/gold-anlagemuenzen-china-1g-panda-1
+https://www.mdm.de/gold-barrenmuenze-cook-islands-leopard
+https://www.mdm.de/gold-barrenmuenze-gluecksfee
 https://www.mdm.de/gold-des-maerchenkoenigs-ludwig-ii
 https://www.mdm.de/gold-ehrenpraegung-franz-beckenbauer
 https://www.mdm.de/gold-ergaenzungspraegungen-erforschung-weltraum
@@ -3501,7 +3509,9 @@ https://www.mdm.de/goldbarren-koelner-dom
 https://www.mdm.de/goldbarren-kollektion-sternzeichen
 https://www.mdm.de/goldbarren-komplett-satz-unser-wald
 https://www.mdm.de/goldbarren-komplettsatz-in-7-saetzen-zur-einheit
+https://www.mdm.de/goldbarren-mit-farbdruck
 https://www.mdm.de/goldbarren-muensterland-kiepenkerl
+https://www.mdm.de/goldbarren-muenze-olympia-2028-usa
 https://www.mdm.de/goldbarren-muenze-olympische-spiele-2026
 https://www.mdm.de/goldbarren-queen-king
 https://www.mdm.de/goldbarren-saechsisches-staatsgold
@@ -3542,7 +3552,9 @@ https://www.mdm.de/goldmuenze-halb-sovereign-victoria
 https://www.mdm.de/goldmuenze-hamburg-20mark-1875-1889
 https://www.mdm.de/goldmuenze-hessen-ludwig-lll-20-mark
 https://www.mdm.de/goldmuenze-italien-20-lire-victor-emanuel-ii-1862-1878
+https://www.mdm.de/goldmuenze-love-you-to-the-moon-and-back
 https://www.mdm.de/goldmuenze-mongolei-2026-dschingis-khan
+https://www.mdm.de/goldmuenze-muenchen-residenz
 https://www.mdm.de/goldmuenze-napoleon-20-france
 https://www.mdm.de/goldmuenze-oesterreich-1908-franz-joseph
 https://www.mdm.de/goldmuenze-olympia-paris-notre-dame
@@ -3551,11 +3563,13 @@ https://www.mdm.de/goldmuenze-preussen-20mark-wilhelm-i-1874-1888
 https://www.mdm.de/goldmuenze-preussen-5mark-wilhelm-i-1877-1878
 https://www.mdm.de/goldmuenze-sachsen-5mark-albert-1877
 https://www.mdm.de/goldmuenze-san-marino-2026-10euro-wanderfalke
+https://www.mdm.de/goldmuenze-schweiz-swissmint-gebaeude
 https://www.mdm.de/goldmuenze-spanien-100-reales-koenigin-isabella
 https://www.mdm.de/goldmuenze-spanien-iberisches-schwein-2026
 https://www.mdm.de/goldmuenze-suedafrika-1967-kruegerrand
 https://www.mdm.de/goldmuenze-suedafrika-2026-big5-leopard
 https://www.mdm.de/goldmuenze-suedafrika-2026-leopard
+https://www.mdm.de/goldmuenze-suedafrika-martial-eagle
 https://www.mdm.de/goldmuenze-suedafrika-zwei-rand
 https://www.mdm.de/goldmuenze-usa-indianerkopf
 https://www.mdm.de/goldmuenze-venedig-zecchine
@@ -4007,6 +4021,7 @@ https://www.mdm.de/silbermuenze-1914-3-mark-herzogtum
 https://www.mdm.de/silbermuenze-1914-bayern-ludwig
 https://www.mdm.de/silbermuenze-1oz-2026-wm
 https://www.mdm.de/silbermuenze-1oz-usa-2025-superman
+https://www.mdm.de/silbermuenze-2-unzen-australien-lebkuchen
 https://www.mdm.de/silbermuenze-2017-bund-reformation-20-euro-kf
 https://www.mdm.de/silbermuenze-2025-frankreich-75-jahre-snoopy
 https://www.mdm.de/silbermuenze-2026-gb-500-jahre-crown
@@ -4016,6 +4031,7 @@ https://www.mdm.de/silbermuenze-2026-tudor-filigree-lion
 https://www.mdm.de/silbermuenze-4-elemente-1-unze
 https://www.mdm.de/silbermuenze-5-euro-neujahr-oesterreich-2027
 https://www.mdm.de/silbermuenze-5oz-2026-wm-pokal
+https://www.mdm.de/silbermuenze-5oz-bryce-canyon
 https://www.mdm.de/silbermuenze-80-jubilaeum-der-kleine-prinz
 https://www.mdm.de/silbermuenze-aus-dem-mittelalter-italien
 https://www.mdm.de/silbermuenze-australien-1937-georg-vi
@@ -4049,6 +4065,7 @@ https://www.mdm.de/silbermuenze-italien-olymp-maskottchen
 https://www.mdm.de/silbermuenze-jahr-des-pferdes-charm
 https://www.mdm.de/silbermuenze-jahr-hase-2023-perle
 https://www.mdm.de/silbermuenze-jubilaeum-kleine-prinz
+https://www.mdm.de/silbermuenze-jubilaeum-koenigin-elizabeth-ii
 https://www.mdm.de/silbermuenze-jugoslawien-1931-alexander-i
 https://www.mdm.de/silbermuenze-kaiser-titus
 https://www.mdm.de/silbermuenze-kanada-1967-kanadagans
@@ -4056,6 +4073,7 @@ https://www.mdm.de/silbermuenze-kanada-2026-dancing-ammolite
 https://www.mdm.de/silbermuenze-kanada-schneeflocke-kristall
 https://www.mdm.de/silbermuenze-kleeblatt-luck-2027-1oz
 https://www.mdm.de/silbermuenze-koenig-friedrich-wilhelm-iii
+https://www.mdm.de/silbermuenze-koenigin-elizabeth-ii
 https://www.mdm.de/silbermuenze-lippe-3-mark-1906
 https://www.mdm.de/silbermuenze-litauen-1-2-groschen
 https://www.mdm.de/silbermuenze-mittelalter-brakteat
@@ -4134,6 +4152,7 @@ https://www.mdm.de/star-wars-barren-battle-of-hoth
 https://www.mdm.de/star-wars-barren-darth-vader-fe-vs
 https://www.mdm.de/star-wars-barren-death-star
 https://www.mdm.de/star-wars-barren-the-mandalorian
+https://www.mdm.de/steuerfreies-gold-deutschlands-offizielle-20-euro-goldmuenze-steinbock-2023
 https://www.mdm.de/suedafrika-1947-silbermuenze-springbock
 https://www.mdm.de/suedafrika-2025-big-5-silbermuenze
 https://www.mdm.de/suedafrika-rand-pfund
