@@ -1,15 +1,15 @@
-INFO drops: https://www.coinstv.net via shopify -> 3895 collectible products (270 colorized)
+INFO drops: https://www.coinstv.net via shopify -> 3892 collectible products (272 colorized)
 INFO drops: https://www.herobullion.com via woocommerce -> 1407 collectible products (375 colorized)
-INFO drops: https://grreserve.com via woocommerce -> 2731 collectible products (1036 colorized)
-INFO drops: https://bullionsharks.com -> 24 product links, 6 pages fetched, HTTP errors none, 1 without readable stock status, 0 skipped (plain bullion)
-INFO drops: https://bullionsharks.com via generic -> 23 collectible products (23 colorized)
+INFO drops: https://grreserve.com via woocommerce -> 2728 collectible products (1036 colorized)
+INFO drops: https://bullionsharks.com -> 57 product links, 57 pages fetched, HTTP errors none, 1 without readable stock status, 0 skipped (plain bullion)
+INFO drops: https://bullionsharks.com via generic -> 56 collectible products (56 colorized)
 WARNING drops: https://popcoins.store: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
 INFO drops: https://www.mycollectables.com.au via shopify -> 4350 collectible products (628 colorized)
 INFO drops: https://www.directcoins.com.au via shopify -> 618 collectible products (124 colorized)
 INFO drops: https://cdncoin.com via shopify -> 801 collectible products (28 colorized)
-INFO drops: https://www.apmex.com -> 436 product links, 40 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
-INFO drops: https://www.apmex.com via generic -> 431 collectible products (132 colorized)
-INFO drops: https://sdbullion.com -> 191 product links, 40 pages fetched, HTTP errors {404: 2}, 36 without readable stock status, 0 skipped (plain bullion)
+INFO drops: https://www.apmex.com -> 446 product links, 150 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
+INFO drops: https://www.apmex.com via generic -> 436 collectible products (133 colorized)
+INFO drops: https://sdbullion.com -> 191 product links, 150 pages fetched, HTTP errors {404: 2}, 28 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://sdbullion.com via generic -> 154 collectible products (24 colorized)
 INFO drops: https://bullionexchanges.com -> 11 product links, 11 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://bullionexchanges.com via generic -> 11 collectible products (11 colorized)
@@ -20,10 +20,10 @@ WARNING drops: listing https://www.moneymetals.com/buy/silver/coins/collectible-
 WARNING drops: https://www.moneymetals.com: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
 WARNING drops: listing https://www.bullionbypost.co.uk/silver-coins/2026-silver-coins/ -> HTTP 403
 WARNING drops: https://www.bullionbypost.co.uk: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
-INFO drops: https://www.moderncoinmart.com via woocommerce -> 2805 collectible products (10 colorized)
-INFO drops: https://www.pinehurstcoins.com via woocommerce -> 2680 collectible products (11 colorized)
+INFO drops: https://www.moderncoinmart.com via woocommerce -> 2799 collectible products (10 colorized)
+INFO drops: https://www.pinehurstcoins.com via woocommerce -> 2669 collectible products (11 colorized)
 WARNING drops: https://www.intagliomint.com: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
-INFO drops: https://www.libertycoin.com via woocommerce -> 143 collectible products (1 colorized)
+INFO drops: https://www.libertycoin.com via woocommerce -> 150 collectible products (1 colorized)
 INFO drops: https://www.goldsilver.com via woocommerce -> 6 collectible products (0 colorized)
 WARNING drops: https://www.libertymint.com: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
 INFO drops: https://www.summitmetals.com via shopify -> 69 collectible products (0 colorized)
@@ -34,25 +34,56 @@ INFO drops: https://www.melbournecoins.com.au via shopify -> 777 collectible pro
 INFO drops: https://www.goldstackers.com.au via woocommerce -> 9 collectible products (0 colorized)
 INFO drops: https://www.nzmint.com via shopify -> 17 collectible products (0 colorized)
 INFO drops: https://www.bullionmart.ca via woocommerce -> 1606 collectible products (67 colorized)
-INFO drops: https://www.goldenstatemint.com -> 395 product links, 2 pages fetched, HTTP errors none, 1 without readable stock status, 0 skipped (plain bullion)
+INFO drops: https://www.goldenstatemint.com -> 395 product links, 68 pages fetched, HTTP errors none, 1 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://www.goldenstatemint.com via generic -> 67 collectible products (4 colorized)
-INFO drops: https://www.texmetals.com -> 522 product links, 30 pages fetched, HTTP errors none, 28 without readable stock status, 0 skipped (plain bullion)
+INFO drops: https://www.texmetals.com -> 522 product links, 112 pages fetched, HTTP errors none, 28 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://www.texmetals.com via generic -> 92 collectible products (3 colorized)
-INFO drops: https://www.boldpreciousmetals.com -> 946 product links, 40 pages fetched, HTTP errors none, 6 without readable stock status, 2 skipped (plain bullion)
+INFO drops: https://www.boldpreciousmetals.com -> 946 product links, 150 pages fetched, HTTP errors none, 1 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://www.boldpreciousmetals.com via generic -> 380 collectible products (60 colorized)
-INFO drops: https://www.govmint.com -> 16711 product links, 40 pages fetched, HTTP errors {406: 30}, 0 without readable stock status, 0 skipped (plain bullion)
-INFO drops: https://www.govmint.com via generic -> 465 collectible products (55 colorized)
-INFO drops: https://www.perthmint.com -> 1440 product links, 40 pages fetched, HTTP errors none, 0 without readable stock status, 12 skipped (plain bullion)
+INFO drops: https://www.govmint.com -> 16711 product links, 150 pages fetched, HTTP errors {406: 150}, 0 without readable stock status, 0 skipped (plain bullion)
+WARNING drops: https://www.govmint.com: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
+WARNING drops: https://www.perthmint.com/shop/bullion/bullion-coins/225th-anniversary-of-australian-proclamation-coins-pillar-dollar-2025-1oz-silver-bullion-coin/ -> HTTPSConnectionPool(host='www.perthmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.perthmint.com/shop/collector-coins/coins/wonders-of-australia-the-outback-2026-1oz-gold-proof-opal-coin/ -> HTTPSConnectionPool(host='www.perthmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.perthmint.com/shop/collector-coins/coins/wonders-of-australia-the-outback-2026-1oz-silver-coloured-coin-in-card/ -> HTTPSConnectionPool(host='www.perthmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.perthmint.com/shop/bullion/bullion-coins/lunar-horse-2026-1oz-silver-rectangular-individual-bullion-coin/ -> HTTPSConnectionPool(host='www.perthmint.com', port=443): Read timed out. (read timeout=30)
+INFO drops: https://www.perthmint.com -> 1440 product links, 146 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://www.perthmint.com via generic -> 369 collectible products (96 colorized)
-INFO drops: https://www.thecoinshop.com.au -> 154 product links, 40 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
+INFO drops: https://www.thecoinshop.com.au -> 154 product links, 65 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://www.thecoinshop.com.au via generic -> 75 collectible products (15 colorized)
-INFO drops: https://www.royalmint.com -> 7637 product links, 40 pages fetched, HTTP errors none, 1 without readable stock status, 0 skipped (plain bullion)
+WARNING drops: sitemap https://www.royalmint.com/sitemap.xml?bundle=commerce&batch=26 -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: sitemap https://www.royalmint.com/sitemap.xml?bundle=commerce&batch=27 -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: sitemap https://www.royalmint.com/sitemap.xml?bundle=commerce&batch=32 -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: sitemap https://www.royalmint.com/sitemap.xml?bundle=commerce&batch=34 -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: sitemap https://www.royalmint.com/sitemap.xml?bundle=commerce&batch=39 -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/ancient-historic/trial-of-the-pyx/Freddie-Mercury-2025-UK-1-4oz-Gold-Proof-Coin/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/ancient-historic/trial-of-the-pyx/Iron-Maiden-2025-UK-1-4oz-Gold-Proof-Coin/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/ancient-historic/trial-of-the-pyx/Lunar-Year-of-the-Snake-2025-UK-1-4oz-Gold-Proof-Coin/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/ancient-historic/trial-of-the-pyx/Monopoly-2025-UK-50p-Gold-Proof-Coin/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/ancient-historic/trial-of-the-pyx/Stories-of-Second-World-War-2025-UK-50p-Silver-Proof-Piedfort-Coin/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/ancient-historic/trial-of-the-pyx/The-80th-Anniversary-of-VE-Day-2025-UK-50p-Silver-Proof-Coin/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/ancient-historic/trial-of-the-pyx/The-Four-Nations-2025-UK-1-10oz-Gold-Proof-Coin/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/ancient-historic/trial-of-the-pyx/The-Red-Arrows-2025-UK-1-4oz-Gold-Proof-Coin/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/ancient-historic/trial-of-the-pyx/The-Red-Arrows-2025-UK-50p-Gold-Proof-Coin/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/ancient-historic/trial-of-the-pyx/The-Red-Arrows-2025-UK-50p-Silver-Proof-Piedfort-Colour-Coin/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/commemorative/childhood-characters/the-snowman/the-snowman-2025-50p-gold-proof-coin/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/commemorative/childhood-characters/the-snowman/the-snowman-2026-50p-brilliant-uncirculated-colour-coin-signed/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/commemorative/childhood-characters/the-snowman/the-snowman-2026-50p-brilliant-uncirculated-colour-coin/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+WARNING drops: https://www.royalmint.com/shop/commemorative/childhood-characters/the-snowman/the-snowman-2026-limited-edition-signed-print/ -> HTTPSConnectionPool(host='www.royalmint.com', port=443): Read timed out. (read timeout=30)
+INFO drops: https://www.royalmint.com -> 7454 product links, 136 pages fetched, HTTP errors none, 1 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://www.royalmint.com via generic -> 468 collectible products (1 colorized)
-INFO drops: https://www.chards.co.uk -> 5744 product links, 40 pages fetched, HTTP errors {404: 1}, 0 without readable stock status, 11 skipped (plain bullion)
+INFO drops: https://www.chards.co.uk -> 5746 product links, 150 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://www.chards.co.uk via generic -> 312 collectible products (12 colorized)
-INFO drops: https://www.mdm.de -> 2718 product links, 40 pages fetched, HTTP errors none, 0 without readable stock status, 8 skipped (plain bullion)
+INFO drops: https://www.mdm.de -> 2722 product links, 150 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://www.mdm.de via generic -> 541 collectible products (0 colorized)
-INFO gallery pictures: 3420 recent launches, 3412 saved, 190 presale (42 new or changed, 2 aged out)
-INFO fast check: 31 stores read
+INFO gallery pictures: 3455 recent launches, 3447 saved, 180 presale (112 new or changed, 2 aged out)
+WARNING reddit: 403 Client Error: Blocked for url: https://www.reddit.com/r/Silverbugs/search.json?q=colorized+OR+colourized+OR+colorised+OR+colourised&restrict_sr=1&sort=new&t=week&limit=100
+INFO drops       None  Availability cohorts only; no inferred unit sales or composite score
+INFO ebay        None  Asking prices/listing supply only; completed purchases are reported separately
+INFO attention   41.5  ok
+INFO silver      52.2  ok
+INFO calendar    68.5  ok
+INFO INDEX None (INSUFFICIENT EVIDENCE), coverage 0%
 INFO hot groups: 280 groups ranked -> data/hot_groups.csv
-INFO gallery: 2955 releases in the last 90 days, 2946 with a picture -> docs/releases.html
+INFO dashboard written to /home/runner/work/silver-market-heat-index/silver-market-heat-index/docs/index.html
+INFO gallery: 2990 releases in the last 90 days, 2981 with a picture -> docs/releases.html
+INFO telegram: message sent
