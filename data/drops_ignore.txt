@@ -780,6 +780,7 @@ https://www.boldpreciousmetals.com/product/59/2020-james-bond-no-time-to-die-1-o
 https://www.boldpreciousmetals.com/product/61/2015-gold-american-eagle-1-10-oz
 https://www.boldpreciousmetals.com/product/62/2016-gold-american-eagle-1-10-oz
 https://www.boldpreciousmetals.com/product/6326/2023-6-gram-coca-cola-silver-bottle-cap-coin
+https://www.boldpreciousmetals.com/product/6380/gold-world-english-memorial-sovereign-queen
 https://www.boldpreciousmetals.com/product/6733/sterling-silver-rhodium-plated-2-piece-cz-wedding-ring
 https://www.boldpreciousmetals.com/product/713/2020-silver-1-oz-australia-perth-brumby-bu
 https://www.boldpreciousmetals.com/product/717/2020-silver-1-oz-australia-perth-quokka-bu
@@ -875,10 +876,12 @@ https://www.boldpreciousmetals.com/product/9111/2026-1-4-oz-south-african-kruger
 https://www.boldpreciousmetals.com/product/9112/2026-1-oz-south-african-krugerrand-gold-coin
 https://www.boldpreciousmetals.com/product/9113/2026-1-2-oz-south-african-krugerrand-gold-coin
 https://www.boldpreciousmetals.com/product/9114/2026-1-20-oz-canadian-maple-leaf-gold-coin
+https://www.boldpreciousmetals.com/product/9117/1-oz-valcambi-palladium-bar
 https://www.boldpreciousmetals.com/product/9119/2026-1-oz-american-silver-eagle-monster-box
 https://www.boldpreciousmetals.com/product/9121/2026-1-10-oz-australian-kookaburra-gold-coin-bu
 https://www.boldpreciousmetals.com/product/9122/2026-1-10-oz-australian-kookaburra-platinum-coin
 https://www.boldpreciousmetals.com/product/9124/2026-25-gram-canada-maple-leaf-gold-coin-25x1-gram
+https://www.boldpreciousmetals.com/product/9130/10-oz-bull-and-bear-silver-bar-gsm
 https://www.boldpreciousmetals.com/product/9131/100-gram-valcambi-palladium-bar
 https://www.boldpreciousmetals.com/product/9132/1-2-gram-valcambi-gold-bar
 https://www.boldpreciousmetals.com/product/9133/1-2-oz-valcambi-gold-bar
@@ -1259,6 +1262,7 @@ https://www.chards.co.uk/1980-silver-ten-roubles-russian-reindeer-racing/573
 https://www.chards.co.uk/1981-gold-sovereign-elizabeth-ii/8122
 https://www.chards.co.uk/1982-gold-sovereign-elizabeth-ii-/8123
 https://www.chards.co.uk/1984-gold-krugerrand-quarter-ounce-coin/1126
+https://www.chards.co.uk/1986-gold-eagle-half-ounce-coin/1185
 https://www.chards.co.uk/1986-gold-eagle-tenth-ounce-coin/1168
 https://www.chards.co.uk/1986-silver-eagle-one-ounce-bullion-coin/697
 https://www.chards.co.uk/1987-gold-britannia-one-ounce-bullion-coin/1112
@@ -1268,6 +1272,7 @@ https://www.chards.co.uk/1987-tenth-ounce-gold-britannia-coin/1109
 https://www.chards.co.uk/1988-gold-eagle-half-ounce-coin/1179
 https://www.chards.co.uk/1988-silver-eagle-one-ounce-bullion-coin/699
 https://www.chards.co.uk/1988-silver-maple-one-ounce-bullion-coin/757
+https://www.chards.co.uk/1989-gold-eagle-quarter-ounce-coin/1197
 https://www.chards.co.uk/1989-gold-eagle-tenth-ounce-coin/1170
 https://www.chards.co.uk/1989-silver-eagle-one-ounce-bullion-coin/700
 https://www.chards.co.uk/1989-silver-maple-one-ounce-bullion-coin/758
@@ -1281,9 +1286,11 @@ https://www.chards.co.uk/1992-gold-1-oz-bullion-maple-leaf-coin-canada/1052
 https://www.chards.co.uk/1992-gold-eagle-tenth-ounce-coin/1177
 https://www.chards.co.uk/1992-silver-eagle-one-ounce-bullion-coin/703
 https://www.chards.co.uk/1992-silver-maple-one-ounce-coin/1063
+https://www.chards.co.uk/1993-gold-eagle-half-ounce-coin/1184
 https://www.chards.co.uk/1993-gold-eagle-tenth-ounce-coin/1178
 https://www.chards.co.uk/1993-silver-eagle-one-ounce-bullion-coin/705
 https://www.chards.co.uk/1993-silver-maple-one-ounce-bullion-coin/755
+https://www.chards.co.uk/1994-gold-eagle-half-ounce-coin/1183
 https://www.chards.co.uk/1994-gold-eagle-tenth-ounce-coin/1172
 https://www.chards.co.uk/1994-gold-quarter-ounce-krugerrand-coin-south-africa/1124
 https://www.chards.co.uk/1994-silver-eagle-one-ounce-bullion-coin/706
@@ -1317,6 +1324,7 @@ https://www.chards.co.uk/1oz-silver-maple-coin-secondary-market/651
 https://www.chards.co.uk/2-gram-gold-bullion-bar/631
 https://www.chards.co.uk/20-gram-gold-bullion-bar/624
 https://www.chards.co.uk/2000-gold-britannia-one-ounce-bullion-coin/1105
+https://www.chards.co.uk/2000-gold-eagle-tenth-ounce-coin/1192
 https://www.chards.co.uk/2000-gold-half-sovereign-elizabeth-ii-unc/872
 https://www.chards.co.uk/2000-gold-sovereign-elizabeth-ii-unc-london/312
 https://www.chards.co.uk/2000-silver-britannia-one-ounce-bullion-coin/741
@@ -1325,30 +1333,38 @@ https://www.chards.co.uk/2001-gold-half-sovereign-elizabeth-ii-unc/870
 https://www.chards.co.uk/2001-gold-sovereign-elizabeth-ii-bullion/791
 https://www.chards.co.uk/2001-silver-eagle-one-ounce-bullion-coin/712
 https://www.chards.co.uk/2001-silver-maple-one-ounce-coin/1068
+https://www.chards.co.uk/2002-gold-eagle-quarter-ounce-coin/1196
+https://www.chards.co.uk/2002-gold-eagle-tenth-ounce-coin/1193
 https://www.chards.co.uk/2002-gold-half-sovereign-shield-back-elizabeth-ii-unc/868
 https://www.chards.co.uk/2002-gold-sovereign-elizabeth-ii-unc/790
 https://www.chards.co.uk/2002-silver-britannia-one-ounce-coin/742
 https://www.chards.co.uk/2002-silver-eagle-one-ounce-bullion-coin/714
 https://www.chards.co.uk/2002-silver-maple-one-ounce-coin/1070
+https://www.chards.co.uk/2003-gold-eagle-tenth-ounce-coin/1186
 https://www.chards.co.uk/2003-gold-half-sovereign-elizabeth-ii-unc/866
 https://www.chards.co.uk/2003-gold-sovereign-elizabeth-ii-unc/789
 https://www.chards.co.uk/2003-silver-eagle-one-ounce-bullion-coin/715
 https://www.chards.co.uk/2003-silver-maple-one-ounce-bullion-coin/753
+https://www.chards.co.uk/2004-gold-eagle-tenth-ounce-coin/1190
 https://www.chards.co.uk/2004-gold-half-sovereign-elizabeth-ii-unc/864
 https://www.chards.co.uk/2004-gold-sovereign-elizabeth-ii-unc/1145
 https://www.chards.co.uk/2004-silver-britannia-one-ounce-bullion-coin/739
 https://www.chards.co.uk/2004-silver-eagle-one-ounce-bullion-coin/716
 https://www.chards.co.uk/2004-silver-maple-one-ounce-coin/1069
 https://www.chards.co.uk/2005-elizabeth-ii-half-sovereign-gold-bullion-coin/862
+https://www.chards.co.uk/2005-gold-eagle-tenth-ounce-coin/1187
 https://www.chards.co.uk/2005-gold-sovereign-elizabeth-ii-sydney-mint-bullion-coin/1150
 https://www.chards.co.uk/2005-gold-sovereign-elizabeth-ii-unc/614
 https://www.chards.co.uk/2005-silver-eagle-one-ounce-bullion-coin/718
 https://www.chards.co.uk/2005-silver-maple-one-ounce-coin/1071
+https://www.chards.co.uk/2006-gold-eagle-tenth-ounce-coin/1194
 https://www.chards.co.uk/2006-gold-half-sovereign-elizabeth-ii-unc/860
 https://www.chards.co.uk/2006-gold-sovereign-elizabeth-ii-unc/788
 https://www.chards.co.uk/2006-silver-eagle-one-ounce-bullion-coin/717
 https://www.chards.co.uk/2006-silver-maple-one-ounce-bullion-coin/752
 https://www.chards.co.uk/2007-gold-britannia-one-ounce-bullion-coin/1111
+https://www.chards.co.uk/2007-gold-eagle-half-ounce-coin/1182
+https://www.chards.co.uk/2007-gold-eagle-tenth-ounce-coin/1188
 https://www.chards.co.uk/2007-gold-half-sovereign-elizabeth-ii-unc/858
 https://www.chards.co.uk/2007-gold-sovereign-elizabeth-ii-unc/787
 https://www.chards.co.uk/2007-silver-eagle-one-ounce-bullion-coin/719
@@ -1356,6 +1372,7 @@ https://www.chards.co.uk/2007-silver-maple-one-ounce-bullion-coin/751
 https://www.chards.co.uk/2008-gold-1-oz-bullion-maple-leaf-coin-canada/1152
 https://www.chards.co.uk/2008-gold-britannia-one-ounce-bullion-coin/1110
 https://www.chards.co.uk/2008-gold-eagle-half-ounce-coin/1181
+https://www.chards.co.uk/2008-gold-eagle-tenth-ounce-coin/1191
 https://www.chards.co.uk/2008-gold-half-sovereign-elizabeth-ii-unc/854
 https://www.chards.co.uk/2008-gold-sovereign-elizabeth-ii-unc-london/313
 https://www.chards.co.uk/2008-silver-britannia-one-ounce-bullion-coin/737
@@ -1381,6 +1398,7 @@ https://www.chards.co.uk/2010-silver-eagle-one-ounce-bullion-coin/725
 https://www.chards.co.uk/2010-silver-koala-one-ounce-bullion-coin/499
 https://www.chards.co.uk/2010-silver-maple-one-ounce-coin/1061
 https://www.chards.co.uk/2010-silver-philharmonic-one-ounce-coin/1053
+https://www.chards.co.uk/2011-gold-eagle-tenth-ounce-coin/1189
 https://www.chards.co.uk/2011-gold-maple-one-ounce-coin/645
 https://www.chards.co.uk/2011-gold-panda-one-ounce-bullion-coin/480
 https://www.chards.co.uk/2011-gold-sovereign-elizabeth-ii-unc-london/315
@@ -1390,6 +1408,7 @@ https://www.chards.co.uk/2011-silver-koala-one-ounce-bullion-coin/500
 https://www.chards.co.uk/2011-silver-koala-ten-ounce-bullion-coin/508
 https://www.chards.co.uk/2011-silver-maple-one-ounce-coin/1060
 https://www.chards.co.uk/2011-silver-philharmonic-one-ounce-coin/1054
+https://www.chards.co.uk/2012-gold-eagle-tenth-ounce-coin/1195
 https://www.chards.co.uk/2012-gold-quarter-ounce-krugerrand-coin-south-africa/1127
 https://www.chards.co.uk/2012-silver-eagle-one-ounce-bullion-coin/727
 https://www.chards.co.uk/2012-silver-koala-half-ounce-bullion-coin/553
@@ -1802,6 +1821,7 @@ https://www.goldenstatemint.com/1-oz-America-First-V1-BU-Silver-Round-2026.html
 https://www.goldenstatemint.com/1-oz-America-First-V2-BU-Silver-Round-2026.html
 https://www.goldenstatemint.com/1-oz-American-Gold-Buffalo-Coin-BU-Random-Year.html
 https://www.goldenstatemint.com/1-oz-American-Gold-Eagle-Coin-BU-Random-Year.html
+https://www.goldenstatemint.com/1-oz-American-Silver-Eagle-Coin-BU-Varied-Random-Year.html
 https://www.goldenstatemint.com/1-oz-Argor-Heraeus-9995-Fine-Platinum-Bullion-Bar.html
 https://www.goldenstatemint.com/1-oz-Austrian-Gold-Philharmonic-Coin-Random-Year.html
 https://www.goldenstatemint.com/1-oz-Austrian-Philharmonic-Silver-Coin.html
@@ -1879,6 +1899,7 @@ https://www.goldenstatemint.com/1-oz-Sic-Semper-Tyrannis-Copper-Round-2026.html
 https://www.goldenstatemint.com/1-oz-Silver-BULLion-Round-2026.html
 https://www.goldenstatemint.com/1-oz-Sitting-Bull-BU-Silver-Round-2026.html
 https://www.goldenstatemint.com/1-oz-Sitting-Bull-Copper-Round-2026.html
+https://www.goldenstatemint.com/1-oz-South-African-Gold-Krugerrand-Coin-Random-Year.html
 https://www.goldenstatemint.com/1-oz-Tecumseh-BU-Silver-Round-2026.html
 https://www.goldenstatemint.com/1-oz-Tecumseh-Copper-Round-2026.html
 https://www.goldenstatemint.com/1-oz-Trivium-Girls-BU-Silver-Round-2026.html
@@ -1965,6 +1986,7 @@ https://www.goldenstatemint.com/100-oz-Dillon-Gage-Silver-Bar.html
 https://www.goldenstatemint.com/100-oz-Engelhard-Silver-Bar.html
 https://www.goldenstatemint.com/100-oz-Johnson-Matthey-Silver-Bar.html
 https://www.goldenstatemint.com/100-oz-LBMA-Brands-Silver-Bar-Random-Design.html
+https://www.goldenstatemint.com/100-oz-Royal-Canadian-Mint-RCM-Silver-Bar.html
 https://www.goldenstatemint.com/1908-Hungary-100-Korona-Gold-Coin-AU.html
 https://www.goldenstatemint.com/1l4-oz-Incuse-Indian-Copper-Bullion-Round-999-Fine.html
 https://www.goldenstatemint.com/2-5-Gram-Valcambi-Gold-Bar-in-Assay-Card.html
@@ -2447,6 +2469,7 @@ https://www.mdm.de/1oz-silbermuenze-ounce-of-luck
 https://www.mdm.de/1oz-silver-eagle-muenze-usa-stempelglanz
 https://www.mdm.de/2-1-2-euro-belgien-2021-messing-bierkultur
 https://www.mdm.de/2-dm-ahren-komplett
+https://www.mdm.de/2-euro-100-jahre-rundfunk-yleisradio
 https://www.mdm.de/2-euro-2021-belgien-bleu
 https://www.mdm.de/2-euro-2021-estland-fu-voelker
 https://www.mdm.de/2-euro-2021-finnland-aland
@@ -2456,6 +2479,7 @@ https://www.mdm.de/2-euro-2023-frankreich-gedenkmuenzen-olympia-paris-2024
 https://www.mdm.de/2-euro-2023-monaco-100-geburtstag-fuerst-rainer-iii
 https://www.mdm.de/2-euro-2025-100-geburtstag-theodorakis
 https://www.mdm.de/2-euro-50-jahre-elysee-vertrag
+https://www.mdm.de/2-euro-akademie-athen
 https://www.mdm.de/2-euro-andorra-2016-25-jahre-rundfunk
 https://www.mdm.de/2-euro-andorra-2020-2-ibero-amerika-gipfel
 https://www.mdm.de/2-euro-andorra-2021-kroenung-meritxell
@@ -2554,6 +2578,7 @@ https://www.mdm.de/2-euro-gedenkmuenze-vatikan-2023-kupfer-nickel-alessandro-man
 https://www.mdm.de/2-euro-gedenkmuenzen-30j-mauerfall
 https://www.mdm.de/2-euro-gedenkmuenzen-bundesrat
 https://www.mdm.de/2-euro-gedenkmuenzen-frankreich-2023-kupfer-herkules-notre-dame-1-1
+https://www.mdm.de/2-euro-gedenkmuenzen-kleinstaaten
 https://www.mdm.de/2-euro-gedenkmuenzen-olympia-paris-2024-gruppe
 https://www.mdm.de/2-euro-gedenkmuneze-2024-slowakei-100-jahre-kosice-marathon
 https://www.mdm.de/2-euro-genscher-2027
@@ -3164,6 +3189,7 @@ https://www.mdm.de/byzanz-das-tausendjaehrige-reich
 https://www.mdm.de/china-2026-goldmuenze-panda-500-yuan
 https://www.mdm.de/china-2026-silbermuenze-chinesischer-drache
 https://www.mdm.de/china-porzellan-geschirr-schiffswrack-tek-sing
+https://www.mdm.de/chinesische-gluecksmuenze
 https://www.mdm.de/christentum-echte-roemische-bronzemuenze
 https://www.mdm.de/coin-presenter-deutsche-muenzen
 https://www.mdm.de/constantinopolis-follis-3
@@ -3364,6 +3390,7 @@ https://www.mdm.de/feingoldbarren-1175-jahre-essen-helmut-rahn
 https://www.mdm.de/feingoldbarren-1175-jahre-essen-ruhrpott-barren
 https://www.mdm.de/feingoldbarren-40-jahre-ddr
 https://www.mdm.de/feingoldbarren-abschied-dmark
+https://www.mdm.de/feingoldbarren-hand-der-fatima
 https://www.mdm.de/feingoldbarren-hochzeit-geburt-weihnachten-glueck
 https://www.mdm.de/feingoldbarren-reserva-helvetia
 https://www.mdm.de/feingoldmuenze-coca-cola-weihnachtsruck
@@ -3562,6 +3589,8 @@ https://www.mdm.de/goldmuenze-fifa-wm-2026-guadelajara
 https://www.mdm.de/goldmuenze-fifa-wm-2026-mexiko-stadt
 https://www.mdm.de/goldmuenze-frankreich-10-francs-napoleon
 https://www.mdm.de/goldmuenze-frankreich-1899-1914-marianne-10-francs
+https://www.mdm.de/goldmuenze-frankreich-20-francs-karl
+https://www.mdm.de/goldmuenze-frankreich-louis-dor
 https://www.mdm.de/goldmuenze-frankreich-napoleon-bonaparte-1809-1814-20-francs
 https://www.mdm.de/goldmuenze-goldx-osmium-phoenix-2026
 https://www.mdm.de/goldmuenze-grossbritannien-edward
@@ -3661,6 +3690,7 @@ https://www.mdm.de/italien-umberto-i-20lire-1879-1897-fb21
 https://www.mdm.de/jack-the-ripper-penny-grossbritannien
 https://www.mdm.de/jahrgangssatz-der-deutschen-silber-gedenkmuenzen-2021-in-stempelglanz
 https://www.mdm.de/jahrgangssatz-der-deutschen-silber-gedenkmuenzen-2024
+https://www.mdm.de/japan-50-sen-1906-1912-kaiser-meiji
 https://www.mdm.de/japan-meji-2-bu-1868-69-fb-21-allg-exp
 https://www.mdm.de/japan-silbermuenze-shu
 https://www.mdm.de/japan-strahlensonne-50-sen-1906-12-km-31
@@ -3966,6 +3996,7 @@ https://www.mdm.de/roemisches-reich-maximinus-i-sesterz
 https://www.mdm.de/roemisches-reich-muenze-hadrian-as
 https://www.mdm.de/romisches-kaiserreich-konstantin-der-grosse
 https://www.mdm.de/royal-tudor-beasts-muenzen-greyhound
+https://www.mdm.de/rundreise-durch-europa
 https://www.mdm.de/russland-1rubel-1895-1915-nikolaus-ii
 https://www.mdm.de/russland-rubel-katharina-die-2-silbermuenze-1762-1796
 https://www.mdm.de/sachsen-2-mark-1909
@@ -4348,8 +4379,15 @@ https://www.perthmint.com/shop/bullion/cast-bars/perth-mint-10oz-silver-cast-bar
 https://www.perthmint.com/shop/bullion/cast-bars/perth-mint-1oz-gold-cast-bar/
 https://www.perthmint.com/shop/bullion/cast-bars/perth-mint-5-oz-gold-cast-bar/
 https://www.perthmint.com/shop/bullion/dragon-2022-1oz-silver-rectangular-bullion-coin-in-pouch/
+https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-100g-minted-gold-bar/
 https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-10oz-minted-gold-bar/
+https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-1g-minted-gold-bar/
 https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-1oz-minted-gold-bar/
+https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-1oz-minted-silver-bar-in-pouch/
+https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-1oz-minted-silver-bars-in-tube/
+https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-20g-minted-gold-bar/
+https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-50g-minted-gold-bar/
+https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-5g-minted-gold-bar/
 https://www.royalmint.com/annual-sets/2027-annual-sets/100-years-of-the-proms-on-the-bbc/
 https://www.royalmint.com/annual-sets/2027-annual-sets/100-years-of-the-ryder-cup/
 https://www.royalmint.com/annual-sets/2027-annual-sets/150-years-of-the-championships-wimbledon/
@@ -4566,6 +4604,8 @@ https://www.royalmint.com/shop/world/2026-1oz-Silver-FIFA-World-Cup-Trophy-Repli
 https://www.royalmint.com/sovereign/all/the-five-sovereign-piece-2025-brilliant-uncirculated-coin/
 https://www.royalmint.com/sovereign/all/the-five-sovereign-piece-2026-brilliant-uncirculated-coin/
 https://www.royalmint.com/sovereign/all/the-fives-sovereign-piece-2027-brilliant-uncirculated-coin/
+https://www.royalmint.com/sovereign/bullion/2026-sovereign-bundle/
+https://www.royalmint.com/sovereign/bullion/the-sovereign-2027-twenty-five-bullion-coin-tube/
 https://www.royalmint.com/sovereign/bullion/ukb27dsc-the-double-sovereign-2027-gold-bullion-coin/
 https://www.royalmint.com/sovereign/bullion/ukb27dso-the-double-sovereign-2027-gold-bullion-coin-in-blister/
 https://www.royalmint.com/sovereign/bullion/ukb27hsc-the-half-sovereign-2027-gold-bullion-coin/
@@ -4574,3 +4614,5 @@ https://www.royalmint.com/sovereign/bullion/ukb27qsbo-the-quarter-sovereign-2027
 https://www.royalmint.com/sovereign/bullion/ukb27qso-the-quarter-sovereign-2027-gold-bullion-coin/
 https://www.royalmint.com/sovereign/bullion/ukb27svbo-the-sovereign-2027-gold-bullion-coin-in-blister/
 https://www.royalmint.com/sovereign/bullion/ukb27svc-the-sovereign-2027-gold-bullion-coin/
+https://www.royalmint.com/sovereign/bullion/ukb27svot-the-sovereign-2027-ten-bullion-coin-tube/
+https://www.royalmint.com/the-royal-tudor-beasts/greyhound-of-richmond/the-greyhound-of-richmond-2025-5-pound-brilliant-uncirculated-coin/
