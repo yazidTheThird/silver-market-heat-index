@@ -781,7 +781,9 @@ https://www.boldpreciousmetals.com/product/443/2020-silver-great-britain-britann
 https://www.boldpreciousmetals.com/product/4479/1-oz-scottsdale-omnia-silver-round
 https://www.boldpreciousmetals.com/product/4571/2024-gold-world-english-sovereign-king
 https://www.boldpreciousmetals.com/product/458/2020-silver-great-britain-britannia-1-10-oz
+https://www.boldpreciousmetals.com/product/459/silver-1-oz-buffalo-bar
 https://www.boldpreciousmetals.com/product/460/2018-silver-1-oz-australia-perth-rectangular-dragon-coin
+https://www.boldpreciousmetals.com/product/4849/1-oz-buffalo-silver-round-silvertowne
 https://www.boldpreciousmetals.com/product/4885/1-oz-heraeus-palladium-bar
 https://www.boldpreciousmetals.com/product/59/2020-james-bond-no-time-to-die-1-oz-gold-bar
 https://www.boldpreciousmetals.com/product/61/2015-gold-american-eagle-1-10-oz
@@ -856,6 +858,7 @@ https://www.boldpreciousmetals.com/product/9071/2026-1-oz-austrian-silver-philha
 https://www.boldpreciousmetals.com/product/9075/2026-1-oz-australian-kangaroo-silver-monster-box
 https://www.boldpreciousmetals.com/product/9076/2026-1-oz-australian-kangaroo-silver-tube
 https://www.boldpreciousmetals.com/product/9077/2026-1-oz-american-eagle-silver-coin
+https://www.boldpreciousmetals.com/product/9079/1-kilo-silvertowne-pony-express-silver-cast-bar
 https://www.boldpreciousmetals.com/product/9080/2026-1-oz-american-eagle-gold-coin
 https://www.boldpreciousmetals.com/product/9081/2026-1-10-oz-american-eagle-gold-coin
 https://www.boldpreciousmetals.com/product/9082/2026-1-2-oz-american-eagle-gold-coin
@@ -866,11 +869,15 @@ https://www.boldpreciousmetals.com/product/9086/2026-1-10-oz-canadian-maple-leaf
 https://www.boldpreciousmetals.com/product/9087/2026-1-4-oz-canadian-maple-leaf-gold-coin
 https://www.boldpreciousmetals.com/product/9088/2026-1-2-oz-canadian-maple-leaf-gold-coin
 https://www.boldpreciousmetals.com/product/9089/2026-1-oz-australian-kangaroo-platinum-coin
+https://www.boldpreciousmetals.com/product/9090/100-gram-royal-canadian-mint-rcm-gold-bar
 https://www.boldpreciousmetals.com/product/9091/2026-1-oz-austrian-gold-philharmonic-coin
 https://www.boldpreciousmetals.com/product/9092/2026-1-10-oz-austrian-philharmonic-gold-coin
 https://www.boldpreciousmetals.com/product/9093/2026-1-2-oz-austrian-philharmonic-gold-coin
 https://www.boldpreciousmetals.com/product/9094/2026-1-25-oz-austrian-philharmonic-gold-coin
 https://www.boldpreciousmetals.com/product/9095/2026-1-4-oz-austrian-philharmonic-gold-coin
+https://www.boldpreciousmetals.com/product/9096/10-oz-british-britannia-and-liberty-9999-silver-bar
+https://www.boldpreciousmetals.com/product/9097/1-oz-british-britannia-and-liberty-9999-silver-bar
+https://www.boldpreciousmetals.com/product/9098/1-oz-british-britannia-and-liberty-9999-gold-bar
 https://www.boldpreciousmetals.com/product/9101/2026-1-oz-south-africa-krugerrand-silver-coin
 https://www.boldpreciousmetals.com/product/9103/2026-1-oz-british-lion-and-american-eagle-silver-coin
 https://www.boldpreciousmetals.com/product/9104/2026-1-2-oz-british-lion-and-american-eagle-silver-coin
@@ -1527,6 +1534,7 @@ https://www.chards.co.uk/2025-Asahi-Year-of-The-Snake-1-oz-Silver-Bullion-Bar/22
 https://www.chards.co.uk/2025-Britannia-quarter-oz-Gold-Bullion-Coin-In-Sleeve/22688
 https://www.chards.co.uk/2025-Britannia-tenth-oz-Gold-Bullion-Coin-sm-In-Sleeve/22575
 https://www.chards.co.uk/2025-UK-queens-panther-2-oz-silver-bullion-coin-preowned/21769
+https://www.chards.co.uk/2025-Wedge-Tailed-Eagle-1-Ounce-Silver-Bullion-Coin/23601
 https://www.chards.co.uk/2025-Year-of-the-Dragon-1-oz-Silver-Bullion-Bar-Pre-Owned/23001
 https://www.chards.co.uk/2025-american-buffalo-1-oz-gold-bullion-coin/21262
 https://www.chards.co.uk/2025-american-eagle-1-oz-gold-bullion-coin/21261
@@ -3280,6 +3288,7 @@ https://www.mdm.de/deutsche-10-dm-silber-gedenkmuenzen1972-komplett
 https://www.mdm.de/deutsche-20-euro-silber-gedenkmuenze-175-jahre-deutschlandlied
 https://www.mdm.de/deutsche-euro-gedenkmuenzen-2023-jahrgangssatz
 https://www.mdm.de/deutsche-euro-gedenkmuenzen-ab-2002
+https://www.mdm.de/deutsche-euro-muenzen-innovation
 https://www.mdm.de/deutsche-euro-muenzen-praegetechnik-innovation
 https://www.mdm.de/deutsche-fussball-wm-100-euro-gold-2005-gruppe
 https://www.mdm.de/deutsche-gold-euro-2004-unesco-weltkulturerbestadt-bamberg-2067
@@ -3571,6 +3580,7 @@ https://www.mdm.de/goldbarren-freiheit-9-november-1989-1
 https://www.mdm.de/goldbarren-geiger-original-in-kapsel
 https://www.mdm.de/goldbarren-global-bullion-2026
 https://www.mdm.de/goldbarren-gluecksbringer-glueckssymbole
+https://www.mdm.de/goldbarren-handball-wm-27
 https://www.mdm.de/goldbarren-harry-potter-der-auserwaehlte
 https://www.mdm.de/goldbarren-harry-potter-goldenes-trio
 https://www.mdm.de/goldbarren-holstein
@@ -3624,6 +3634,7 @@ https://www.mdm.de/goldmuenze-hamburg-20mark-1875-1889
 https://www.mdm.de/goldmuenze-hessen-ludwig-lll-20-mark
 https://www.mdm.de/goldmuenze-italien-20-lire-victor-emanuel-ii-1862-1878
 https://www.mdm.de/goldmuenze-love-you-to-the-moon-and-back
+https://www.mdm.de/goldmuenze-merry-christmas
 https://www.mdm.de/goldmuenze-mongolei-2026-dschingis-khan
 https://www.mdm.de/goldmuenze-muenchen-residenz
 https://www.mdm.de/goldmuenze-napoleon-20-france
