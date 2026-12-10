@@ -3,18 +3,18 @@
     {
       "segment": "Colorized silver Eagles",
       "current": {
-        "eligible": 1,
+        "eligible": 0,
         "unavailable": 0,
         "unknown": 0
       },
       "previous": {
-        "eligible": 1,
+        "eligible": 2,
         "unavailable": 0,
         "unknown": 0
       },
-      "matched_stores": 1,
-      "matched_current": 1,
-      "matched_previous": 1,
+      "matched_stores": 0,
+      "matched_current": 0,
+      "matched_previous": 0,
       "change_pp": null,
       "confidence": "Insufficient evidence"
     },
@@ -26,13 +26,13 @@
         "unknown": 0
       },
       "previous": {
-        "eligible": 15,
-        "unavailable": 1,
+        "eligible": 10,
+        "unavailable": 0,
         "unknown": 0
       },
-      "matched_stores": 1,
-      "matched_current": 2,
-      "matched_previous": 1,
+      "matched_stores": 0,
+      "matched_current": 0,
+      "matched_previous": 0,
       "change_pp": null,
       "confidence": "Insufficient evidence"
     },
@@ -55,24 +55,24 @@
       "confidence": "Insufficient evidence"
     }
   ],
-  "fresh_stores": 29,
+  "fresh_stores": 31,
   "configured_stores": 37,
-  "fresh_listings": 28758,
-  "tracked_listings": 36064,
+  "fresh_listings": 28797,
+  "tracked_listings": 36081,
   "horizon_days": 7,
   "note": "Store-listing availability; not unit sales. Same product at different stores counts as separate listings.",
   "sales": [],
   "sales_error": "",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "methodology_version": 2,
   "snapshot": {
-    "colorized_tracked": 3238,
-    "tracked": 36064,
-    "available": 13640,
-    "unavailable": 15118,
-    "unknown": 7306,
-    "colorized_available": 1102,
-    "colorized_unavailable": 1759
+    "colorized_tracked": 3239,
+    "tracked": 36081,
+    "available": 13687,
+    "unavailable": 15110,
+    "unknown": 7284,
+    "colorized_available": 1179,
+    "colorized_unavailable": 1760
   },
   "collectors": [
     {
@@ -93,7 +93,7 @@
     {
       "store": "https://bullionsharks.com",
       "tracked": 63,
-      "fresh": 56
+      "fresh": 54
     },
     {
       "store": "https://popcoins.store",
@@ -117,18 +117,18 @@
     },
     {
       "store": "https://www.apmex.com",
-      "tracked": 446,
-      "fresh": 0
+      "tracked": 463,
+      "fresh": 150
     },
     {
       "store": "https://sdbullion.com",
       "tracked": 173,
-      "fresh": 123
+      "fresh": 121
     },
     {
       "store": "https://bullionexchanges.com",
       "tracked": 16,
-      "fresh": 0
+      "fresh": 11
     },
     {
       "store": "https://www.providentmetals.com",
@@ -148,12 +148,12 @@
     {
       "store": "https://www.moderncoinmart.com",
       "tracked": 3699,
-      "fresh": 2792
+      "fresh": 2796
     },
     {
       "store": "https://www.pinehurstcoins.com",
       "tracked": 3502,
-      "fresh": 2658
+      "fresh": 2662
     },
     {
       "store": "https://www.intagliomint.com",
@@ -163,7 +163,7 @@
     {
       "store": "https://www.libertycoin.com",
       "tracked": 926,
-      "fresh": 162
+      "fresh": 160
     },
     {
       "store": "https://www.goldsilver.com",
@@ -178,7 +178,7 @@
     {
       "store": "https://www.summitmetals.com",
       "tracked": 70,
-      "fresh": 70
+      "fresh": 55
     },
     {
       "store": "https://www.highlandmint.com",
@@ -228,17 +228,17 @@
     {
       "store": "https://www.boldpreciousmetals.com",
       "tracked": 380,
-      "fresh": 173
+      "fresh": 149
     },
     {
       "store": "https://www.govmint.com",
       "tracked": 465,
-      "fresh": 1
+      "fresh": 3
     },
     {
       "store": "https://www.perthmint.com",
       "tracked": 373,
-      "fresh": 165
+      "fresh": 150
     },
     {
       "store": "https://www.thecoinshop.com.au",
@@ -248,39 +248,39 @@
     {
       "store": "https://www.royalmint.com",
       "tracked": 492,
-      "fresh": 181
+      "fresh": 149
     },
     {
       "store": "https://www.chards.co.uk",
       "tracked": 313,
-      "fresh": 167
+      "fresh": 150
     },
     {
       "store": "https://www.mdm.de",
       "tracked": 547,
-      "fresh": 173
+      "fresh": 150
     }
   ],
   "market": {
     "silver_spot": {
-      "value": 47.15,
-      "date": "2026-12-09"
+      "value": 46.26,
+      "date": "2026-12-10"
     },
     "silver_ret7_pct": {
-      "value": 6.6,
-      "date": "2026-12-09"
+      "value": 4.58,
+      "date": "2026-12-10"
     },
     "silver_ret30_pct": {
-      "value": -10.29,
-      "date": "2026-12-09"
+      "value": -11.98,
+      "date": "2026-12-10"
     },
     "ebay_colorized_listings": {
-      "value": 10914.0,
-      "date": "2026-12-09"
+      "value": 10908.0,
+      "date": "2026-12-10"
     },
     "ebay_collector_premium": {
-      "value": 1.292,
-      "date": "2026-12-09"
+      "value": 1.297,
+      "date": "2026-12-10"
     }
   }
 }
