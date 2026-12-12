@@ -1,5 +1,6 @@
 https://sdbullion.com/1-oz-american-gold-buffalo-coin-random-year
 https://sdbullion.com/1-oz-american-gold-eagle-coin-random-year-bu
+https://sdbullion.com/1-oz-american-silver-eagle-coins-random-year
 https://sdbullion.com/1-oz-austrian-philharmonic-gold-coin-random-year
 https://sdbullion.com/1-oz-britannia-silver-coin-random-year
 https://sdbullion.com/1-oz-canadian-gold-maple-leaf-coin-random-year
@@ -3321,6 +3322,7 @@ https://www.mdm.de/deutschland-10-euro-2025-thw-st-pp
 https://www.mdm.de/deutschland-10-euro-2026-rettungsdienste-st-pp
 https://www.mdm.de/deutschland-10-euro-polymer-2024-polizei
 https://www.mdm.de/deutschland-10-jahre-wirtschafts-und-waehrungsunion-2009
+https://www.mdm.de/deutschland-10-jahre-wirtschafts-und-waehrungsunion-2009-1
 https://www.mdm.de/deutschland-2-euro-gedenkmuenze-2020-50-jahre-kniefall-von-warschau
 https://www.mdm.de/deutschland-20-euro-gold-gedenkmuenze-heimische-voegel-uhu
 https://www.mdm.de/deutschland-20-euro-silber-muenze-sophie-scholl-2021
@@ -3330,6 +3332,7 @@ https://www.mdm.de/deutschland-5-10-dm-komplettsatz
 https://www.mdm.de/deutschland-5-dm-germanisches-museum
 https://www.mdm.de/deutschland-5-euro-2018-pp-subtropische-zone-komplett-satz
 https://www.mdm.de/deutschland-5-euro-muenze-2021-polare-zone
+https://www.mdm.de/deutschland-50-jahre-elysee-vertrag-2013
 https://www.mdm.de/deutschland-50-jahre-elysee-vertrag-2013-2
 https://www.mdm.de/deutschland-bremen-2026
 https://www.mdm.de/deutschland-danke-taler-polymerring-vielen-dank
@@ -4039,7 +4042,16 @@ https://www.mdm.de/preussen-wilhelm-ii-2-mark-1891
 https://www.mdm.de/quadrum-intercept
 https://www.mdm.de/rand-goldmuenzen-suedafrika
 https://www.mdm.de/regensburg-stadtansicht-silbertaler
+https://www.mdm.de/reichsbanknote-10-mark-1920
+https://www.mdm.de/reichsbanknote-10-mark-1929
+https://www.mdm.de/reichsbanknote-1000-mark-1922
+https://www.mdm.de/reichsbanknote-10000-mark-1922
 https://www.mdm.de/reichsbanknote-1923-20-mio-mark
+https://www.mdm.de/reichsbanknote-20-mark-1929
+https://www.mdm.de/reichsbanknote-20000-mark-1923
+https://www.mdm.de/reichsbanknote-50-mark-1919
+https://www.mdm.de/reichsbanknote-5000-mark-1922
+https://www.mdm.de/reichsbanknote-500000-mark-1923
 https://www.mdm.de/reichsmark-silbermuenze-hindenburg
 https://www.mdm.de/rentenpfennig-1923-1924
 https://www.mdm.de/reservierung-5-euro-ausgabe-2018
