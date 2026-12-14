@@ -1335,6 +1335,7 @@ https://www.chards.co.uk/1998-silver-maple-one-ounce-coin/1065
 https://www.chards.co.uk/1999-gold-eagle-quarter-ounce-coin/1201
 https://www.chards.co.uk/1999-gold-eagle-tenth-ounce-coin/1176
 https://www.chards.co.uk/1999-half-ounce-gold-krugerrand-bullion-coin/1120
+https://www.chards.co.uk/1999-silver-britannia-one-ounce-bullion-coin/1277
 https://www.chards.co.uk/1999-silver-eagle-one-ounce-bullion-coin/710
 https://www.chards.co.uk/1999-silver-maple-one-ounce-coin/1064
 https://www.chards.co.uk/1kg-gold-bullion-bar-best-value/559
@@ -3124,6 +3125,7 @@ https://www.mdm.de/75-jahre-deutschland-5-gramm-gold-gedenkbarren
 https://www.mdm.de/8-reales-piratenmuenze-philipp-iii
 https://www.mdm.de/9-karat-golddbarren-sternzeichen
 https://www.mdm.de/900-jahre-cash-wrackmuenze-china
+https://www.mdm.de/a-krisenschutzpaket-xl-anlagegold
 https://www.mdm.de/adventskalender-2026-numismatisch
 https://www.mdm.de/african-bullion-goldbarren-1-200-oz
 https://www.mdm.de/album-fuer-300-banknoten
@@ -3535,6 +3537,9 @@ https://www.mdm.de/gold-1-unze-suedafrika-2026-big-five-buffalo
 https://www.mdm.de/gold-60-jahre-bud-spencer-terence-hill-2019
 https://www.mdm.de/gold-anlage-depot-einzelne-feingoldbarren
 https://www.mdm.de/gold-anlagemuenzen-china-1g-panda-1
+https://www.mdm.de/gold-anlagemuenzen-krisenschutzpaket-l
+https://www.mdm.de/gold-anlagemuenzen-krisenschutzpaket-m
+https://www.mdm.de/gold-anlagemuenzen-krisenschutzpaket-s
 https://www.mdm.de/gold-barrenmuenze-cook-islands-leopard
 https://www.mdm.de/gold-barrenmuenze-gluecksfee
 https://www.mdm.de/gold-des-maerchenkoenigs-ludwig-ii
@@ -3623,6 +3628,7 @@ https://www.mdm.de/goldbarren-wm-2026-deutschland
 https://www.mdm.de/goldbarrenmuenze-danke-coin-card
 https://www.mdm.de/goldmark-25-jahre-abschied-d-mark
 https://www.mdm.de/goldmark-deutschland-2001
+https://www.mdm.de/goldmuenze-1-4oz-erzengel-michael-gb
 https://www.mdm.de/goldmuenze-10-mark-kaiser-wilhelm-i
 https://www.mdm.de/goldmuenze-100-geburtstag-queen-elizabeth
 https://www.mdm.de/goldmuenze-125-geburtstag-marlene-dietrich
@@ -4135,6 +4141,7 @@ https://www.mdm.de/silber-reichsmark-deutsches-reich-rheinland-raeumung
 https://www.mdm.de/silber-sterbetaler-preussen-1786-friedrich
 https://www.mdm.de/silber-suedafrika-1oz-kruegerrand-mf
 https://www.mdm.de/silber-taler-1790-friedrich-wilhelm-preussen
+https://www.mdm.de/silber-veredelung-erzengel-michael-gb
 https://www.mdm.de/silberbausteine-einzelangebot
 https://www.mdm.de/silbergroschen-albrecht-von-ansbach
 https://www.mdm.de/silbermuenze-10-euro-oesterreich-2026-anpirschen-horn
@@ -4375,6 +4382,8 @@ https://www.perthmint.com/shop/bullion/bullion-coins/Australian-Kangaroo-2025-1-
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-brumby-2022-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-brumby-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-brumby-2026-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2022-1oz-gold-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2022-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2025-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2026-1oz-gold-bullion-coin/
@@ -4385,6 +4394,8 @@ https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2022-1-
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2022-1-kilo-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2022-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2022-1oz-platinum-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2022-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2022-1oz-silver-bullion-in-pouch/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2025-1-4oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2025-1-kilo-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2025-1oz-gold-bullion-coin/
@@ -4422,10 +4433,14 @@ https://www.perthmint.com/shop/bullion/bullion-coins/australian-kookaburra-2026-
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kookaburra-2026-1-kilo-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kookaburra-2026-10oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kookaburra-2026-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-swan-2022-1oz-gold-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-swan-2022-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-swan-2025-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-swan-2025-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-wedge-tailed-eagle-2022-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-wedge-tailed-eagle-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-wedge-tailed-eagle-2026-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-wombat-2022-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/chinese-myths-and-legends-double-phoenix-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/chinese-myths-and-legends-double-phoenix-2026-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/chinese-myths-and-legends-dragon-and-horse-2026-1oz-silver-bullion-coin/
@@ -4447,6 +4462,8 @@ https://www.perthmint.com/shop/bullion/bullion-coins/dragon-2025-1oz-silver-rect
 https://www.perthmint.com/shop/bullion/bullion-coins/dragon-2026-1oz-gold-rectangular-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/dragon-2026-1oz-silver-rectangular-bullion-coins-in-tube/
 https://www.perthmint.com/shop/bullion/bullion-coins/dragon-2026-1oz-silver-rectangular-individual-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/little-hero-nugget-2022-1oz-gold-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/little-hero-nugget-2022-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/mother-and-baby-dingo-2022-10oz-silver-piedfort-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/mother-and-baby-dingo-2022-2oz-silver-piedfort-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/mother-and-baby-dingo-2022-2oz-silver-piedfort-individual-bullion-coin/
@@ -4457,6 +4474,9 @@ https://www.perthmint.com/shop/bullion/bullion-coins/next-generation-australian-
 https://www.perthmint.com/shop/bullion/bullion-coins/next-generation-australian-emu-2024-2oz-silver-piedfort-individual-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/next-generation-australian-emu-2025-2oz-silver-piedfort-bullion-coins-in-tube/
 https://www.perthmint.com/shop/bullion/bullion-coins/phoenix-2022-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/super-pit-2022-1oz--silver-bullion-coins-in-tube/
+https://www.perthmint.com/shop/bullion/bullion-coins/super-pit-2022-1oz-gold-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/super-pit-2022-1oz-silver-individual-bullion-coin-in-pouch/
 https://www.perthmint.com/shop/bullion/bullion-coins/wonders-of-australia-the-outback-2026-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/wonders-of-australia-the-outback-2026-1oz-platinum-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/wonders-of-australia-the-outback-2026-1oz-silver-bullion-coin/
@@ -4481,6 +4501,17 @@ https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-1oz-minted-silver-ba
 https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-20g-minted-gold-bar/
 https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-50g-minted-gold-bar/
 https://www.perthmint.com/shop/bullion/minted-bars/kangaroo-5g-minted-gold-bar/
+https://www.royalmint.com/annual-sets/2023/75-years-of-the-windrush-generation/
+https://www.royalmint.com/annual-sets/2023/celebrating-the-centenary-of-flying-scotsman/
+https://www.royalmint.com/annual-sets/2023/celebrating-the-life-and-work-of-jrr-tolkien/
+https://www.royalmint.com/annual-sets/2023/definitives/
+https://www.royalmint.com/annual-sets/2023/definitives/His-Majesty-King-Charles-III-1948-and-2023-Coinage-Collection/
+https://www.royalmint.com/annual-sets/2023/definitives/a-journey-towards-nature-embracing-flora-and-fauna-on-british-coinage/
+https://www.royalmint.com/annual-sets/2023/definitives/by-royal-approval-the-united-kingdoms-new-definitive-coins/
+https://www.royalmint.com/annual-sets/2023/definitives/moments-of-change/
+https://www.royalmint.com/annual-sets/2023/definitives/the-united-kingdom-brilliant-uncirculated-first-and-last-coin-sets/
+https://www.royalmint.com/annual-sets/2023/honouring-75-years-of-the-nhs/
+https://www.royalmint.com/annual-sets/2023/the-75th-birthday-of-his-majesty-king-charles-iii/
 https://www.royalmint.com/annual-sets/2027-annual-sets/100-years-of-the-proms-on-the-bbc/
 https://www.royalmint.com/annual-sets/2027-annual-sets/100-years-of-the-ryder-cup/
 https://www.royalmint.com/annual-sets/2027-annual-sets/150-years-of-the-championships-wimbledon/
