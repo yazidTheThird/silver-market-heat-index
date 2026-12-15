@@ -1438,6 +1438,7 @@ https://www.chards.co.uk/2011-silver-koala-one-ounce-bullion-coin/500
 https://www.chards.co.uk/2011-silver-koala-ten-ounce-bullion-coin/508
 https://www.chards.co.uk/2011-silver-maple-one-ounce-coin/1060
 https://www.chards.co.uk/2011-silver-philharmonic-one-ounce-coin/1054
+https://www.chards.co.uk/2012-gold-1oz-panda-bullion-500-yuan-coin/1281
 https://www.chards.co.uk/2012-gold-eagle-one-ounce-coin/1205
 https://www.chards.co.uk/2012-gold-eagle-tenth-ounce-coin/1195
 https://www.chards.co.uk/2012-gold-kangaroo-nugget-half-ounce-coin/1210
@@ -1801,6 +1802,7 @@ https://www.chards.co.uk/best-value-american-gold-double-eagle-coin/648
 https://www.chards.co.uk/best-value-gold-half-sovereigns/693
 https://www.chards.co.uk/catalogues-2016-coins-of-england-and-the-uk-spink/660
 https://www.chards.co.uk/coin-yearbook-2025-token-publishing/21031
+https://www.chards.co.uk/gold-half-sovereign-edward-vii-bullion/1286
 https://www.chards.co.uk/gold-one-ounce-crown-one-ounce-bullion-coin/654
 https://www.chards.co.uk/gold-one-ounce-noble-one-ounce-coin/653
 https://www.chards.co.uk/gold-ten-gram-swan-design-bullion-bar/492
@@ -2739,6 +2741,7 @@ https://www.mdm.de/2-euro-muenze-frankreich-2023-kupfer-nickel-rugby-world-cup-1
 https://www.mdm.de/2-euro-muenze-griechenland-2021-200-jahre-griechische-revolution
 https://www.mdm.de/2-euro-muenze-griechenland-2023-kupfer-nickel-150-geburtstag-caratheodory-1-1
 https://www.mdm.de/2-euro-muenze-griechenland-2023-kupfer-nickel-maria-callas-1-1
+https://www.mdm.de/2-euro-muenze-griechenland-exodus-messolonghi
 https://www.mdm.de/2-euro-muenze-irland-2023-kupfer-nickel-50-jahrestag-eu-beitritt-1-1
 https://www.mdm.de/2-euro-muenze-irland-erasmus-programm-2022
 https://www.mdm.de/2-euro-muenze-italien-erasmus-programm
@@ -2989,6 +2992,7 @@ https://www.mdm.de/2euro-luxemburg-2026-guillaume
 https://www.mdm.de/2euro-luxemburg-2026-karlspreis
 https://www.mdm.de/2euro-malta-2020-tempel-skorba
 https://www.mdm.de/2euro-muenze-belgien-2026-sternwarte-institut
+https://www.mdm.de/2euro-muenze-finnland-raili-reima-pietilae
 https://www.mdm.de/2euro-muenze-kroatien-vukovar-2026
 https://www.mdm.de/2euro-muenze-litauen-kaunas-2026
 https://www.mdm.de/2euro-portugal-2025-nachhaltige-entwicklung
@@ -3011,6 +3015,7 @@ https://www.mdm.de/3-reichsmark-100-todestag-goethes
 https://www.mdm.de/3-reichsmark-1926-luebeck
 https://www.mdm.de/3-reichsmark-brand-von-magdeburg
 https://www.mdm.de/3-reichsmark-gedenkmuenze-weimar-1925
+https://www.mdm.de/3-reichsmark-weimarer-republik-bremerhaven
 https://www.mdm.de/3-unzen-silber-united-states-of-america
 https://www.mdm.de/3000-cfa-franc-silber-prometheus-2023
 https://www.mdm.de/35-euro-125j-wuppertaler-schwebebahn-st-pp
@@ -3539,6 +3544,7 @@ https://www.mdm.de/gja2026-25j-abschied-d-mark-au-17mm-evk
 https://www.mdm.de/goetterdaemmerung-echte-roemische-muenze
 https://www.mdm.de/golabarren-guardian-angel-2027
 https://www.mdm.de/gold-1-unze-suedafrika-2026-big-five-buffalo
+https://www.mdm.de/gold-50-jahre-biene-maja
 https://www.mdm.de/gold-60-jahre-bud-spencer-terence-hill-2019
 https://www.mdm.de/gold-anlage-depot-einzelne-feingoldbarren
 https://www.mdm.de/gold-anlagemuenzen-china-1g-panda-1
@@ -3649,6 +3655,7 @@ https://www.mdm.de/goldmuenze-2017-unesco-welterbe-eisleben-wittenberg
 https://www.mdm.de/goldmuenze-2027-iconic-maple-leaf
 https://www.mdm.de/goldmuenze-20mark-hamburg
 https://www.mdm.de/goldmuenze-3-4gr-frankreich-1422-1461-karl-vii
+https://www.mdm.de/goldmuenze-5-soles-peru-1956-1969
 https://www.mdm.de/goldmuenze-argentinien-fifa-weltmeisterschaft-2026
 https://www.mdm.de/goldmuenze-australien-2026-mini-roo
 https://www.mdm.de/goldmuenze-baden-friedrich-i-5-mark
@@ -3660,6 +3667,7 @@ https://www.mdm.de/goldmuenze-double-eagle
 https://www.mdm.de/goldmuenze-eagle-1-oz-usa-1
 https://www.mdm.de/goldmuenze-fifa-wm-2026-guadelajara
 https://www.mdm.de/goldmuenze-fifa-wm-2026-mexiko-stadt
+https://www.mdm.de/goldmuenze-four-leaf-clovers
 https://www.mdm.de/goldmuenze-frankreich-10-francs-napoleon
 https://www.mdm.de/goldmuenze-frankreich-1899-1914-marianne-10-francs
 https://www.mdm.de/goldmuenze-frankreich-20-francs-karl
@@ -3787,6 +3795,7 @@ https://www.mdm.de/kapseln-diverse
 https://www.mdm.de/kapseln-grosspackungen-2
 https://www.mdm.de/kassette-fur-das-sammelgebiet-bundesrepublik-deutschland
 https://www.mdm.de/kassette-komplettsatz-goldmuenzen
+https://www.mdm.de/kette-mit-gb-kleeblatt-1-200oz
 https://www.mdm.de/kleinste-goldmz-bele-von-vijayanagara
 https://www.mdm.de/koenig-der-pentakel-silberne-tarotmuenze
 https://www.mdm.de/koenigin-victoria-indien-muenze
@@ -3946,6 +3955,7 @@ https://www.mdm.de/nfl-game-coin-2025-denver-broncos
 https://www.mdm.de/nfl-game-coin-2025-los-angeles-rams
 https://www.mdm.de/nfl-game-coin-2025-new-england-patriots
 https://www.mdm.de/nfl-game-coin-2025-seattle-seahawks
+https://www.mdm.de/nfl-game-coin-baltimore-ravens
 https://www.mdm.de/nfl-game-coin2022-eagles
 https://www.mdm.de/nfl-muenze-green-bay-packers
 https://www.mdm.de/nfl-rahmen-new-england-patriots-2025
@@ -4149,6 +4159,7 @@ https://www.mdm.de/silber-muenze-original-kopeke-iwan-des-schrecklichen-russland
 https://www.mdm.de/silber-philharmoniker-gemischt-1oz
 https://www.mdm.de/silber-portraitmuenze-queen-elizabeth
 https://www.mdm.de/silber-praegung-300-jahre-frauenkirche
+https://www.mdm.de/silber-praegung-50-jahre-diemaus-jubilaeum
 https://www.mdm.de/silber-praegungen-hoehepunkte-2024-2025
 https://www.mdm.de/silber-puzzle-muenze-agatha-christie
 https://www.mdm.de/silber-reichsmark-deutsches-reich-rheinland-raeumung
@@ -4189,6 +4200,7 @@ https://www.mdm.de/silbermuenze-bayern-1753-1777-madonnentaler
 https://www.mdm.de/silbermuenze-brandenburg-preussen-1651-1660-2-groschen-friedrich-wilhelm
 https://www.mdm.de/silbermuenze-braunschweig-lueneburg-heinrich-der-loewe
 https://www.mdm.de/silbermuenze-bremen-5-mark-1906
+https://www.mdm.de/silbermuenze-brillant-love-infinity
 https://www.mdm.de/silbermuenze-brilliant-lovebirds-2027
 https://www.mdm.de/silbermuenze-bs-lueneburg-rosstaler-1649-1760
 https://www.mdm.de/silbermuenze-der-almohaden
@@ -4275,6 +4287,7 @@ https://www.mdm.de/silbernote-grossbritannien-james-bond-007-casino-royal
 https://www.mdm.de/silbernote-grossbritannien-offizielles-filmplakat-james-bond-007-skyfall
 https://www.mdm.de/silbernote-james-bond-007-offizielles-filmplakat-quantum-of-solace
 https://www.mdm.de/silberparabel-fall-des-osmanischen-reiches
+https://www.mdm.de/silberpraegung-50-jahre-elefant
 https://www.mdm.de/silberpraegung-50-jahre-moppi
 https://www.mdm.de/silberpraegung-50-jahre-playmobil
 https://www.mdm.de/silberpraegung-bayern-mark
@@ -4383,6 +4396,7 @@ https://www.mdm.de/wikinger-silber
 https://www.mdm.de/world-of-warcraft-silberpraegung-token
 https://www.mdm.de/wuppertal-hist-stadthalle-1-50-au-pp
 https://www.mdm.de/wuppertal-im-takt
+https://www.mdm.de/wwe-superstars-komplettsatz
 https://www.mdm.de/zehn-silbermuenzen-drittes-reich
 https://www.mdm.de/zoom-mikroskop-mit-led-60-bis-100-fach
 https://www.mdm.de/zubehoer-digitale-schiebelehre-exakt
@@ -4399,6 +4413,7 @@ https://www.perthmint.com/shop/bullion/bullion-coins/australian-brumby-2025-1oz-
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-brumby-2026-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2022-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2022-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2023-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2025-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-emu-2026-1oz-gold-bullion-coin/
@@ -4438,6 +4453,9 @@ https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2027-1o
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2027-1oz-silver-bullion-coin-in-tube/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kangaroo-2027-1oz-silver-individual-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-koala-2022-1-kilo-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-koala-2023-1-10oz-gold-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-koala-2023-1-10oz-platinum-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-koala-2023-1-kilo-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-koala-2023-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-koala-2025-1-kilo-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-koala-2025-1oz-silver-bullion-coin/
@@ -4460,6 +4478,8 @@ https://www.perthmint.com/shop/bullion/bullion-coins/australian-kookaburra-2026-
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-kookaburra-2026-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-swan-2022-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-swan-2022-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-swan-2023-1oz-gold-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-swan-2023-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-swan-2025-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-swan-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-wedge-tailed-eagle-2022-1oz-silver-bullion-coin/
@@ -4467,6 +4487,8 @@ https://www.perthmint.com/shop/bullion/bullion-coins/australian-wedge-tailed-eag
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-wedge-tailed-eagle-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-wedge-tailed-eagle-2026-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/australian-wombat-2022-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/australian-wombat-2023-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/brumby-2023-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/chinese-myths-and-legends-double-phoenix-2025-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/chinese-myths-and-legends-double-phoenix-2026-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/chinese-myths-and-legends-dragon-and-horse-2026-1oz-silver-bullion-coin/
@@ -4501,10 +4523,16 @@ https://www.perthmint.com/shop/bullion/bullion-coins/next-generation-australian-
 https://www.perthmint.com/shop/bullion/bullion-coins/next-generation-australian-emu-2025-2oz-silver-piedfort-bullion-coins-in-tube/
 https://www.perthmint.com/shop/bullion/bullion-coins/phoenix-2022-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/quokka-2022-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/quokka-2023-1oz-silver-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/super-pit-2022-1oz--silver-bullion-coins-in-tube/
 https://www.perthmint.com/shop/bullion/bullion-coins/super-pit-2022-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/super-pit-2022-1oz-silver-individual-bullion-coin-in-pouch/
 https://www.perthmint.com/shop/bullion/bullion-coins/super-pit-2022-5oz-gold-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/super-pit-2023-1oz-gold-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/super-pit-2023-1oz-silver-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/super-pit-2023-1oz-silver-bullion-coins-in-tube/
+https://www.perthmint.com/shop/bullion/bullion-coins/super-pit-2023-5oz-gold-bullion-coin/
+https://www.perthmint.com/shop/bullion/bullion-coins/the-pride-of-australia-nugget-2023-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/wonders-of-australia-the-outback-2026-1oz-gold-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/wonders-of-australia-the-outback-2026-1oz-platinum-bullion-coin/
 https://www.perthmint.com/shop/bullion/bullion-coins/wonders-of-australia-the-outback-2026-1oz-silver-bullion-coin/
@@ -4554,11 +4582,30 @@ https://www.royalmint.com/britannia/britannia-and-liberty/behind-the-design/
 https://www.royalmint.com/britannia/britannia-and-liberty/bullion-range/
 https://www.royalmint.com/britannia/britannia-and-liberty/bullion-range/strength-and-liberty-take-a-new-shape/
 https://www.royalmint.com/britannia/britannia-and-liberty/bullion-register-your-interest/
+https://www.royalmint.com/britannia/britannia-and-liberty/unifying-national-icons/
+https://www.royalmint.com/britannia/bullion/10-coin-britannia-collection-case--1-coin/
 https://www.royalmint.com/britannia/bullion/BB251ZPT--britannia-2025-110-oz-platinum-bullion-twenty-five-coin-tube-b9affae8/
 https://www.royalmint.com/britannia/bullion/bb2510zpb--britannia-2025-110-oz-platinum-bullion-coin-in-blister-5ed2345a/
 https://www.royalmint.com/britannia/bullion/bb26gqo-britannia-2026-quarter-oz-gold-bullion-coin-in-blister/
 https://www.royalmint.com/britannia/bullion/bb26p1b-britannia-2026-1oz-platinum-bullion-coin-in-blister/
 https://www.royalmint.com/britannia/bullion/bb26pxb-britannia-2026-tenth-oz-platinum-bullion-coin-in-blister/
+https://www.royalmint.com/britannia/bullion/best-value-britannia-1oz-22ct-gold-bullion-coin/
+https://www.royalmint.com/britannia/bullion/best-value-britannia-half-oz-22ct-gold-bullion-coin/
+https://www.royalmint.com/britannia/bullion/best-value-britannia-quarter-oz-22ct-gold-bullion-coin/
+https://www.royalmint.com/britannia/bullion/best-value-britannia-tenth-oz-22ct-gold-bullion-coin/
+https://www.royalmint.com/britannia/bullion/britannia-1-oz-gold-bar-minted/
+https://www.royalmint.com/britannia/bullion/britannia-10-oz-silver-minted-bar/
+https://www.royalmint.com/britannia/bullion/britannia-100-oz-silver-minted-bar/
+https://www.royalmint.com/britannia/bullion/britannia-100g-gold-bar-minted/
+https://www.royalmint.com/britannia/bullion/britannia-10g-gold-bar-minted/
+https://www.royalmint.com/britannia/bullion/britannia-1g-gold-bar-minted/
+https://www.royalmint.com/britannia/bullion/britannia-1g-minted-gold-bar/
+https://www.royalmint.com/britannia/bullion/britannia-1oz-minted-gold-bar/
+https://www.royalmint.com/britannia/bullion/britannia-1oz-pre-owned-gold-bullion-coin/
+https://www.royalmint.com/britannia/bullion/britannia-2017-1oz-gold-ten-coin-tube/
+https://www.royalmint.com/britannia/bullion/britannia-2018-1oz-gold-ten-coin-tube/
+https://www.royalmint.com/britannia/bullion/britannia-2019-1oz-gold-ten-coin-tube/
+https://www.royalmint.com/britannia/bullion/britannia-2019-half-oz-gold-coin/
 https://www.royalmint.com/britannia/bullion/britannia-2025-12oz-gold-bullion-ten-coin-tube/
 https://www.royalmint.com/britannia/bullion/britannia-2025-1oz-platinum-bullion-coin-in-blister-98216fa2/
 https://www.royalmint.com/britannia/bullion/britannia-2025-1oz-platinum-bullion-coin/
