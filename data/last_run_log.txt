@@ -1,18 +1,18 @@
-INFO drops: https://www.coinstv.net via shopify -> 3888 collectible products (275 colorized)
+INFO drops: https://www.coinstv.net via shopify -> 3892 collectible products (275 colorized)
 INFO drops: https://www.herobullion.com via woocommerce -> 1416 collectible products (374 colorized)
-INFO drops: https://grreserve.com via woocommerce -> 2725 collectible products (1043 colorized)
-INFO drops: https://bullionsharks.com -> 23 product links, 1 pages fetched, HTTP errors none, 1 without readable stock status, 0 skipped (plain bullion)
-WARNING drops: https://bullionsharks.com: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
+INFO drops: https://grreserve.com via woocommerce -> 2723 collectible products (1044 colorized)
+INFO drops: https://bullionsharks.com -> 23 product links, 23 pages fetched, HTTP errors none, 1 without readable stock status, 0 skipped (plain bullion)
+INFO drops: https://bullionsharks.com via generic -> 22 collectible products (22 colorized)
 WARNING drops: https://popcoins.store: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
-INFO drops: https://www.mycollectables.com.au via shopify -> 4359 collectible products (628 colorized)
+INFO drops: https://www.mycollectables.com.au via shopify -> 4360 collectible products (629 colorized)
 INFO drops: https://www.directcoins.com.au via shopify -> 621 collectible products (124 colorized)
 INFO drops: https://cdncoin.com via shopify -> 784 collectible products (30 colorized)
-INFO drops: https://www.apmex.com -> 532 product links, 40 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
-INFO drops: https://www.apmex.com via generic -> 521 collectible products (142 colorized)
-INFO drops: https://sdbullion.com -> 197 product links, 40 pages fetched, HTTP errors {404: 2}, 34 without readable stock status, 0 skipped (plain bullion)
+INFO drops: https://www.apmex.com -> 527 product links, 40 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
+INFO drops: https://www.apmex.com via generic -> 522 collectible products (143 colorized)
+INFO drops: https://sdbullion.com -> 198 product links, 40 pages fetched, HTTP errors {404: 3}, 33 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://sdbullion.com via generic -> 158 collectible products (24 colorized)
-INFO drops: https://bullionexchanges.com -> 11 product links, 0 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
-WARNING drops: https://bullionexchanges.com: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
+INFO drops: https://bullionexchanges.com -> 11 product links, 11 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
+INFO drops: https://bullionexchanges.com via generic -> 11 collectible products (11 colorized)
 WARNING drops: listing https://www.providentmetals.com/2026-new-releases.html -> HTTP 401
 WARNING drops: https://www.providentmetals.com: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
 WARNING drops: listing https://www.moneymetals.com/buy/silver/colorized -> HTTP 403
@@ -20,8 +20,8 @@ WARNING drops: listing https://www.moneymetals.com/buy/silver/coins/collectible-
 WARNING drops: https://www.moneymetals.com: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
 WARNING drops: listing https://www.bullionbypost.co.uk/silver-coins/2026-silver-coins/ -> HTTP 403
 WARNING drops: https://www.bullionbypost.co.uk: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
-INFO drops: https://www.moderncoinmart.com via woocommerce -> 2789 collectible products (26 colorized)
-INFO drops: https://www.pinehurstcoins.com via woocommerce -> 2661 collectible products (30 colorized)
+INFO drops: https://www.moderncoinmart.com via woocommerce -> 2780 collectible products (26 colorized)
+INFO drops: https://www.pinehurstcoins.com via woocommerce -> 2650 collectible products (30 colorized)
 WARNING drops: https://www.intagliomint.com: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
 WARNING drops: https://www.libertycoin.com: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
 INFO drops: https://www.goldsilver.com via woocommerce -> 6 collectible products (0 colorized)
@@ -36,23 +36,23 @@ INFO drops: https://www.nzmint.com via shopify -> 17 collectible products (0 col
 INFO drops: https://www.bullionmart.ca via woocommerce -> 1606 collectible products (67 colorized)
 INFO drops: https://www.goldenstatemint.com -> 409 product links, 4 pages fetched, HTTP errors none, 1 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://www.goldenstatemint.com via generic -> 70 collectible products (4 colorized)
-INFO drops: https://www.texmetals.com -> 420 product links, 11 pages fetched, HTTP errors none, 6 without readable stock status, 0 skipped (plain bullion)
+INFO drops: https://www.texmetals.com -> 429 product links, 13 pages fetched, HTTP errors none, 6 without readable stock status, 2 skipped (plain bullion)
 INFO drops: https://www.texmetals.com via generic -> 91 collectible products (3 colorized)
 INFO drops: https://www.boldpreciousmetals.com -> 913 product links, 40 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
 INFO drops: https://www.boldpreciousmetals.com via generic -> 381 collectible products (60 colorized)
-INFO drops: https://www.govmint.com -> 16759 product links, 40 pages fetched, HTTP errors {406: 38}, 0 without readable stock status, 0 skipped (plain bullion)
-INFO drops: https://www.govmint.com via generic -> 465 collectible products (55 colorized)
-INFO drops: https://www.perthmint.com -> 1432 product links, 40 pages fetched, HTTP errors none, 0 without readable stock status, 8 skipped (plain bullion)
-INFO drops: https://www.perthmint.com via generic -> 509 collectible products (119 colorized)
-INFO drops: https://www.thecoinshop.com.au -> 154 product links, 0 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
-WARNING drops: https://www.thecoinshop.com.au: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
-INFO drops: https://www.royalmint.com -> 7660 product links, 40 pages fetched, HTTP errors none, 5 without readable stock status, 22 skipped (plain bullion)
-INFO drops: https://www.royalmint.com via generic -> 555 collectible products (1 colorized)
-INFO drops: https://www.chards.co.uk -> 5777 product links, 40 pages fetched, HTTP errors {404: 1}, 0 without readable stock status, 3 skipped (plain bullion)
+INFO drops: https://www.govmint.com -> 16753 product links, 40 pages fetched, HTTP errors {406: 40}, 0 without readable stock status, 0 skipped (plain bullion)
+WARNING drops: https://www.govmint.com: could not read products — add listing_urls (colorized category page) or sitemap_url for this store, or try render: true
+INFO drops: https://www.perthmint.com -> 1432 product links, 40 pages fetched, HTTP errors none, 0 without readable stock status, 16 skipped (plain bullion)
+INFO drops: https://www.perthmint.com via generic -> 512 collectible products (119 colorized)
+INFO drops: https://www.thecoinshop.com.au -> 154 product links, 40 pages fetched, HTTP errors none, 0 without readable stock status, 0 skipped (plain bullion)
+INFO drops: https://www.thecoinshop.com.au via generic -> 75 collectible products (15 colorized)
+INFO drops: https://www.royalmint.com -> 7660 product links, 40 pages fetched, HTTP errors none, 6 without readable stock status, 23 skipped (plain bullion)
+INFO drops: https://www.royalmint.com via generic -> 558 collectible products (1 colorized)
+INFO drops: https://www.chards.co.uk -> 5780 product links, 40 pages fetched, HTTP errors {404: 1}, 0 without readable stock status, 3 skipped (plain bullion)
 INFO drops: https://www.chards.co.uk via generic -> 360 collectible products (12 colorized)
-INFO drops: https://www.mdm.de -> 2716 product links, 36 pages fetched, HTTP errors none, 2 without readable stock status, 7 skipped (plain bullion)
-INFO drops: https://www.mdm.de via generic -> 584 collectible products (0 colorized)
-INFO gallery pictures: 3855 recent launches, 3848 saved, 228 presale (59 new or changed, 0 aged out)
-INFO fast check: 27 stores read
+INFO drops: https://www.mdm.de -> 2713 product links, 28 pages fetched, HTTP errors none, 0 without readable stock status, 1 skipped (plain bullion)
+INFO drops: https://www.mdm.de via generic -> 582 collectible products (0 colorized)
+INFO gallery pictures: 3914 recent launches, 3907 saved, 226 presale (67 new or changed, 0 aged out)
+INFO fast check: 29 stores read
 INFO hot groups: 280 groups ranked -> data/hot_groups.csv
-INFO gallery: 3345 releases in the last 90 days, 3337 with a picture -> docs/releases.html
+INFO gallery: 3404 releases in the last 90 days, 3396 with a picture -> docs/releases.html
