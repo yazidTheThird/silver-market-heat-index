@@ -1235,6 +1235,7 @@ https://www.chards.co.uk/1928-gold-sovereign-george-v-south-africa/5985
 https://www.chards.co.uk/1929-gold-sovereign-george-v-perth/5987
 https://www.chards.co.uk/1930-gold-sovereign-george-v-melbourne/6010
 https://www.chards.co.uk/1930-gold-sovereign-george-v-south-africa/6008
+https://www.chards.co.uk/1930-switzerland-20-francs-gold-bullion-coin/1359
 https://www.chards.co.uk/1931-gold-sovereign-george-v-perth/6005
 https://www.chards.co.uk/1931-gold-sovereign-george-v-south-africa/6006
 https://www.chards.co.uk/1932-gold-sovereign-george-v-south-africa/6004
@@ -1286,6 +1287,7 @@ https://www.chards.co.uk/1980-silver-ten-roubles-russian-reindeer-racing/573
 https://www.chards.co.uk/1981-gold-sovereign-elizabeth-ii/8122
 https://www.chards.co.uk/1982-gold-sovereign-elizabeth-ii-/8123
 https://www.chards.co.uk/1984-gold-krugerrand-quarter-ounce-coin/1126
+https://www.chards.co.uk/1985-gold-maple-quarter-ounce-coin/1371
 https://www.chards.co.uk/1986-gold-eagle-half-ounce-coin/1185
 https://www.chards.co.uk/1986-gold-eagle-quarter-ounce-coin/1200
 https://www.chards.co.uk/1986-gold-eagle-tenth-ounce-coin/1168
@@ -1461,6 +1463,7 @@ https://www.chards.co.uk/2013-silver-britannia-one-ounce-bullion-coin/740
 https://www.chards.co.uk/2013-silver-maple-one-ounce-bullion-coin/730
 https://www.chards.co.uk/2013-silver-philharmonic-one-ounce-coin/1056
 https://www.chards.co.uk/2014-gold-bullion-half-ounce-panda-coin-china/1132
+https://www.chards.co.uk/2014-gold-kangaroo-nugget-one-ounce-bullion-coin/1367
 https://www.chards.co.uk/2014-gold-sovereign-elizabeth-ii-unc-london/318
 https://www.chards.co.uk/2014-silver-britannia-one-ounce-bullion-coin/734
 https://www.chards.co.uk/2014-silver-bullion-1-ounce-eagle-coin-us-mint-preowned/760
@@ -1883,6 +1886,7 @@ https://www.goldenstatemint.com/1-oz-Bankster-Justice-BU-Silver-Round-999-Fine.h
 https://www.goldenstatemint.com/1-oz-Bankster-Justice-Copper-Bullion-Round-999-Fine-Crescent-City-Silver.html
 https://www.goldenstatemint.com/1-oz-Bitcoin-Copper-Bullion-Round.html
 https://www.goldenstatemint.com/1-oz-Bitcoin-Silver-Bullion-Round.html
+https://www.goldenstatemint.com/1-oz-Britannia-Gold-Bar.html
 https://www.goldenstatemint.com/1-oz-Bull-Bear-Silver-Bar.html
 https://www.goldenstatemint.com/1-oz-Bull-and-Bear-Copper-Round.html
 https://www.goldenstatemint.com/1-oz-Bull-and-Bear-Silver-Round.html
@@ -4790,6 +4794,19 @@ https://www.royalmint.com/collect/archive/100g-platinum-bar-minted/
 https://www.royalmint.com/collect/archive/100g-silver-bar-minted/
 https://www.royalmint.com/collect/archive/100oz-silver-bar-minted-c7d6a329/
 https://www.royalmint.com/collect/archive/10g-gold-bar-minted/
+https://www.royalmint.com/collect/archive/10oz-silver-bar-minted/
+https://www.royalmint.com/collect/archive/1700s-uk-coins/
+https://www.royalmint.com/collect/archive/1800s-uk-coins/
+https://www.royalmint.com/collect/archive/2018/RAF-Centenary-Spitfire-2018-UK-2-Pound-Brilliant-Uncirculated-Coin/
+https://www.royalmint.com/collect/archive/2018/Sapphire-Coronation-2018-Celebration-Sovereign/
+https://www.royalmint.com/collect/archive/2018/raf-centenary-vulcan-2018-uk-2-pound-brilliant-uncirculated-coin/
+https://www.royalmint.com/collect/archive/2018/s00042s--australian-nugget-2018-1-oz-silver-twenty-five-coin-tube-5e8e6ed7/
+https://www.royalmint.com/collect/archive/2018/scm1m18s--canadian-maple-leaf-2018-1-oz-silver-twenty-five-coin-tube-202433b0/
+https://www.royalmint.com/collect/archive/2018/silver-nutcracker-soldier-christmas-decoration/
+https://www.royalmint.com/collect/archive/2018/so18s--american-eagle-2018-1-oz-silver-twenty-coin-tube-d1dbed97/
+https://www.royalmint.com/collect/archive/2018/south-african-krugerrand-2018-1oz-gold-coin/
+https://www.royalmint.com/collect/archive/2018/south-african-krugerrand-2018-1oz-gold-fifteen-coin-tube/
+https://www.royalmint.com/collect/archive/2018/sovereign-2018-gold-coin/
 https://www.royalmint.com/collect/archive/2025-uk-coins/
 https://www.royalmint.com/collect/archive/2025-uk-coins/harry-potter-the-patronus-2025-fifty-pence-brilliant-uncirculated-coin/
 https://www.royalmint.com/collect/archive/2025-uk-coins/the-flying-car-2025-50p-brilliant-uncirculated-coin/
