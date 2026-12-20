@@ -1474,6 +1474,8 @@ https://www.chards.co.uk/2009-silver-koala-ten-ounce-bullion-coin/507
 https://www.chards.co.uk/2009-silver-kookaburra-one-ounce-bullion-coin/535
 https://www.chards.co.uk/2009-silver-maple-one-ounce-bullion-coin/747
 https://www.chards.co.uk/2009-silver-philharmonic-one-ounce-bullion-coin/722
+https://www.chards.co.uk/2010-1-ounce-gold-isle-of-man-cat-bullion-coin/1476
+https://www.chards.co.uk/2010-gold-isle-of-man-angel-one-ounce-coin/1474
 https://www.chards.co.uk/2010-gold-kangaroo-nugget-one-ounce-bullion-coin/1209
 https://www.chards.co.uk/2010-gold-maple-quarter-ounce-coin/1381
 https://www.chards.co.uk/2010-gold-sovereign-elizabeth-ii-unc-london/314
@@ -1482,6 +1484,7 @@ https://www.chards.co.uk/2010-silver-eagle-one-ounce-bullion-coin/725
 https://www.chards.co.uk/2010-silver-koala-one-ounce-bullion-coin/499
 https://www.chards.co.uk/2010-silver-maple-one-ounce-coin/1061
 https://www.chards.co.uk/2010-silver-philharmonic-one-ounce-coin/1053
+https://www.chards.co.uk/2011-1-ounce-gold-isle-of-man-cat-bullion-coin/1478
 https://www.chards.co.uk/2011-gold-eagle-tenth-ounce-coin/1189
 https://www.chards.co.uk/2011-gold-maple-one-ounce-coin/645
 https://www.chards.co.uk/2011-gold-panda-one-ounce-bullion-coin/480
@@ -4969,6 +4972,16 @@ https://www.royalmint.com/collect/archive/2017/sovereign-2017-gold-twenty-five-c
 https://www.royalmint.com/collect/archive/2017/the-1000th-coronation-of-king-canute-2017-uk-5-pound-bu-coin/
 https://www.royalmint.com/collect/archive/2017/the-aviation-2017-uk-2-pound-base-metal-pnc/
 https://www.royalmint.com/collect/archive/2017/the-britannia-2017-one-ounce-silver-brilliant-uncirculated-coin/
+https://www.royalmint.com/collect/archive/2017/the-christmas-tree-2017-uk-5-pound-brilliant-uncirculated-coin/
+https://www.royalmint.com/collect/archive/2017/the-lion-of-england-2017-uk-brilliant-uncirculated-5-pound-coin/
+https://www.royalmint.com/collect/archive/2017/the-queens-beasts-2017-the-dragon-two-ounce-fine-silver-bullion-coin/
+https://www.royalmint.com/collect/archive/2017/the-queens-beasts-2017-the-dragon-two-ounce-silver-bullion-ten-coin-tube/
+https://www.royalmint.com/collect/archive/2017/the-queens-beasts-2017-the-griffin-two-ounce-fine-silver-bullion-coin/
+https://www.royalmint.com/collect/archive/2017/the-queens-beasts-2017-the-griffin-two-ounce-silver-bullion-ten-coin-tube/
+https://www.royalmint.com/collect/archive/2017/the-queens-sapphire-jubilee-2017-united-kingdom-5-brilliant-uncirculated-coin/
+https://www.royalmint.com/collect/archive/2017/the-remembrance-day-2017-uk-5-pound-brilliant-uncirculated-coin/
+https://www.royalmint.com/collect/archive/2017/the-silver-six-pence-2017/
+https://www.royalmint.com/collect/archive/2017/the-unicorn-of-scotland-2017-uk-brilliant-uncirculated-5-pound-coin/
 https://www.royalmint.com/collect/archive/2018/RAF-Centenary-Spitfire-2018-UK-2-Pound-Brilliant-Uncirculated-Coin/
 https://www.royalmint.com/collect/archive/2018/Sapphire-Coronation-2018-Celebration-Sovereign/
 https://www.royalmint.com/collect/archive/2018/raf-centenary-vulcan-2018-uk-2-pound-brilliant-uncirculated-coin/
