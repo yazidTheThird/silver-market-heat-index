@@ -1118,6 +1118,7 @@ https://www.chards.co.uk/1880-gold-sovereign-vic-young-head-st-george-london-ove
 https://www.chards.co.uk/1880-gold-sovereign-victoria-young-head-shield-sydney/6158
 https://www.chards.co.uk/1880-gold-sovereign-victoria-young-head-shield/6686
 https://www.chards.co.uk/1880-gold-sovereign-victoria-young-head-st-george/7154
+https://www.chards.co.uk/1880-sovereign-victoria-young-head-st-george-melbourne/6631
 https://www.chards.co.uk/1884-gold-sovereign-victoria-young-head-st-george-london/6106
 https://www.chards.co.uk/1884-sovereign-victoria-young-head-st-george-melbourne/6103
 https://www.chards.co.uk/1886-sovereign-victoria-young-head-st-george-melbourne/6121
@@ -1357,6 +1358,7 @@ https://www.chards.co.uk/1994-silver-maple-one-ounce-bullion-coin/754
 https://www.chards.co.uk/1995-gold-eagle-tenth-ounce-coin/1173
 https://www.chards.co.uk/1995-gold-maple-quarter-ounce-coin/1376
 https://www.chards.co.uk/1995-gold-maple-tenth-ounce-coin/1418
+https://www.chards.co.uk/1995-peace-dove-wwii-two-pounds-bu-coin/1514
 https://www.chards.co.uk/1995-silver-eagle-one-ounce-bullion-coin/707
 https://www.chards.co.uk/1995-silver-maple-one-ounce-coin/1062
 https://www.chards.co.uk/1996-gold-britannia-one-ounce-bullion-coin/1113
@@ -1511,6 +1513,7 @@ https://www.chards.co.uk/2013-gold-sovereign-elizabeth-ii-unc/785
 https://www.chards.co.uk/2013-silver-britannia-one-ounce-bullion-coin/740
 https://www.chards.co.uk/2013-silver-maple-one-ounce-bullion-coin/730
 https://www.chards.co.uk/2013-silver-philharmonic-one-ounce-coin/1056
+https://www.chards.co.uk/2014-glasgow-commonwealth-games-fifty-pence-bu-coin/1513
 https://www.chards.co.uk/2014-gold-bullion-half-ounce-panda-coin-china/1132
 https://www.chards.co.uk/2014-gold-kangaroo-nugget-one-ounce-bullion-coin/1367
 https://www.chards.co.uk/2014-gold-sovereign-elizabeth-ii-unc-london/318
@@ -1583,6 +1586,7 @@ https://www.chards.co.uk/2017-gold-panda-three-gram-bullion-coin/889
 https://www.chards.co.uk/2017-gold-queens-beasts-griffin-one-ounce-coin/989
 https://www.chards.co.uk/2017-gold-sovereign-elizabeth-ii-unc/845
 https://www.chards.co.uk/2017-king-canute-five-pounds-crown-bu-coin/1212
+https://www.chards.co.uk/2017-sapphire-jubilee-five-pounds-crown-bu-coin/1508
 https://www.chards.co.uk/2017-silver-koala-one-kg-bullion-coin/773
 https://www.chards.co.uk/2017-silver-koala-one-ounce-bullion-coin/772
 https://www.chards.co.uk/2017-silver-kookaburra-one-kg-bullion-coin/769
@@ -1864,6 +1868,7 @@ https://www.chards.co.uk/australian-kangaroo-nugget-half-ounce-gold-coin-minty/5
 https://www.chards.co.uk/best-value-1-oz-silver-coin-minty/646
 https://www.chards.co.uk/best-value-american-gold-double-eagle-coin/648
 https://www.chards.co.uk/best-value-gold-half-sovereigns/693
+https://www.chards.co.uk/best-value-kangaroo-nugget-quarter-ounce/1497
 https://www.chards.co.uk/catalogues-2016-coins-of-england-and-the-uk-spink/660
 https://www.chards.co.uk/coin-yearbook-2025-token-publishing/21031
 https://www.chards.co.uk/edward-vii-bullion-sovereign-gold-coin-secondary-market/1400
@@ -1878,6 +1883,7 @@ https://www.chards.co.uk/gold-twenty-mark-bullion-coin-germany/1144
 https://www.chards.co.uk/isle-of-man-1974-gold-sovereign-elizabeth-ii-bullion-coin/1456
 https://www.chards.co.uk/king-george-v-bullion-sovereign-gold-coin/1399
 https://www.chards.co.uk/minty-half-ounce-krugerrand-gold-coin/484
+https://www.chards.co.uk/minty-one-ounce-kangaroo-gold-coin/1498
 https://www.chards.co.uk/netherlands-gold-ten-guilder-coin/1143
 https://www.chards.co.uk/pre-owned-2017-silver-britannia-one-ounce-bullion-coin/884
 https://www.chards.co.uk/queen-victoria-old-head-bullion-sovereign/1402
@@ -4982,8 +4988,14 @@ https://www.royalmint.com/collect/archive/2017/the-queens-sapphire-jubilee-2017-
 https://www.royalmint.com/collect/archive/2017/the-remembrance-day-2017-uk-5-pound-brilliant-uncirculated-coin/
 https://www.royalmint.com/collect/archive/2017/the-silver-six-pence-2017/
 https://www.royalmint.com/collect/archive/2017/the-unicorn-of-scotland-2017-uk-brilliant-uncirculated-5-pound-coin/
+https://www.royalmint.com/collect/archive/2017/tom-kitten-2017-uk-50p-bu-coin/
+https://www.royalmint.com/collect/archive/2017/uk17rebu-fdc1ea38/
+https://www.royalmint.com/collect/archive/2017/windsor-castle-medal-cover/
+https://www.royalmint.com/collect/archive/2018/2017-silver-2oz-queens-beast-unicorn-of-scotland-bullion-coin-ms69/
 https://www.royalmint.com/collect/archive/2018/RAF-Centenary-Spitfire-2018-UK-2-Pound-Brilliant-Uncirculated-Coin/
 https://www.royalmint.com/collect/archive/2018/Sapphire-Coronation-2018-Celebration-Sovereign/
+https://www.royalmint.com/collect/archive/2018/american-eagle-2018-1oz-gold-coin/
+https://www.royalmint.com/collect/archive/2018/american-eagle-2018-1oz-gold-ten-coin-tube/
 https://www.royalmint.com/collect/archive/2018/raf-centenary-vulcan-2018-uk-2-pound-brilliant-uncirculated-coin/
 https://www.royalmint.com/collect/archive/2018/s00042s--australian-nugget-2018-1-oz-silver-twenty-five-coin-tube-5e8e6ed7/
 https://www.royalmint.com/collect/archive/2018/scm1m18s--canadian-maple-leaf-2018-1-oz-silver-twenty-five-coin-tube-202433b0/
