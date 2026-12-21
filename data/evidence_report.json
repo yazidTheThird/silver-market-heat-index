@@ -55,10 +55,10 @@
       "confidence": "Insufficient evidence"
     }
   ],
-  "fresh_stores": 28,
+  "fresh_stores": 25,
   "configured_stores": 37,
-  "fresh_listings": 28676,
-  "tracked_listings": 37385,
+  "fresh_listings": 28610,
+  "tracked_listings": 37420,
   "horizon_days": 7,
   "note": "Store-listing availability; not unit sales. Same product at different stores counts as separate listings.",
   "sales": [],
@@ -66,19 +66,19 @@
   "as_of": "2026-12-21",
   "methodology_version": 2,
   "snapshot": {
-    "colorized_tracked": 3316,
-    "tracked": 37385,
-    "available": 13512,
-    "unavailable": 15164,
-    "unknown": 8709,
-    "colorized_available": 1180,
-    "colorized_unavailable": 1768
+    "colorized_tracked": 3318,
+    "tracked": 37420,
+    "available": 13407,
+    "unavailable": 15203,
+    "unknown": 8810,
+    "colorized_available": 1136,
+    "colorized_unavailable": 1735
   },
   "collectors": [
     {
       "store": "https://www.coinstv.net",
-      "tracked": 4204,
-      "fresh": 3890
+      "tracked": 4209,
+      "fresh": 3892
     },
     {
       "store": "https://www.herobullion.com",
@@ -87,13 +87,13 @@
     },
     {
       "store": "https://grreserve.com",
-      "tracked": 2903,
+      "tracked": 2906,
       "fresh": 2721
     },
     {
       "store": "https://bullionsharks.com",
       "tracked": 63,
-      "fresh": 56
+      "fresh": 0
     },
     {
       "store": "https://popcoins.store",
@@ -117,8 +117,8 @@
     },
     {
       "store": "https://www.apmex.com",
-      "tracked": 555,
-      "fresh": 155
+      "tracked": 556,
+      "fresh": 156
     },
     {
       "store": "https://sdbullion.com",
@@ -128,7 +128,7 @@
     {
       "store": "https://bullionexchanges.com",
       "tracked": 16,
-      "fresh": 11
+      "fresh": 0
     },
     {
       "store": "https://www.providentmetals.com",
@@ -153,7 +153,7 @@
     {
       "store": "https://www.pinehurstcoins.com",
       "tracked": 3581,
-      "fresh": 2631
+      "fresh": 2627
     },
     {
       "store": "https://www.intagliomint.com",
@@ -223,12 +223,12 @@
     {
       "store": "https://www.texmetals.com",
       "tracked": 97,
-      "fresh": 87
+      "fresh": 88
     },
     {
       "store": "https://www.boldpreciousmetals.com",
       "tracked": 381,
-      "fresh": 230
+      "fresh": 270
     },
     {
       "store": "https://www.govmint.com",
@@ -237,13 +237,13 @@
     },
     {
       "store": "https://www.perthmint.com",
-      "tracked": 747,
-      "fresh": 208
+      "tracked": 767,
+      "fresh": 228
     },
     {
       "store": "https://www.thecoinshop.com.au",
       "tracked": 75,
-      "fresh": 65
+      "fresh": 0
     },
     {
       "store": "https://www.royalmint.com",
@@ -252,8 +252,8 @@
     },
     {
       "store": "https://www.chards.co.uk",
-      "tracked": 397,
-      "fresh": 170
+      "tracked": 403,
+      "fresh": 176
     },
     {
       "store": "https://www.mdm.de",

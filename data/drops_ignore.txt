@@ -1148,11 +1148,13 @@ https://www.chards.co.uk/1893-gold-sovereign-victoria-jubilee-head-melbourne/594
 https://www.chards.co.uk/1894-gold-eagle-double-coronet-liberty-head-philadelphia/12311
 https://www.chards.co.uk/1894-gold-sovereign-victoria-old-head-sydney/5947
 https://www.chards.co.uk/1895-gold-eagle-double-coronet-liberty-head-philadelphia/12313
+https://www.chards.co.uk/1896-gold-eagle-double-coronet-liberty-head-philadelphia/12312
 https://www.chards.co.uk/1896-gold-sovereign-victoria-old-head-london/5943
 https://www.chards.co.uk/1896-gold-sovereign-victoria-old-head-melbourne/5946
 https://www.chards.co.uk/1897-gold-eagle-double-coronet-liberty-head-philadelphia/12304
 https://www.chards.co.uk/1897-gold-eagle-double-coronet-liberty-head-sf-mint/12303
 https://www.chards.co.uk/1897-gold-sovereign-victoria-old-head-melbourne/5941
+https://www.chards.co.uk/1898-gold-eagle-double-coronet-liberty-head-coin/12295
 https://www.chards.co.uk/1898-gold-sovereign-victoria-old-head-london/5937
 https://www.chards.co.uk/1898-gold-sovereign-victoria-old-head-melbourne/5935
 https://www.chards.co.uk/1899-gold-eagle-double-coronet-liberty-head-philadelphia/12316
@@ -1160,6 +1162,7 @@ https://www.chards.co.uk/1899-gold-sovereign-victoria-old-head-london/5929
 https://www.chards.co.uk/1899-gold-sovereign-victoria-old-head-melbourne/5927
 https://www.chards.co.uk/1899-gold-sovereign-victoria-old-head-perth/5931
 https://www.chards.co.uk/1899-gold-sovereign-victoria-old-head-sydney/5932
+https://www.chards.co.uk/1900-gold-eagle-double-coronet-liberty-head-philadelphia/12310
 https://www.chards.co.uk/1900-gold-eagle-double-coronet-liberty-head-sf-mint/12308
 https://www.chards.co.uk/1900-gold-sovereign-victoria-old-head-melbourne/6635
 https://www.chards.co.uk/1900-gold-sovereign-victoria-old-head-perth/5921
@@ -1906,6 +1909,10 @@ https://www.chards.co.uk/gold-half-sovereign-victoria-old-head-bullion/1291
 https://www.chards.co.uk/gold-one-ounce-crown-one-ounce-bullion-coin/654
 https://www.chards.co.uk/gold-one-ounce-noble-one-ounce-coin/653
 https://www.chards.co.uk/gold-ten-gram-swan-design-bullion-bar/492
+https://www.chards.co.uk/gold-twenty-20-franc-bullion-french/1568
+https://www.chards.co.uk/gold-twenty-20-franc-bullion-french/1570
+https://www.chards.co.uk/gold-twenty-20-franc-bullion-french/1571
+https://www.chards.co.uk/gold-twenty-20-franc-bullion-french/1572
 https://www.chards.co.uk/gold-twenty-mark-bullion-coin-germany/1144
 https://www.chards.co.uk/isle-of-man-1974-gold-sovereign-elizabeth-ii-bullion-coin/1456
 https://www.chards.co.uk/king-george-v-bullion-sovereign-gold-coin/1399
