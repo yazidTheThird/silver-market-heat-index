@@ -1230,6 +1230,8 @@ https://www.chards.co.uk/1914-gold-sovereign-george-v-london/6058
 https://www.chards.co.uk/1914-gold-sovereign-george-v-melbourne/6057
 https://www.chards.co.uk/1914-gold-sovereign-george-v-perth/6055
 https://www.chards.co.uk/1914-gold-sovereign-george-v-sydney/6056
+https://www.chards.co.uk/1915-gold-20-corona-austrian/1721
+https://www.chards.co.uk/1915-gold-austrian-100-corona/1727
 https://www.chards.co.uk/1915-gold-one-ducat-austrian-coin/692
 https://www.chards.co.uk/1915-gold-sovereign-george-v-london/6048
 https://www.chards.co.uk/1915-gold-sovereign-george-v-melbourne/6044
@@ -1248,6 +1250,7 @@ https://www.chards.co.uk/1918-gold-sovereign-george-v-melbourne/5952
 https://www.chards.co.uk/1918-gold-sovereign-george-v-perth/5953
 https://www.chards.co.uk/1918-gold-sovereign-george-v-sydney/5954
 https://www.chards.co.uk/1919-gold-sovereign-george-v-canada/5957
+https://www.chards.co.uk/1920-2-pesos-gold-coin-mexico-preowned/1709
 https://www.chards.co.uk/1921-gold-sovereign-george-v-perth/5961
 https://www.chards.co.uk/1922-gold-eagle-double-st-gaudens-coin/12342
 https://www.chards.co.uk/1922-gold-sovereign-george-v-perth/5963
@@ -1269,10 +1272,14 @@ https://www.chards.co.uk/1930-switzerland-20-francs-gold-bullion-coin/1359
 https://www.chards.co.uk/1931-gold-sovereign-george-v-perth/6005
 https://www.chards.co.uk/1931-gold-sovereign-george-v-south-africa/6006
 https://www.chards.co.uk/1932-gold-sovereign-george-v-south-africa/6004
+https://www.chards.co.uk/1935-gold-swiss-20-francs-bullion-coin/1707
+https://www.chards.co.uk/1945-gold-2-pesos-mexico/1708
+https://www.chards.co.uk/1945-gold-25-pesos-mexico/1712
 https://www.chards.co.uk/1957-gold-sovereign-elizabeth-ii/6003
 https://www.chards.co.uk/1958-gold-sovereign-elizabeth-ii/5951
 https://www.chards.co.uk/1959-gold-sovereign-elizabeth-ii/5989
 https://www.chards.co.uk/1962-gold-sovereign-elizabeth-ii/7907
+https://www.chards.co.uk/1962-south-african-gold-2-rand-coin/1677
 https://www.chards.co.uk/1963-gold-sovereign-elizabeth-ii/6002
 https://www.chards.co.uk/1964-gold-sovereign-elizabeth-ii/6001
 https://www.chards.co.uk/1965-gold-sovereign-elizabeth-ii/6000
@@ -1281,12 +1288,14 @@ https://www.chards.co.uk/1967-gold-sovereign-elizabeth-ii/5998
 https://www.chards.co.uk/1968-gold-olympic-medal-bullion-mexico/540
 https://www.chards.co.uk/1968-gold-sovereign-elizabeth-ii/5967
 https://www.chards.co.uk/1968-silver-25-pesos-mexico/622
+https://www.chards.co.uk/1970-gold-5000-francs-republique-de-guinea-echnaton/1642
 https://www.chards.co.uk/1973-gold-half-bullion-sovereign-isle-of-man/1459
 https://www.chards.co.uk/1973-gold-isle-of-man-five-pounds/1455
 https://www.chards.co.uk/1973-gold-sovereign-isle-of-man-manx/1142
 https://www.chards.co.uk/1973-isle-of-man-double-sovereign-two-pounds-bullion-coin/1454
 https://www.chards.co.uk/1974-gold-isle-of-man-five-pounds/1465
 https://www.chards.co.uk/1974-gold-sovereign-elizabeth-ii/5997
+https://www.chards.co.uk/1976-gold-austrian-1000-schilling-bullion/1717
 https://www.chards.co.uk/1976-gold-sovereign-elizabeth-ii/5996
 https://www.chards.co.uk/1977-silver-five-roubles-russian-scenes-of-leningrad/578
 https://www.chards.co.uk/1977-silver-five-roubles-russian-scenes-of-tallinn/581
@@ -1366,6 +1375,7 @@ https://www.chards.co.uk/1991-gold-maple-quarter-ounce-coin/1390
 https://www.chards.co.uk/1991-gold-maple-tenth-ounce-coin/1419
 https://www.chards.co.uk/1991-silver-eagle-one-ounce-bullion-coin/702
 https://www.chards.co.uk/1991-silver-maple-one-ounce-bullion-coin/756
+https://www.chards.co.uk/1992-austrian-quarter-ounce-gold-philharmonic-coin-pre-owned/1730
 https://www.chards.co.uk/1992-gold-1-oz-bullion-maple-leaf-coin-canada/1052
 https://www.chards.co.uk/1992-gold-eagle-tenth-ounce-coin/1177
 https://www.chards.co.uk/1992-gold-maple-quarter-ounce-coin/1380
@@ -1409,6 +1419,7 @@ https://www.chards.co.uk/1998-silver-maple-one-ounce-coin/1065
 https://www.chards.co.uk/1999-gold-eagle-quarter-ounce-coin/1201
 https://www.chards.co.uk/1999-gold-eagle-tenth-ounce-coin/1176
 https://www.chards.co.uk/1999-gold-maple-tenth-ounce-coin/1408
+https://www.chards.co.uk/1999-gold-one-tenth-ounce-philharmonic-coin-grade-c/1643
 https://www.chards.co.uk/1999-half-ounce-gold-krugerrand-bullion-coin/1120
 https://www.chards.co.uk/1999-silver-britannia-one-ounce-bullion-coin/1277
 https://www.chards.co.uk/1999-silver-eagle-one-ounce-bullion-coin/710
@@ -1441,6 +1452,7 @@ https://www.chards.co.uk/2002-gold-eagle-half-ounce-coin/1203
 https://www.chards.co.uk/2002-gold-eagle-quarter-ounce-coin/1196
 https://www.chards.co.uk/2002-gold-eagle-tenth-ounce-coin/1193
 https://www.chards.co.uk/2002-gold-half-sovereign-shield-back-elizabeth-ii-unc/868
+https://www.chards.co.uk/2002-gold-one-ounce-libertad-one-ounce-mexico/1714
 https://www.chards.co.uk/2002-gold-sovereign-elizabeth-ii-unc/790
 https://www.chards.co.uk/2002-silver-britannia-one-ounce-coin/742
 https://www.chards.co.uk/2002-silver-eagle-one-ounce-bullion-coin/714
@@ -1500,6 +1512,7 @@ https://www.chards.co.uk/2009-gold-panda-one-ounce-bullion-coin/1102
 https://www.chards.co.uk/2009-gold-panda-one-twentieth-ounce-bullion-chinese-coin/1138
 https://www.chards.co.uk/2009-gold-philharmonic-one-ounce-bullion-coin/1154
 https://www.chards.co.uk/2009-gold-sovereign-elizabeth-ii-uncirculated/786
+https://www.chards.co.uk/2009-mexican-gold-libertad-quarter-ounce-gold-coin/1716
 https://www.chards.co.uk/2009-silver-eagle-one-ounce-bullion-coin/724
 https://www.chards.co.uk/2009-silver-koala-one-ounce-bullion-coin/556
 https://www.chards.co.uk/2009-silver-koala-ten-ounce-bullion-coin/507
