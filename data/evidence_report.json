@@ -3,18 +3,18 @@
     {
       "segment": "Colorized silver Eagles",
       "current": {
-        "eligible": 1,
+        "eligible": 0,
         "unavailable": 0,
         "unknown": 0
       },
       "previous": {
-        "eligible": 1,
+        "eligible": 2,
         "unavailable": 0,
         "unknown": 0
       },
-      "matched_stores": 1,
-      "matched_current": 1,
-      "matched_previous": 1,
+      "matched_stores": 0,
+      "matched_current": 0,
+      "matched_previous": 0,
       "change_pp": null,
       "confidence": "Insufficient evidence"
     },
@@ -26,7 +26,7 @@
         "unknown": 0
       },
       "previous": {
-        "eligible": 2,
+        "eligible": 0,
         "unavailable": 0,
         "unknown": 0
       },
@@ -44,7 +44,7 @@
         "unknown": 0
       },
       "previous": {
-        "eligible": 1,
+        "eligible": 0,
         "unavailable": 0,
         "unknown": 0
       },
@@ -55,24 +55,24 @@
       "confidence": "Insufficient evidence"
     }
   ],
-  "fresh_stores": 23,
+  "fresh_stores": 25,
   "configured_stores": 37,
-  "fresh_listings": 28223,
-  "tracked_listings": 37622,
+  "fresh_listings": 26103,
+  "tracked_listings": 37652,
   "horizon_days": 7,
   "note": "Store-listing availability; not unit sales. Same product at different stores counts as separate listings.",
   "sales": [],
   "sales_error": "",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "methodology_version": 2,
   "snapshot": {
-    "colorized_tracked": 3332,
-    "tracked": 37622,
-    "available": 13246,
-    "unavailable": 14977,
-    "unknown": 9399,
-    "colorized_available": 1118,
-    "colorized_unavailable": 1716
+    "colorized_tracked": 3334,
+    "tracked": 37652,
+    "available": 12095,
+    "unavailable": 14008,
+    "unknown": 11549,
+    "colorized_available": 774,
+    "colorized_unavailable": 1582
   },
   "collectors": [
     {
@@ -83,7 +83,7 @@
     {
       "store": "https://www.herobullion.com",
       "tracked": 1452,
-      "fresh": 1419
+      "fresh": 0
     },
     {
       "store": "https://grreserve.com",
@@ -93,7 +93,7 @@
     {
       "store": "https://bullionsharks.com",
       "tracked": 63,
-      "fresh": 0
+      "fresh": 23
     },
     {
       "store": "https://popcoins.store",
@@ -118,12 +118,12 @@
     {
       "store": "https://www.apmex.com",
       "tracked": 562,
-      "fresh": 153
+      "fresh": 0
     },
     {
       "store": "https://sdbullion.com",
       "tracked": 184,
-      "fresh": 122
+      "fresh": 2
     },
     {
       "store": "https://bullionexchanges.com",
@@ -148,12 +148,12 @@
     {
       "store": "https://www.moderncoinmart.com",
       "tracked": 3769,
-      "fresh": 2766
+      "fresh": 2761
     },
     {
       "store": "https://www.pinehurstcoins.com",
-      "tracked": 3670,
-      "fresh": 2628
+      "tracked": 3677,
+      "fresh": 2624
     },
     {
       "store": "https://www.intagliomint.com",
@@ -203,7 +203,7 @@
     {
       "store": "https://www.goldstackers.com.au",
       "tracked": 11,
-      "fresh": 9
+      "fresh": 8
     },
     {
       "store": "https://www.nzmint.com",
@@ -218,17 +218,17 @@
     {
       "store": "https://www.goldenstatemint.com",
       "tracked": 72,
-      "fresh": 72
+      "fresh": 2
     },
     {
       "store": "https://www.texmetals.com",
       "tracked": 97,
-      "fresh": 0
+      "fresh": 38
     },
     {
       "store": "https://www.boldpreciousmetals.com",
       "tracked": 381,
-      "fresh": 0
+      "fresh": 40
     },
     {
       "store": "https://www.govmint.com",
@@ -237,13 +237,13 @@
     },
     {
       "store": "https://www.perthmint.com",
-      "tracked": 826,
-      "fresh": 227
+      "tracked": 845,
+      "fresh": 38
     },
     {
       "store": "https://www.thecoinshop.com.au",
       "tracked": 75,
-      "fresh": 0
+      "fresh": 40
     },
     {
       "store": "https://www.royalmint.com",
@@ -252,13 +252,13 @@
     },
     {
       "store": "https://www.chards.co.uk",
-      "tracked": 420,
-      "fresh": 183
+      "tracked": 424,
+      "fresh": 36
     },
     {
       "store": "https://www.mdm.de",
       "tracked": 589,
-      "fresh": 163
+      "fresh": 10
     }
   ],
   "market": {
