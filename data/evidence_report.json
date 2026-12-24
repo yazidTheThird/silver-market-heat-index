@@ -55,10 +55,10 @@
       "confidence": "Insufficient evidence"
     }
   ],
-  "fresh_stores": 28,
+  "fresh_stores": 30,
   "configured_stores": 37,
-  "fresh_listings": 27655,
-  "tracked_listings": 37894,
+  "fresh_listings": 28792,
+  "tracked_listings": 37919,
   "horizon_days": 7,
   "note": "Store-listing availability; not unit sales. Same product at different stores counts as separate listings.",
   "sales": [],
@@ -67,18 +67,18 @@
   "methodology_version": 2,
   "snapshot": {
     "colorized_tracked": 3341,
-    "tracked": 37894,
-    "available": 12808,
-    "unavailable": 14847,
-    "unknown": 10239,
-    "colorized_available": 1024,
-    "colorized_unavailable": 1683
+    "tracked": 37919,
+    "available": 13590,
+    "unavailable": 15202,
+    "unknown": 9127,
+    "colorized_available": 1185,
+    "colorized_unavailable": 1771
   },
   "collectors": [
     {
       "store": "https://www.coinstv.net",
-      "tracked": 4216,
-      "fresh": 3889
+      "tracked": 4219,
+      "fresh": 3890
     },
     {
       "store": "https://www.herobullion.com",
@@ -93,7 +93,7 @@
     {
       "store": "https://bullionsharks.com",
       "tracked": 63,
-      "fresh": 0
+      "fresh": 56
     },
     {
       "store": "https://popcoins.store",
@@ -117,18 +117,18 @@
     },
     {
       "store": "https://www.apmex.com",
-      "tracked": 581,
-      "fresh": 55
+      "tracked": 603,
+      "fresh": 162
     },
     {
       "store": "https://sdbullion.com",
       "tracked": 184,
-      "fresh": 2
+      "fresh": 120
     },
     {
       "store": "https://bullionexchanges.com",
       "tracked": 16,
-      "fresh": 0
+      "fresh": 11
     },
     {
       "store": "https://www.providentmetals.com",
@@ -148,12 +148,12 @@
     {
       "store": "https://www.moderncoinmart.com",
       "tracked": 3865,
-      "fresh": 2762
+      "fresh": 2760
     },
     {
       "store": "https://www.pinehurstcoins.com",
       "tracked": 3683,
-      "fresh": 2626
+      "fresh": 2624
     },
     {
       "store": "https://www.intagliomint.com",
@@ -198,7 +198,7 @@
     {
       "store": "https://www.melbournecoins.com.au",
       "tracked": 966,
-      "fresh": 758
+      "fresh": 757
     },
     {
       "store": "https://www.goldstackers.com.au",
@@ -218,69 +218,69 @@
     {
       "store": "https://www.goldenstatemint.com",
       "tracked": 72,
-      "fresh": 2
+      "fresh": 72
     },
     {
       "store": "https://www.texmetals.com",
       "tracked": 97,
-      "fresh": 39
+      "fresh": 89
     },
     {
       "store": "https://www.boldpreciousmetals.com",
       "tracked": 381,
-      "fresh": 80
+      "fresh": 230
     },
     {
       "store": "https://www.govmint.com",
       "tracked": 465,
-      "fresh": 2
+      "fresh": 19
     },
     {
       "store": "https://www.perthmint.com",
       "tracked": 917,
-      "fresh": 54
+      "fresh": 203
     },
     {
       "store": "https://www.thecoinshop.com.au",
       "tracked": 75,
-      "fresh": 40
+      "fresh": 65
     },
     {
       "store": "https://www.royalmint.com",
       "tracked": 815,
-      "fresh": 78
+      "fresh": 172
     },
     {
       "store": "https://www.chards.co.uk",
       "tracked": 428,
-      "fresh": 37
+      "fresh": 184
     },
     {
       "store": "https://www.mdm.de",
       "tracked": 589,
-      "fresh": 9
+      "fresh": 156
     }
   ],
   "market": {
     "silver_spot": {
-      "value": 41.08,
-      "date": "2026-12-23"
+      "value": 42.88,
+      "date": "2026-12-24"
     },
     "silver_ret7_pct": {
-      "value": -0.72,
-      "date": "2026-12-23"
+      "value": -1.01,
+      "date": "2026-12-24"
     },
     "silver_ret30_pct": {
-      "value": -4.78,
-      "date": "2026-12-23"
+      "value": 5.21,
+      "date": "2026-12-24"
     },
     "ebay_colorized_listings": {
-      "value": 10741.0,
-      "date": "2026-12-23"
+      "value": 10876.0,
+      "date": "2026-12-24"
     },
     "ebay_collector_premium": {
-      "value": 1.27,
-      "date": "2026-12-23"
+      "value": 1.269,
+      "date": "2026-12-24"
     }
   }
 }
