@@ -55,10 +55,10 @@
       "confidence": "Insufficient evidence"
     }
   ],
-  "fresh_stores": 27,
+  "fresh_stores": 22,
   "configured_stores": 37,
-  "fresh_listings": 27242,
-  "tracked_listings": 38020,
+  "fresh_listings": 26867,
+  "tracked_listings": 38050,
   "horizon_days": 7,
   "note": "Store-listing availability; not unit sales. Same product at different stores counts as separate listings.",
   "sales": [],
@@ -66,13 +66,13 @@
   "as_of": "2026-12-25",
   "methodology_version": 2,
   "snapshot": {
-    "colorized_tracked": 3349,
-    "tracked": 38020,
-    "available": 12740,
-    "unavailable": 14502,
-    "unknown": 10778,
-    "colorized_available": 831,
-    "colorized_unavailable": 1684
+    "colorized_tracked": 3356,
+    "tracked": 38050,
+    "available": 12452,
+    "unavailable": 14415,
+    "unknown": 11183,
+    "colorized_available": 762,
+    "colorized_unavailable": 1633
   },
   "collectors": [
     {
@@ -93,7 +93,7 @@
     {
       "store": "https://bullionsharks.com",
       "tracked": 63,
-      "fresh": 56
+      "fresh": 0
     },
     {
       "store": "https://popcoins.store",
@@ -223,37 +223,37 @@
     {
       "store": "https://www.texmetals.com",
       "tracked": 97,
-      "fresh": 89
+      "fresh": 0
     },
     {
       "store": "https://www.boldpreciousmetals.com",
       "tracked": 381,
-      "fresh": 218
+      "fresh": 0
     },
     {
       "store": "https://www.govmint.com",
       "tracked": 465,
-      "fresh": 5
+      "fresh": 0
     },
     {
       "store": "https://www.perthmint.com",
-      "tracked": 989,
-      "fresh": 214
+      "tracked": 1018,
+      "fresh": 243
     },
     {
       "store": "https://www.thecoinshop.com.au",
       "tracked": 75,
-      "fresh": 75
+      "fresh": 0
     },
     {
       "store": "https://www.royalmint.com",
       "tracked": 815,
-      "fresh": 226
+      "fresh": 264
     },
     {
       "store": "https://www.chards.co.uk",
-      "tracked": 432,
-      "fresh": 187
+      "tracked": 433,
+      "fresh": 188
     },
     {
       "store": "https://www.mdm.de",
