@@ -1292,6 +1292,8 @@ https://www.chards.co.uk/1968-gold-olympic-medal-bullion-mexico/540
 https://www.chards.co.uk/1968-gold-sovereign-elizabeth-ii/5967
 https://www.chards.co.uk/1968-silver-25-pesos-mexico/622
 https://www.chards.co.uk/1970-gold-5000-francs-republique-de-guinea-echnaton/1642
+https://www.chards.co.uk/1970-gold-krugerrand-one-ounce-coin/1932
+https://www.chards.co.uk/1971-gold-krugerrand-one-ounce-coin/1933
 https://www.chards.co.uk/1973-gold-half-bullion-sovereign-isle-of-man/1459
 https://www.chards.co.uk/1973-gold-isle-of-man-five-pounds/1455
 https://www.chards.co.uk/1973-gold-sovereign-isle-of-man-manx/1142
@@ -1337,6 +1339,7 @@ https://www.chards.co.uk/1980-silver-five-roubles-russian-gorodki-stick-throwing
 https://www.chards.co.uk/1980-silver-five-roubles-russian-gymnastics/589
 https://www.chards.co.uk/1980-silver-five-roubles-russian/590
 https://www.chards.co.uk/1980-silver-ten-roubles-russian-reindeer-racing/573
+https://www.chards.co.uk/1981-gold-krugerrand-one-ounce-coin/1928
 https://www.chards.co.uk/1981-gold-sovereign-elizabeth-ii/8122
 https://www.chards.co.uk/1982-gold-maple-quarter-ounce-coin/1373
 https://www.chards.co.uk/1982-gold-sovereign-elizabeth-ii-/8123
@@ -1380,6 +1383,7 @@ https://www.chards.co.uk/1990-gold-eagle-tenth-ounce-coin/1171
 https://www.chards.co.uk/1990-gold-maple-tenth-ounce-coin/1428
 https://www.chards.co.uk/1990-silver-eagle-one-ounce-bullion-coin/701
 https://www.chards.co.uk/1990-silver-maple-one-ounce-bullion-coin/759
+https://www.chards.co.uk/1991-gold-britannia-one-ounce-bullion-coin/1929
 https://www.chards.co.uk/1991-gold-eagle-tenth-ounce-coin/1166
 https://www.chards.co.uk/1991-gold-maple-quarter-ounce-coin/1390
 https://www.chards.co.uk/1991-gold-maple-tenth-ounce-coin/1419
