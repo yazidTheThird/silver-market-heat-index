@@ -1296,10 +1296,13 @@ https://www.chards.co.uk/1970-gold-krugerrand-one-ounce-coin/1932
 https://www.chards.co.uk/1971-gold-krugerrand-one-ounce-coin/1933
 https://www.chards.co.uk/1973-gold-half-bullion-sovereign-isle-of-man/1459
 https://www.chards.co.uk/1973-gold-isle-of-man-five-pounds/1455
+https://www.chards.co.uk/1973-gold-krugerrand-one-ounce-coin/1934
 https://www.chards.co.uk/1973-gold-sovereign-isle-of-man-manx/1142
 https://www.chards.co.uk/1973-isle-of-man-double-sovereign-two-pounds-bullion-coin/1454
 https://www.chards.co.uk/1974-gold-isle-of-man-five-pounds/1465
+https://www.chards.co.uk/1974-gold-krugerrand-one-ounce-coin/1937
 https://www.chards.co.uk/1974-gold-sovereign-elizabeth-ii/5997
+https://www.chards.co.uk/1975-gold-krugerrand-one-ounce-coin/1938
 https://www.chards.co.uk/1976-canadian-montreal-olympic-games-gold-bullion-coin/1758
 https://www.chards.co.uk/1976-gold-austrian-1000-schilling-bullion/1717
 https://www.chards.co.uk/1976-gold-sovereign-elizabeth-ii/5996
@@ -1615,6 +1618,7 @@ https://www.chards.co.uk/2016-beatrix-potter-peter-rabbit-fifty-pence-bu-coin/47
 https://www.chards.co.uk/2016-beatrix-potter-squirrel-nutkin-fifty-pence-bu-coin/473
 https://www.chards.co.uk/2016-brass-eu-medallion-coin/481
 https://www.chards.co.uk/2016-copper-eu-medallion-coin/447
+https://www.chards.co.uk/2016-farewell-and-nations-of-the-crown-one-pound-bu-coin/1935
 https://www.chards.co.uk/2016-gold-britannia-one-ounce-bullion-coin/482
 https://www.chards.co.uk/2016-gold-kangaroo-nugget-half-ounce-bullion-coin/457
 https://www.chards.co.uk/2016-gold-kangaroo-nugget-quarter-ounce-bullion-coin/604
