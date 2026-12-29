@@ -1,61 +1,61 @@
 scope,dimension,group,tracked,snapshot_soldout_share,launches,launch_soldout_share,sellouts_timed,median_hours_to_sellout,fast_share,heat,confidence
-all,Base coin,Bar,451,0.668,0,,3,55.2,,,Catalog only
-all,Base coin,Britannia,120,0.775,0,,1,101.8,,,Catalog only
-all,Base coin,Half dollar,355,0.82,0,,6,16.1,,,Catalog only
-all,Base coin,Kangaroo/Koala/Kookaburra,571,0.717,0,,1,30.6,,,Catalog only
-all,Base coin,Krugerrand,26,0.833,0,,0,,,,Catalog only
-all,Base coin,Libertad,214,0.865,0,,2,384.6,,,Catalog only
-all,Base coin,Maple Leaf,289,0.756,0,,4,81.4,,,Catalog only
-all,Base coin,"Other mint coins (Niue, Cook Is., Cameroon…)",10982,0.7,0,,63,31.1,,,Catalog only
-all,Base coin,Panda,75,0.654,0,,2,70.0,,,Catalog only
-all,Base coin,Perth Lunar,546,0.86,0,,0,,,,Catalog only
-all,Base coin,Philharmonic,15,0.4,0,,0,,,,Catalog only
-all,Base coin,Round/medal,899,0.512,0,,2,481.0,,,Catalog only
-all,Base coin,Silver Eagle,6189,0.266,0,,10,16.2,,,Catalog only
-all,Finish,Antiqued / high relief,1325,0.827,0,,7,49.2,,,Catalog only
-all,Finish,Black proof / ruthenium,157,0.814,0,,1,19.0,,,Catalog only
+all,Base coin,Bar,451,0.645,0,,3,55.2,,,Catalog only
+all,Base coin,Britannia,120,0.753,0,,1,101.8,,,Catalog only
+all,Base coin,Half dollar,355,0.821,0,,6,16.1,,,Catalog only
+all,Base coin,Kangaroo/Koala/Kookaburra,572,0.716,0,,1,30.6,,,Catalog only
+all,Base coin,Krugerrand,26,0.714,0,,0,,,,Catalog only
+all,Base coin,Libertad,214,0.861,0,,2,384.6,,,Catalog only
+all,Base coin,Maple Leaf,289,0.723,0,,4,81.4,,,Catalog only
+all,Base coin,"Other mint coins (Niue, Cook Is., Cameroon…)",10991,0.68,0,,63,31.1,,,Catalog only
+all,Base coin,Panda,75,0.638,0,,2,70.0,,,Catalog only
+all,Base coin,Perth Lunar,545,0.864,0,,0,,,,Catalog only
+all,Base coin,Philharmonic,15,0.333,0,,0,,,,Catalog only
+all,Base coin,Round/medal,902,0.483,0,,3,359.5,,,Catalog only
+all,Base coin,Silver Eagle,6189,0.271,0,,10,16.2,,,Catalog only
+all,Finish,Antiqued / high relief,1325,0.826,0,,7,49.2,,,Catalog only
+all,Finish,Black proof / ruthenium,158,0.808,0,,1,19.0,,,Catalog only
 all,Finish,Diamond dust,26,0.731,0,,1,81.6,,,Catalog only
-all,Finish,Gem / crystal inlay,199,0.711,0,,3,21.6,,,Catalog only
-all,Finish,Gilded / gold-plated,592,0.758,0,,0,,,,Catalog only
-all,Finish,Glow / special ink,53,0.686,0,,1,12.5,,,Catalog only
-all,Finish,Holographic / iridescent,30,0.815,0,,2,29.3,,,Catalog only
-all,Finish,Standard finish,18350,0.596,0,,79,31.1,,,Catalog only
-all,Mintage,"1,001–5,000",1297,0.743,0,,13,101.8,,,Catalog only
-all,Mintage,250 or less,762,0.68,0,,5,17.5,,,Catalog only
-all,Mintage,"251–1,000",1862,0.729,0,,11,21.6,,,Catalog only
-all,Mintage,"5,000+",1224,0.85,0,,14,19.2,,,Catalog only
-all,Premium,1.5–2.5× spot,5215,0.607,0,,7,29.7,,,Catalog only
-all,Premium,2.5–4× spot,4465,0.619,0,,8,75.2,,,Catalog only
-all,Premium,4×+ spot,9207,0.574,0,,79,30.6,,,Catalog only
-all,Premium,Under 1.5× spot,1128,0.868,0,,0,,,,Catalog only
-all,Price,$100–200,6172,0.579,0,,34,48.9,,,Catalog only
-all,Price,$200–500,4374,0.598,0,,16,18.9,,,Catalog only
-all,Price,$500+,1948,0.744,0,,19,14.2,,,Catalog only
-all,Price,$50–100,6076,0.569,0,,13,149.0,,,Catalog only
-all,Price,Under $50,1445,0.727,0,,12,80.8,,,Catalog only
-all,Size,1 oz,11671,0.571,0,,28,23.0,,,Catalog only
-all,Size,1/2 oz,695,0.567,0,,2,454.1,,,Catalog only
-all,Size,10 oz+,187,0.895,0,,0,,,,Catalog only
-all,Size,2–3 oz,2160,0.715,0,,2,111.6,,,Catalog only
-all,Size,5 oz,568,0.855,0,,0,,,,Catalog only
-all,Size,Half dollar,466,0.854,0,,10,13.4,,,Catalog only
-all,Size,Kilo,230,0.818,0,,2,356.0,,,Catalog only
-all,Size,Other,4271,0.626,0,,38,138.5,,,Catalog only
-all,Size,Under 1/2 oz,484,0.589,0,,12,32.6,,,Catalog only
-all,Store,apmex.com,412,0.039,0,,0,,,,Catalog only
+all,Finish,Gem / crystal inlay,199,0.688,0,,3,21.6,,,Catalog only
+all,Finish,Gilded / gold-plated,593,0.754,0,,0,,,,Catalog only
+all,Finish,Glow / special ink,53,0.615,0,,1,12.5,,,Catalog only
+all,Finish,Holographic / iridescent,30,0.8,0,,2,29.3,,,Catalog only
+all,Finish,Standard finish,18360,0.572,0,,80,31.4,,,Catalog only
+all,Mintage,"1,001–5,000",1297,0.729,0,,13,101.8,,,Catalog only
+all,Mintage,250 or less,762,0.677,0,,5,17.5,,,Catalog only
+all,Mintage,"251–1,000",1865,0.727,0,,11,21.6,,,Catalog only
+all,Mintage,"5,000+",1225,0.861,0,,14,19.2,,,Catalog only
+all,Premium,1.5–2.5× spot,5189,0.586,0,,7,29.7,,,Catalog only
+all,Premium,2.5–4× spot,4501,0.621,0,,8,75.2,,,Catalog only
+all,Premium,4×+ spot,9243,0.538,0,,80,31.1,,,Catalog only
+all,Premium,Under 1.5× spot,1094,0.867,0,,0,,,,Catalog only
+all,Price,$100–200,6177,0.571,0,,34,48.9,,,Catalog only
+all,Price,$200–500,4377,0.59,0,,16,18.9,,,Catalog only
+all,Price,$500+,1949,0.738,0,,19,14.2,,,Catalog only
+all,Price,$50–100,6078,0.525,0,,14,169.6,,,Catalog only
+all,Price,Under $50,1446,0.683,0,,12,80.8,,,Catalog only
+all,Size,1 oz,11676,0.562,0,,28,23.0,,,Catalog only
+all,Size,1/2 oz,695,0.555,0,,2,454.1,,,Catalog only
+all,Size,10 oz+,187,0.896,0,,0,,,,Catalog only
+all,Size,2–3 oz,2161,0.715,0,,2,111.6,,,Catalog only
+all,Size,5 oz,568,0.849,0,,0,,,,Catalog only
+all,Size,Half dollar,466,0.855,0,,10,13.4,,,Catalog only
+all,Size,Kilo,229,0.83,0,,2,356.0,,,Catalog only
+all,Size,Other,4274,0.555,0,,39,149.0,,,Catalog only
+all,Size,Under 1/2 oz,488,0.567,0,,12,32.6,,,Catalog only
+all,Store,apmex.com,420,0.044,0,,0,,,,Catalog only
 all,Store,boldpreciousmetals.com,291,0.706,0,,0,,,,Catalog only
-all,Store,bullionexchanges.com,16,0.0,0,,0,,,,Catalog only
-all,Store,bullionmart.ca,1093,0.833,0,,0,,,,Catalog only
-all,Store,bullionsharks.com,47,0.0,0,,0,,,,Catalog only
-all,Store,cdncoin.com,332,0.515,0,,13,411.5,,,Catalog only
-all,Store,chards.co.uk,114,0.893,0,,0,,,,Catalog only
-all,Store,coinstv.net,2410,0.895,0,,52,15.3,,,Catalog only
+all,Store,bullionexchanges.com,16,,0,,0,,,,Catalog only
+all,Store,bullionmart.ca,1093,,0,,0,,,,Catalog only
+all,Store,bullionsharks.com,47,0.75,0,,0,,,,Catalog only
+all,Store,cdncoin.com,332,0.515,0,,14,385.5,,,Catalog only
+all,Store,chards.co.uk,114,0.91,0,,0,,,,Catalog only
+all,Store,coinstv.net,2412,0.893,0,,52,15.3,,,Catalog only
 all,Store,directcoins.com.au,433,0.536,0,,2,146.7,,,Catalog only
 all,Store,downies.com,729,0.624,0,,7,192.1,,,Catalog only
-all,Store,goldenstatemint.com,27,0.0,0,,0,,,,Catalog only
+all,Store,goldenstatemint.com,26,0.0,0,,0,,,,Catalog only
 all,Store,goldsilver.com,2,0.0,0,,0,,,,Catalog only
 all,Store,goldstackers.com.au,3,0.0,0,,0,,,,Catalog only
-all,Store,govmint.com,347,,0,,0,,,,Catalog only
+all,Store,govmint.com,347,1.0,0,,0,,,,Catalog only
 all,Store,grreserve.com,2518,0.903,0,,0,,,,Catalog only
 all,Store,herobullion.com,644,0.667,0,,0,,,,Catalog only
 all,Store,highlandmint.com,195,0.0,0,,0,,,,Catalog only
@@ -70,133 +70,133 @@ all,Store,nzmint.com,4,0.0,0,,0,,,,Catalog only
 all,Store,perthmint.com,682,0.845,0,,0,,,,Catalog only
 all,Store,pinehurstcoins.com,3069,0.0,0,,0,,,,Catalog only
 all,Store,royalmint.com,352,0.754,0,,0,,,,Catalog only
-all,Store,sdbullion.com,115,,0,,0,,,,Catalog only
+all,Store,sdbullion.com,118,0.4,0,,0,,,,Catalog only
 all,Store,summitmetals.com,49,0.824,0,,0,,,,Catalog only
 all,Store,texmetals.com,65,0.0,0,,0,,,,Catalog only
 all,Store,thecoinshop.com.au,26,0.0,0,,0,,,,Catalog only
 all,Sub-theme,Alien & sci-fi,102,0.667,0,,1,12.5,,,Catalog only
-all,Sub-theme,Anime & games,64,0.75,0,,0,,,,Catalog only
-all,Sub-theme,Art masterpieces,187,0.426,0,,2,138.8,,,Catalog only
-all,Sub-theme,Asian myth & samurai,250,0.789,0,,4,12.4,,,Catalog only
+all,Sub-theme,Anime & games,64,0.741,0,,0,,,,Catalog only
+all,Sub-theme,Art masterpieces,187,0.429,0,,2,138.8,,,Catalog only
+all,Sub-theme,Asian myth & samurai,251,0.776,0,,4,12.4,,,Catalog only
 all,Sub-theme,"Aztec, Maya & Inca",53,0.553,0,,0,,,,Catalog only
-all,Sub-theme,Bears,306,0.743,0,,3,106.3,,,Catalog only
-all,Sub-theme,Big cats,654,0.767,0,,6,55.9,,,Catalog only
-all,Sub-theme,Birthdays & gifts,495,0.414,0,,5,411.5,,,Catalog only
-all,Sub-theme,Brands & logos,67,0.873,0,,3,294.7,,,Catalog only
-all,Sub-theme,"Cars, trains & machines",187,0.626,0,,1,13.7,,,Catalog only
-all,Sub-theme,Christmas & holidays,189,0.658,0,,1,411.5,,,Catalog only
+all,Sub-theme,Bears,306,0.729,0,,3,106.3,,,Catalog only
+all,Sub-theme,Big cats,654,0.761,0,,6,55.9,,,Catalog only
+all,Sub-theme,Birthdays & gifts,496,0.396,0,,5,411.5,,,Catalog only
+all,Sub-theme,Brands & logos,67,0.885,0,,3,294.7,,,Catalog only
+all,Sub-theme,"Cars, trains & machines",187,0.604,0,,1,13.7,,,Catalog only
+all,Sub-theme,Christmas & holidays,191,0.664,0,,2,385.5,,,Catalog only
 all,Sub-theme,Day of the Dead,27,0.889,0,,1,17.5,,,Catalog only
-all,Sub-theme,"Deer, elk & bison",370,0.715,0,,3,15.1,,,Catalog only
-all,Sub-theme,Dinosaurs,55,0.491,0,,0,,,,Catalog only
-all,Sub-theme,Disney & cartoons,195,0.846,0,,2,193.8,,,Catalog only
-all,Sub-theme,Dragons,494,0.862,0,,4,18.4,,,Catalog only
-all,Sub-theme,Eagles & birds of prey,723,0.634,0,,4,28.6,,,Catalog only
-all,Sub-theme,Egyptian,109,0.74,0,,0,,,,Catalog only
-all,Sub-theme,Faith & religion,338,0.635,0,,0,,,,Catalog only
-all,Sub-theme,Fantasy & magic,169,0.752,0,,0,,,,Catalog only
-all,Sub-theme,Flags & states,1484,0.129,0,,0,,,,Catalog only
-all,Sub-theme,Flowers & plants,178,0.766,0,,0,,,,Catalog only
+all,Sub-theme,"Deer, elk & bison",371,0.713,0,,3,15.1,,,Catalog only
+all,Sub-theme,Dinosaurs,55,0.488,0,,0,,,,Catalog only
+all,Sub-theme,Disney & cartoons,195,0.855,0,,2,193.8,,,Catalog only
+all,Sub-theme,Dragons,494,0.856,0,,4,18.4,,,Catalog only
+all,Sub-theme,Eagles & birds of prey,723,0.621,0,,4,28.6,,,Catalog only
+all,Sub-theme,Egyptian,109,0.75,0,,0,,,,Catalog only
+all,Sub-theme,Faith & religion,338,0.614,0,,0,,,,Catalog only
+all,Sub-theme,Fantasy & magic,170,0.743,0,,0,,,,Catalog only
+all,Sub-theme,Flags & states,1484,0.116,0,,0,,,,Catalog only
+all,Sub-theme,Flowers & plants,178,0.713,0,,0,,,,Catalog only
 all,Sub-theme,Greek & Roman myth,197,0.738,0,,2,252.8,,,Catalog only
-all,Sub-theme,History & landmarks,444,0.691,0,,4,81.4,,,Catalog only
-all,Sub-theme,Horror & monsters,110,0.723,0,,0,,,,Catalog only
-all,Sub-theme,Horses,298,0.731,0,,2,7.3,,,Catalog only
-all,Sub-theme,Love & weddings,181,0.703,0,,0,,,,Catalog only
-all,Sub-theme,Luck & fortune,96,0.607,0,,0,,,,Catalog only
-all,Sub-theme,Lunar New Year,1235,0.809,0,,1,13.3,,,Catalog only
-all,Sub-theme,Marvel & DC,451,0.669,0,,3,222.7,,,Catalog only
-all,Sub-theme,Military & veterans,274,0.38,0,,0,,,,Catalog only
-all,Sub-theme,Money & crypto,49,0.578,0,,0,,,,Catalog only
-all,Sub-theme,"Moon, sun & stars",918,0.624,0,,2,152.0,,,Catalog only
-all,Sub-theme,Movies & TV,380,0.695,0,,1,440.9,,,Catalog only
-all,Sub-theme,Music,69,0.698,0,,0,,,,Catalog only
-all,Sub-theme,Norse myth & vikings,131,0.748,0,,0,,,,Catalog only
-all,Sub-theme,Other,9066,0.599,0,,41,18.6,,,Catalog only
-all,Sub-theme,Other birds,483,0.698,0,,3,48.6,,,Catalog only
-all,Sub-theme,Pirates & treasure,81,0.814,0,,1,173.3,,,Catalog only
-all,Sub-theme,Presidents & politics,620,0.588,0,,1,149.0,,,Catalog only
-all,Sub-theme,Reptiles & insects,443,0.785,0,,1,24.4,,,Catalog only
-all,Sub-theme,Sea life,212,0.759,0,,0,,,,Catalog only
-all,Sub-theme,Seasons & landscapes,151,0.659,0,,1,488.2,,,Catalog only
-all,Sub-theme,Skulls & reapers,46,0.775,0,,0,,,,Catalog only
-all,Sub-theme,Space & planets,168,0.721,0,,2,227.9,,,Catalog only
-all,Sub-theme,Sports,222,0.473,0,,2,253.6,,,Catalog only
-all,Sub-theme,Star Wars,208,0.861,0,,0,,,,Catalog only
+all,Sub-theme,History & landmarks,444,0.646,0,,4,81.4,,,Catalog only
+all,Sub-theme,Horror & monsters,110,0.728,0,,0,,,,Catalog only
+all,Sub-theme,Horses,298,0.749,0,,2,7.3,,,Catalog only
+all,Sub-theme,Love & weddings,181,0.689,0,,0,,,,Catalog only
+all,Sub-theme,Luck & fortune,96,0.573,0,,0,,,,Catalog only
+all,Sub-theme,Lunar New Year,1234,0.811,0,,1,13.3,,,Catalog only
+all,Sub-theme,Marvel & DC,451,0.644,0,,3,222.7,,,Catalog only
+all,Sub-theme,Military & veterans,274,0.354,0,,0,,,,Catalog only
+all,Sub-theme,Money & crypto,49,0.558,0,,0,,,,Catalog only
+all,Sub-theme,"Moon, sun & stars",918,0.608,0,,2,152.0,,,Catalog only
+all,Sub-theme,Movies & TV,380,0.689,0,,1,440.9,,,Catalog only
+all,Sub-theme,Music,69,0.679,0,,0,,,,Catalog only
+all,Sub-theme,Norse myth & vikings,131,0.737,0,,0,,,,Catalog only
+all,Sub-theme,Other,9073,0.57,0,,41,18.6,,,Catalog only
+all,Sub-theme,Other birds,483,0.702,0,,3,48.6,,,Catalog only
+all,Sub-theme,Pirates & treasure,81,0.839,0,,1,173.3,,,Catalog only
+all,Sub-theme,Presidents & politics,620,0.592,0,,1,149.0,,,Catalog only
+all,Sub-theme,Reptiles & insects,443,0.782,0,,1,24.4,,,Catalog only
+all,Sub-theme,Sea life,212,0.75,0,,0,,,,Catalog only
+all,Sub-theme,Seasons & landscapes,151,0.619,0,,1,488.2,,,Catalog only
+all,Sub-theme,Skulls & reapers,46,0.757,0,,0,,,,Catalog only
+all,Sub-theme,Space & planets,168,0.715,0,,2,227.9,,,Catalog only
+all,Sub-theme,Sports,222,0.45,0,,2,253.6,,,Catalog only
+all,Sub-theme,Star Wars,208,0.863,0,,0,,,,Catalog only
 all,Sub-theme,Tarot & occult,72,0.683,0,,0,,,,Catalog only
-all,Sub-theme,USA 250 & founding,220,0.473,0,,4,13.6,,,Catalog only
-all,Sub-theme,Warriors & knights,217,0.635,0,,1,90.3,,,Catalog only
-all,Sub-theme,Western zodiac,144,0.599,0,,0,,,,Catalog only
-all,Sub-theme,Wolves & dogs,117,0.787,0,,0,,,,Catalog only
-all,Theme,Art & history,264,0.478,0,,2,138.8,,,Catalog only
-all,Theme,Dragons,494,0.862,0,,4,18.4,,,Catalog only
-all,Theme,Faith,377,0.625,0,,0,,,,Catalog only
-all,Theme,Flowers & nature,256,0.73,0,,1,488.2,,,Catalog only
-all,Theme,Holidays,183,0.633,0,,1,411.5,,,Catalog only
-all,Theme,Luck & fortune,77,0.671,0,,0,,,,Catalog only
-all,Theme,Lunar & zodiac,1389,0.785,0,,1,13.3,,,Catalog only
-all,Theme,Mythology & gods,563,0.714,0,,2,7.3,,,Catalog only
-all,Theme,Other,7856,0.718,0,,55,29.2,,,Catalog only
-all,Theme,Patriotic & USA 250,6311,0.166,0,,7,175.8,,,Catalog only
-all,Theme,Pop culture & brands,1188,0.746,0,,8,255.2,,,Catalog only
-all,Theme,Skulls & horror,215,0.741,0,,1,17.5,,,Catalog only
-all,Theme,Space & celestial,974,0.638,0,,3,222.8,,,Catalog only
-all,Theme,Sports,216,0.491,0,,2,253.6,,,Catalog only
-all,Theme,Warriors,236,0.714,0,,1,90.3,,,Catalog only
-all,Theme,Wildlife,2511,0.741,0,,15,30.6,,,Catalog only
-all,Type,Colorized,2480,0.703,0,,14,55.3,,,Catalog only
-all,Type,Not colorized,18252,0.611,0,,80,30.9,,,Catalog only
-colorized,Base coin,Bar,128,0.639,0,,0,,,,Catalog only
+all,Sub-theme,USA 250 & founding,220,0.433,0,,4,13.6,,,Catalog only
+all,Sub-theme,Warriors & knights,218,0.626,0,,1,90.3,,,Catalog only
+all,Sub-theme,Western zodiac,144,0.533,0,,0,,,,Catalog only
+all,Sub-theme,Wolves & dogs,117,0.757,0,,0,,,,Catalog only
+all,Theme,Art & history,264,0.463,0,,2,138.8,,,Catalog only
+all,Theme,Dragons,494,0.856,0,,4,18.4,,,Catalog only
+all,Theme,Faith,377,0.604,0,,0,,,,Catalog only
+all,Theme,Flowers & nature,256,0.694,0,,1,488.2,,,Catalog only
+all,Theme,Holidays,183,0.63,0,,2,385.5,,,Catalog only
+all,Theme,Luck & fortune,77,0.635,0,,0,,,,Catalog only
+all,Theme,Lunar & zodiac,1388,0.783,0,,1,13.3,,,Catalog only
+all,Theme,Mythology & gods,563,0.713,0,,2,7.3,,,Catalog only
+all,Theme,Other,7867,0.696,0,,55,29.2,,,Catalog only
+all,Theme,Patriotic & USA 250,6311,0.159,0,,7,175.8,,,Catalog only
+all,Theme,Pop culture & brands,1188,0.74,0,,8,255.2,,,Catalog only
+all,Theme,Skulls & horror,216,0.735,0,,1,17.5,,,Catalog only
+all,Theme,Space & celestial,974,0.624,0,,3,222.8,,,Catalog only
+all,Theme,Sports,216,0.473,0,,2,253.6,,,Catalog only
+all,Theme,Warriors,236,0.708,0,,1,90.3,,,Catalog only
+all,Theme,Wildlife,2512,0.74,0,,15,30.6,,,Catalog only
+all,Type,Colorized,2483,0.708,0,,14,55.3,,,Catalog only
+all,Type,Not colorized,18261,0.586,0,,81,31.1,,,Catalog only
+colorized,Base coin,Bar,128,0.642,0,,0,,,,Catalog only
 colorized,Base coin,Britannia,5,0.6,0,,1,101.8,,,Catalog only
-colorized,Base coin,Half dollar,15,0.143,0,,0,,,,Catalog only
+colorized,Base coin,Half dollar,15,0.2,0,,0,,,,Catalog only
 colorized,Base coin,Kangaroo/Koala/Kookaburra,82,0.608,0,,0,,,,Catalog only
-colorized,Base coin,Libertad,91,0.898,0,,1,15.0,,,Catalog only
-colorized,Base coin,Maple Leaf,104,0.649,0,,4,81.4,,,Catalog only
-colorized,Base coin,"Other mint coins (Niue, Cook Is., Cameroon…)",1514,0.758,0,,6,18.3,,,Catalog only
-colorized,Base coin,Panda,13,0.545,0,,0,,,,Catalog only
-colorized,Base coin,Perth Lunar,119,0.896,0,,0,,,,Catalog only
-colorized,Base coin,Round/medal,271,0.383,0,,0,,,,Catalog only
-colorized,Base coin,Silver Eagle,138,0.486,0,,2,199.3,,,Catalog only
-colorized,Finish,Antiqued / high relief,207,0.835,0,,0,,,,Catalog only
+colorized,Base coin,Libertad,91,0.899,0,,1,15.0,,,Catalog only
+colorized,Base coin,Maple Leaf,104,0.657,0,,4,81.4,,,Catalog only
+colorized,Base coin,"Other mint coins (Niue, Cook Is., Cameroon…)",1514,0.759,0,,6,18.3,,,Catalog only
+colorized,Base coin,Panda,13,0.6,0,,0,,,,Catalog only
+colorized,Base coin,Perth Lunar,119,0.904,0,,0,,,,Catalog only
+colorized,Base coin,Round/medal,274,0.404,0,,0,,,,Catalog only
+colorized,Base coin,Silver Eagle,138,0.548,0,,2,199.3,,,Catalog only
+colorized,Finish,Antiqued / high relief,207,0.843,0,,0,,,,Catalog only
 colorized,Finish,Black proof / ruthenium,39,0.872,0,,1,19.0,,,Catalog only
 colorized,Finish,Diamond dust,12,0.833,0,,1,81.6,,,Catalog only
-colorized,Finish,Gem / crystal inlay,24,0.545,0,,1,7.3,,,Catalog only
+colorized,Finish,Gem / crystal inlay,24,0.565,0,,1,7.3,,,Catalog only
 colorized,Finish,Gilded / gold-plated,74,0.712,0,,0,,,,Catalog only
 colorized,Finish,Glow / special ink,24,0.773,0,,1,12.5,,,Catalog only
 colorized,Finish,Holographic / iridescent,3,0.667,0,,1,29.4,,,Catalog only
-colorized,Finish,Standard finish,2097,0.685,0,,9,101.8,,,Catalog only
-colorized,Mintage,"1,001–5,000",336,0.715,0,,4,65.6,,,Catalog only
-colorized,Mintage,250 or less,260,0.714,0,,2,16.2,,,Catalog only
-colorized,Mintage,"251–1,000",480,0.78,0,,7,81.2,,,Catalog only
-colorized,Mintage,"5,000+",126,0.763,0,,0,,,,Catalog only
-colorized,Premium,1.5–2.5× spot,601,0.806,0,,1,195.5,,,Catalog only
-colorized,Premium,2.5–4× spot,834,0.724,0,,3,101.8,,,Catalog only
-colorized,Premium,4×+ spot,739,0.59,0,,10,23.5,,,Catalog only
-colorized,Premium,Under 1.5× spot,108,0.744,0,,0,,,,Catalog only
-colorized,Price,$100–200,949,0.699,0,,8,24.2,,,Catalog only
-colorized,Price,$200–500,456,0.717,0,,5,81.2,,,Catalog only
-colorized,Price,$500+,86,0.77,0,,0,,,,Catalog only
-colorized,Price,$50–100,648,0.664,0,,1,195.5,,,Catalog only
-colorized,Price,Under $50,143,0.701,0,,0,,,,Catalog only
-colorized,Size,1 oz,1580,0.693,0,,13,29.4,,,Catalog only
-colorized,Size,1/2 oz,222,0.639,0,,0,,,,Catalog only
+colorized,Finish,Standard finish,2100,0.69,0,,9,101.8,,,Catalog only
+colorized,Mintage,"1,001–5,000",336,0.713,0,,4,65.6,,,Catalog only
+colorized,Mintage,250 or less,260,0.715,0,,2,16.2,,,Catalog only
+colorized,Mintage,"251–1,000",480,0.786,0,,7,81.2,,,Catalog only
+colorized,Mintage,"5,000+",126,0.768,0,,0,,,,Catalog only
+colorized,Premium,1.5–2.5× spot,593,0.79,0,,1,195.5,,,Catalog only
+colorized,Premium,2.5–4× spot,844,0.739,0,,3,101.8,,,Catalog only
+colorized,Premium,4×+ spot,742,0.593,0,,10,23.5,,,Catalog only
+colorized,Premium,Under 1.5× spot,106,0.805,0,,0,,,,Catalog only
+colorized,Price,$100–200,949,0.706,0,,8,24.2,,,Catalog only
+colorized,Price,$200–500,456,0.718,0,,5,81.2,,,Catalog only
+colorized,Price,$500+,86,0.775,0,,0,,,,Catalog only
+colorized,Price,$50–100,650,0.672,0,,1,195.5,,,Catalog only
+colorized,Price,Under $50,144,0.694,0,,0,,,,Catalog only
+colorized,Size,1 oz,1583,0.699,0,,13,29.4,,,Catalog only
+colorized,Size,1/2 oz,222,0.629,0,,0,,,,Catalog only
 colorized,Size,10 oz+,5,1.0,0,,0,,,,Catalog only
-colorized,Size,2–3 oz,344,0.84,0,,0,,,,Catalog only
-colorized,Size,5 oz,66,0.934,0,,0,,,,Catalog only
-colorized,Size,Half dollar,15,0.143,0,,0,,,,Catalog only
+colorized,Size,2–3 oz,344,0.845,0,,0,,,,Catalog only
+colorized,Size,5 oz,66,0.932,0,,0,,,,Catalog only
+colorized,Size,Half dollar,15,0.2,0,,0,,,,Catalog only
 colorized,Size,Kilo,11,1.0,0,,0,,,,Catalog only
-colorized,Size,Other,103,0.549,0,,1,569.3,,,Catalog only
-colorized,Size,Under 1/2 oz,134,0.62,0,,0,,,,Catalog only
-colorized,Store,apmex.com,149,0.062,0,,0,,,,Catalog only
+colorized,Size,Other,103,0.554,0,,1,569.3,,,Catalog only
+colorized,Size,Under 1/2 oz,134,0.622,0,,0,,,,Catalog only
+colorized,Store,apmex.com,149,0.073,0,,0,,,,Catalog only
 colorized,Store,boldpreciousmetals.com,50,0.459,0,,0,,,,Catalog only
-colorized,Store,bullionexchanges.com,16,0.0,0,,0,,,,Catalog only
-colorized,Store,bullionmart.ca,53,0.849,0,,0,,,,Catalog only
-colorized,Store,bullionsharks.com,47,0.0,0,,0,,,,Catalog only
+colorized,Store,bullionexchanges.com,16,,0,,0,,,,Catalog only
+colorized,Store,bullionmart.ca,53,,0,,0,,,,Catalog only
+colorized,Store,bullionsharks.com,47,0.75,0,,0,,,,Catalog only
 colorized,Store,cdncoin.com,20,0.4,0,,1,569.3,,,Catalog only
-colorized,Store,chards.co.uk,11,0.727,0,,0,,,,Catalog only
+colorized,Store,chards.co.uk,11,0.833,0,,0,,,,Catalog only
 colorized,Store,coinstv.net,244,0.58,0,,8,16.2,,,Catalog only
 colorized,Store,directcoins.com.au,87,0.575,0,,0,,,,Catalog only
 colorized,Store,downies.com,15,0.75,0,,0,,,,Catalog only
 colorized,Store,goldenstatemint.com,4,0.0,0,,0,,,,Catalog only
-colorized,Store,govmint.com,52,,0,,0,,,,Catalog only
+colorized,Store,govmint.com,52,1.0,0,,0,,,,Catalog only
 colorized,Store,grreserve.com,1044,0.859,0,,0,,,,Catalog only
 colorized,Store,herobullion.com,46,0.761,0,,0,,,,Catalog only
 colorized,Store,libertycoin.com,16,,0,,0,,,,Catalog only
@@ -207,75 +207,75 @@ colorized,Store,numiscollect.eu,3,0.667,0,,0,,,,Catalog only
 colorized,Store,perthmint.com,188,0.734,0,,0,,,,Catalog only
 colorized,Store,pinehurstcoins.com,39,0.0,0,,0,,,,Catalog only
 colorized,Store,royalmint.com,2,1.0,0,,0,,,,Catalog only
-colorized,Store,sdbullion.com,24,,0,,0,,,,Catalog only
+colorized,Store,sdbullion.com,27,0.714,0,,0,,,,Catalog only
 colorized,Store,texmetals.com,3,0.0,0,,0,,,,Catalog only
 colorized,Store,thecoinshop.com.au,1,0.0,0,,0,,,,Catalog only
 colorized,Sub-theme,Alien & sci-fi,17,0.667,0,,1,12.5,,,Catalog only
-colorized,Sub-theme,Anime & games,36,0.943,0,,0,,,,Catalog only
-colorized,Sub-theme,Art masterpieces,30,0.897,0,,2,138.8,,,Catalog only
-colorized,Sub-theme,Asian myth & samurai,62,0.847,0,,2,7.3,,,Catalog only
+colorized,Sub-theme,Anime & games,36,0.941,0,,0,,,,Catalog only
+colorized,Sub-theme,Art masterpieces,30,0.9,0,,2,138.8,,,Catalog only
+colorized,Sub-theme,Asian myth & samurai,62,0.839,0,,2,7.3,,,Catalog only
 colorized,Sub-theme,"Aztec, Maya & Inca",24,0.667,0,,0,,,,Catalog only
-colorized,Sub-theme,Bears,47,0.615,0,,0,,,,Catalog only
+colorized,Sub-theme,Bears,47,0.595,0,,0,,,,Catalog only
 colorized,Sub-theme,Big cats,97,0.698,0,,4,81.4,,,Catalog only
-colorized,Sub-theme,Birthdays & gifts,66,0.49,0,,0,,,,Catalog only
-colorized,Sub-theme,Brands & logos,19,0.789,0,,0,,,,Catalog only
-colorized,Sub-theme,"Cars, trains & machines",34,0.536,0,,0,,,,Catalog only
-colorized,Sub-theme,Christmas & holidays,78,0.672,0,,0,,,,Catalog only
+colorized,Sub-theme,Birthdays & gifts,66,0.489,0,,0,,,,Catalog only
+colorized,Sub-theme,Brands & logos,19,0.833,0,,0,,,,Catalog only
+colorized,Sub-theme,"Cars, trains & machines",34,0.519,0,,0,,,,Catalog only
+colorized,Sub-theme,Christmas & holidays,80,0.672,0,,0,,,,Catalog only
 colorized,Sub-theme,Day of the Dead,20,1.0,0,,1,17.5,,,Catalog only
 colorized,Sub-theme,"Deer, elk & bison",38,0.75,0,,0,,,,Catalog only
-colorized,Sub-theme,Dinosaurs,7,0.857,0,,0,,,,Catalog only
+colorized,Sub-theme,Dinosaurs,7,0.833,0,,0,,,,Catalog only
 colorized,Sub-theme,Disney & cartoons,50,0.867,0,,0,,,,Catalog only
 colorized,Sub-theme,Dragons,142,0.82,0,,3,7.3,,,Catalog only
-colorized,Sub-theme,Eagles & birds of prey,44,0.575,0,,0,,,,Catalog only
-colorized,Sub-theme,Egyptian,27,0.864,0,,0,,,,Catalog only
-colorized,Sub-theme,Faith & religion,82,0.518,0,,0,,,,Catalog only
+colorized,Sub-theme,Eagles & birds of prey,44,0.585,0,,0,,,,Catalog only
+colorized,Sub-theme,Egyptian,27,0.875,0,,0,,,,Catalog only
+colorized,Sub-theme,Faith & religion,82,0.509,0,,0,,,,Catalog only
 colorized,Sub-theme,Fantasy & magic,41,0.846,0,,0,,,,Catalog only
-colorized,Sub-theme,Flags & states,34,0.182,0,,0,,,,Catalog only
-colorized,Sub-theme,Flowers & plants,29,0.64,0,,0,,,,Catalog only
-colorized,Sub-theme,Greek & Roman myth,13,0.846,0,,0,,,,Catalog only
-colorized,Sub-theme,History & landmarks,117,0.651,0,,4,81.4,,,Catalog only
+colorized,Sub-theme,Flags & states,34,0.206,0,,0,,,,Catalog only
+colorized,Sub-theme,Flowers & plants,29,0.625,0,,0,,,,Catalog only
+colorized,Sub-theme,Greek & Roman myth,13,0.833,0,,0,,,,Catalog only
+colorized,Sub-theme,History & landmarks,117,0.658,0,,4,81.4,,,Catalog only
 colorized,Sub-theme,Horror & monsters,37,0.758,0,,0,,,,Catalog only
-colorized,Sub-theme,Horses,65,0.729,0,,2,7.3,,,Catalog only
-colorized,Sub-theme,Love & weddings,41,0.679,0,,0,,,,Catalog only
+colorized,Sub-theme,Horses,65,0.746,0,,2,7.3,,,Catalog only
+colorized,Sub-theme,Love & weddings,41,0.7,0,,0,,,,Catalog only
 colorized,Sub-theme,Luck & fortune,17,0.571,0,,0,,,,Catalog only
-colorized,Sub-theme,Lunar New Year,236,0.829,0,,0,,,,Catalog only
-colorized,Sub-theme,Marvel & DC,64,0.86,0,,0,,,,Catalog only
-colorized,Sub-theme,Military & veterans,33,0.696,0,,0,,,,Catalog only
+colorized,Sub-theme,Lunar New Year,236,0.836,0,,0,,,,Catalog only
+colorized,Sub-theme,Marvel & DC,64,0.875,0,,0,,,,Catalog only
+colorized,Sub-theme,Military & veterans,33,0.708,0,,0,,,,Catalog only
 colorized,Sub-theme,Money & crypto,22,0.636,0,,0,,,,Catalog only
-colorized,Sub-theme,"Moon, sun & stars",129,0.703,0,,2,152.0,,,Catalog only
-colorized,Sub-theme,Movies & TV,102,0.621,0,,0,,,,Catalog only
-colorized,Sub-theme,Music,18,0.647,0,,0,,,,Catalog only
+colorized,Sub-theme,"Moon, sun & stars",129,0.711,0,,2,152.0,,,Catalog only
+colorized,Sub-theme,Movies & TV,102,0.611,0,,0,,,,Catalog only
+colorized,Sub-theme,Music,18,0.6,0,,0,,,,Catalog only
 colorized,Sub-theme,Norse myth & vikings,9,1.0,0,,0,,,,Catalog only
-colorized,Sub-theme,Other,691,0.649,0,,0,,,,Catalog only
-colorized,Sub-theme,Other birds,77,0.635,0,,0,,,,Catalog only
+colorized,Sub-theme,Other,692,0.661,0,,0,,,,Catalog only
+colorized,Sub-theme,Other birds,77,0.648,0,,0,,,,Catalog only
 colorized,Sub-theme,Pirates & treasure,6,1.0,0,,0,,,,Catalog only
 colorized,Sub-theme,Presidents & politics,11,0.636,0,,0,,,,Catalog only
-colorized,Sub-theme,Reptiles & insects,87,0.861,0,,0,,,,Catalog only
-colorized,Sub-theme,Sea life,66,0.708,0,,0,,,,Catalog only
-colorized,Sub-theme,Seasons & landscapes,34,0.71,0,,0,,,,Catalog only
+colorized,Sub-theme,Reptiles & insects,87,0.859,0,,0,,,,Catalog only
+colorized,Sub-theme,Sea life,66,0.705,0,,0,,,,Catalog only
+colorized,Sub-theme,Seasons & landscapes,34,0.72,0,,0,,,,Catalog only
 colorized,Sub-theme,Skulls & reapers,18,0.824,0,,0,,,,Catalog only
-colorized,Sub-theme,Space & planets,58,0.745,0,,1,15.0,,,Catalog only
+colorized,Sub-theme,Space & planets,58,0.759,0,,1,15.0,,,Catalog only
 colorized,Sub-theme,Sports,44,0.667,0,,0,,,,Catalog only
-colorized,Sub-theme,Star Wars,40,0.909,0,,0,,,,Catalog only
+colorized,Sub-theme,Star Wars,40,0.914,0,,0,,,,Catalog only
 colorized,Sub-theme,Tarot & occult,36,0.758,0,,0,,,,Catalog only
-colorized,Sub-theme,USA 250 & founding,16,0.467,0,,0,,,,Catalog only
-colorized,Sub-theme,Warriors & knights,28,0.8,0,,0,,,,Catalog only
+colorized,Sub-theme,USA 250 & founding,16,0.5,0,,0,,,,Catalog only
+colorized,Sub-theme,Warriors & knights,28,0.808,0,,0,,,,Catalog only
 colorized,Sub-theme,Western zodiac,47,0.936,0,,0,,,,Catalog only
-colorized,Sub-theme,Wolves & dogs,27,0.867,0,,0,,,,Catalog only
-colorized,Theme,Art & history,41,0.816,0,,2,138.8,,,Catalog only
+colorized,Sub-theme,Wolves & dogs,27,0.857,0,,0,,,,Catalog only
+colorized,Theme,Art & history,41,0.821,0,,2,138.8,,,Catalog only
 colorized,Theme,Dragons,142,0.82,0,,3,7.3,,,Catalog only
-colorized,Theme,Faith,82,0.518,0,,0,,,,Catalog only
-colorized,Theme,Flowers & nature,54,0.74,0,,0,,,,Catalog only
-colorized,Theme,Holidays,78,0.625,0,,0,,,,Catalog only
+colorized,Theme,Faith,82,0.509,0,,0,,,,Catalog only
+colorized,Theme,Flowers & nature,54,0.729,0,,0,,,,Catalog only
+colorized,Theme,Holidays,78,0.619,0,,0,,,,Catalog only
 colorized,Theme,Luck & fortune,15,0.5,0,,0,,,,Catalog only
-colorized,Theme,Lunar & zodiac,288,0.851,0,,0,,,,Catalog only
-colorized,Theme,Mythology & gods,139,0.75,0,,2,7.3,,,Catalog only
-colorized,Theme,Other,961,0.673,0,,2,104.0,,,Catalog only
-colorized,Theme,Patriotic & USA 250,155,0.486,0,,2,199.3,,,Catalog only
+colorized,Theme,Lunar & zodiac,288,0.856,0,,0,,,,Catalog only
+colorized,Theme,Mythology & gods,139,0.759,0,,2,7.3,,,Catalog only
+colorized,Theme,Other,964,0.679,0,,2,104.0,,,Catalog only
+colorized,Theme,Patriotic & USA 250,155,0.507,0,,2,199.3,,,Catalog only
 colorized,Theme,Pop culture & brands,289,0.776,0,,0,,,,Catalog only
 colorized,Theme,Skulls & horror,88,0.798,0,,1,17.5,,,Catalog only
-colorized,Theme,Space & celestial,146,0.781,0,,2,118.9,,,Catalog only
+colorized,Theme,Space & celestial,146,0.786,0,,2,118.9,,,Catalog only
 colorized,Theme,Sports,43,0.696,0,,0,,,,Catalog only
-colorized,Theme,Warriors,40,0.917,0,,0,,,,Catalog only
-colorized,Theme,Wildlife,429,0.727,0,,6,50.1,,,Catalog only
-colorized,Type,Colorized,2480,0.703,0,,14,55.3,,,Catalog only
+colorized,Theme,Warriors,40,0.919,0,,0,,,,Catalog only
+colorized,Theme,Wildlife,429,0.728,0,,6,50.1,,,Catalog only
+colorized,Type,Colorized,2483,0.708,0,,14,55.3,,,Catalog only
