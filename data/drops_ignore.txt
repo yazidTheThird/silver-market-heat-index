@@ -1348,15 +1348,18 @@ https://www.chards.co.uk/1980-silver-five-roubles-russian/590
 https://www.chards.co.uk/1980-silver-ten-roubles-russian-reindeer-racing/573
 https://www.chards.co.uk/1981-gold-krugerrand-one-ounce-coin/1928
 https://www.chards.co.uk/1981-gold-sovereign-elizabeth-ii/8122
+https://www.chards.co.uk/1982-gold-krugerrand-one-ounce-coin/1944
 https://www.chards.co.uk/1982-gold-maple-quarter-ounce-coin/1373
 https://www.chards.co.uk/1982-gold-sovereign-elizabeth-ii-/8123
 https://www.chards.co.uk/1983-gold-krugerrand-one-ounce-coin/1927
 https://www.chards.co.uk/1983-gold-maple-quarter-ounce-coin/1374
 https://www.chards.co.uk/1983-gold-maple-tenth-ounce-coin/1424
 https://www.chards.co.uk/1983-royal-coat-of-arms-one-pound-unc-coin/1519
+https://www.chards.co.uk/1984-gold-krugerrand-one-ounce-coin/1945
 https://www.chards.co.uk/1984-gold-krugerrand-quarter-ounce-coin/1126
 https://www.chards.co.uk/1984-gold-maple-quarter-ounce-coin/1375
 https://www.chards.co.uk/1984-gold-maple-tenth-ounce-coin/1426
+https://www.chards.co.uk/1985-gold-krugerrand-one-ounce-coin/1947
 https://www.chards.co.uk/1985-gold-maple-quarter-ounce-coin/1371
 https://www.chards.co.uk/1985-gold-maple-tenth-ounce-coin/1420
 https://www.chards.co.uk/1986-gold-eagle-half-ounce-coin/1185
@@ -1380,11 +1383,13 @@ https://www.chards.co.uk/1988-silver-eagle-one-ounce-bullion-coin/699
 https://www.chards.co.uk/1988-silver-maple-one-ounce-bullion-coin/757
 https://www.chards.co.uk/1989-gold-eagle-quarter-ounce-coin/1197
 https://www.chards.co.uk/1989-gold-eagle-tenth-ounce-coin/1170
+https://www.chards.co.uk/1989-gold-krugerrand-one-ounce-coin/1949
 https://www.chards.co.uk/1989-gold-maple-half-ounce-coin/1392
 https://www.chards.co.uk/1989-gold-maple-quarter-ounce-coin/1384
 https://www.chards.co.uk/1989-gold-maple-tenth-ounce-coin/1433
 https://www.chards.co.uk/1989-silver-eagle-one-ounce-bullion-coin/700
 https://www.chards.co.uk/1989-silver-maple-one-ounce-bullion-coin/758
+https://www.chards.co.uk/1990-gold-1oz-krugerrand-coin-south-africa/1950
 https://www.chards.co.uk/1990-gold-eagle-one-ounce-coin/1204
 https://www.chards.co.uk/1990-gold-eagle-tenth-ounce-coin/1171
 https://www.chards.co.uk/1990-gold-maple-tenth-ounce-coin/1428
@@ -1462,6 +1467,7 @@ https://www.chards.co.uk/2000-gold-britannia-one-ounce-bullion-coin/1105
 https://www.chards.co.uk/2000-gold-eagle-tenth-ounce-coin/1192
 https://www.chards.co.uk/2000-gold-half-sovereign-elizabeth-ii-unc/872
 https://www.chards.co.uk/2000-gold-sovereign-elizabeth-ii-unc-london/312
+https://www.chards.co.uk/2000-half-ounce-gold-krugerrand-bullion-coin/1954
 https://www.chards.co.uk/2000-silver-britannia-one-ounce-bullion-coin/741
 https://www.chards.co.uk/2000-silver-eagle-one-ounce-bullion-coin/711
 https://www.chards.co.uk/2001-gold-eagle-quarter-ounce-coin/1202
@@ -1495,6 +1501,7 @@ https://www.chards.co.uk/2004-silver-eagle-one-ounce-bullion-coin/716
 https://www.chards.co.uk/2004-silver-maple-one-ounce-coin/1069
 https://www.chards.co.uk/2005-elizabeth-ii-half-sovereign-gold-bullion-coin/862
 https://www.chards.co.uk/2005-gold-eagle-tenth-ounce-coin/1187
+https://www.chards.co.uk/2005-gold-krugerrand-one-ounce-coin/1955
 https://www.chards.co.uk/2005-gold-sovereign-elizabeth-ii-sydney-mint-bullion-coin/1150
 https://www.chards.co.uk/2005-gold-sovereign-elizabeth-ii-unc/614
 https://www.chards.co.uk/2005-manx-cat-gold-tenth-ounce-coin/1469
@@ -1509,6 +1516,7 @@ https://www.chards.co.uk/2007-gold-britannia-one-ounce-bullion-coin/1111
 https://www.chards.co.uk/2007-gold-eagle-half-ounce-coin/1182
 https://www.chards.co.uk/2007-gold-eagle-tenth-ounce-coin/1188
 https://www.chards.co.uk/2007-gold-half-sovereign-elizabeth-ii-unc/858
+https://www.chards.co.uk/2007-gold-krugerrand-one-ounce-coin/1956
 https://www.chards.co.uk/2007-gold-maple-quarter-ounce-coin/1372
 https://www.chards.co.uk/2007-gold-sovereign-elizabeth-ii-unc/787
 https://www.chards.co.uk/2007-kangaroo-half-oz-gold-bullion-coin-perth-mint/1337
@@ -1519,6 +1527,7 @@ https://www.chards.co.uk/2008-gold-britannia-one-ounce-bullion-coin/1110
 https://www.chards.co.uk/2008-gold-eagle-half-ounce-coin/1181
 https://www.chards.co.uk/2008-gold-eagle-tenth-ounce-coin/1191
 https://www.chards.co.uk/2008-gold-half-sovereign-elizabeth-ii-unc/854
+https://www.chards.co.uk/2008-gold-krugerrand-one-ounce-coin/1957
 https://www.chards.co.uk/2008-gold-maple-half-ounce-coin/1394
 https://www.chards.co.uk/2008-gold-sovereign-elizabeth-ii-unc-london/313
 https://www.chards.co.uk/2008-silver-britannia-one-ounce-bullion-coin/737
@@ -1530,6 +1539,7 @@ https://www.chards.co.uk/2009-gold-angel-isle-of-man-1-ounce-bullion-coin/1473
 https://www.chards.co.uk/2009-gold-britannia-one-ounce-bullion-coin/1106
 https://www.chards.co.uk/2009-gold-half-sovereign-elizabeth-ii-unc/853
 https://www.chards.co.uk/2009-gold-kangaroo-nugget-quarter-ounce-coin/1317
+https://www.chards.co.uk/2009-gold-krugerrand-one-ounce-coin/1958
 https://www.chards.co.uk/2009-gold-maple-quarter-ounce-coin/1378
 https://www.chards.co.uk/2009-gold-panda-one-ounce-bullion-coin/1102
 https://www.chards.co.uk/2009-gold-panda-one-twentieth-ounce-bullion-chinese-coin/1138
@@ -1546,6 +1556,7 @@ https://www.chards.co.uk/2010-1-ounce-gold-isle-of-man-cat-bullion-coin/1476
 https://www.chards.co.uk/2010-gold-8-double-coin/1738
 https://www.chards.co.uk/2010-gold-isle-of-man-angel-one-ounce-coin/1474
 https://www.chards.co.uk/2010-gold-kangaroo-nugget-one-ounce-bullion-coin/1209
+https://www.chards.co.uk/2010-gold-krugerrand-one-ounce-coin/1959
 https://www.chards.co.uk/2010-gold-maple-quarter-ounce-coin/1381
 https://www.chards.co.uk/2010-gold-sovereign-elizabeth-ii-unc-london/314
 https://www.chards.co.uk/2010-silver-britannia-one-ounce-bullion-coin/1057
@@ -5079,6 +5090,7 @@ https://www.royalmint.com/collect/archive/2018/
 https://www.royalmint.com/collect/archive/2018/2017-silver-2oz-queens-beast-unicorn-of-scotland-bullion-coin-ms69/
 https://www.royalmint.com/collect/archive/2018/Armistice-2018-UK-2-pound-Brilliant-Uncirculated-Coin/
 https://www.royalmint.com/collect/archive/2018/Baby-Boy-Silver-Penny/
+https://www.royalmint.com/collect/archive/2018/Flopsy-Bunny-2018-UK-50p-Brilliant-Uncirculated-Coin/
 https://www.royalmint.com/collect/archive/2018/RAF-Centenary-Spitfire-2018-UK-2-Pound-Brilliant-Uncirculated-Coin/
 https://www.royalmint.com/collect/archive/2018/Sapphire-Coronation-2018-Celebration-Sovereign/
 https://www.royalmint.com/collect/archive/2018/american-eagle-2018-1oz-gold-coin/
@@ -5104,6 +5116,9 @@ https://www.royalmint.com/collect/archive/2018/britannia-2018-tenth-oz-gold-coin
 https://www.royalmint.com/collect/archive/2018/britannia-quarter-ounce-gold-bullion-coin-trial-of-the-pyx/
 https://www.royalmint.com/collect/archive/2018/canadian-maple-leaf-2018-1oz-gold-coin/
 https://www.royalmint.com/collect/archive/2018/canadian-maple-leaf-2018-1oz-gold-ten-coin-tube/
+https://www.royalmint.com/collect/archive/2018/four-generations-of-royalty-2018-UK-25-pound-gold-quarter-ounce-coin/
+https://www.royalmint.com/collect/archive/2018/four-generations-of-royalty-2018-UK-5-pound-brilliant-uncirculated-coin/
+https://www.royalmint.com/collect/archive/2018/four-generations-of-royalty-2018-UK-gold-five-ounce-coin/
 https://www.royalmint.com/collect/archive/2018/raf-centenary-vulcan-2018-uk-2-pound-brilliant-uncirculated-coin/
 https://www.royalmint.com/collect/archive/2018/s00042s--australian-nugget-2018-1-oz-silver-twenty-five-coin-tube-5e8e6ed7/
 https://www.royalmint.com/collect/archive/2018/scm1m18s--canadian-maple-leaf-2018-1-oz-silver-twenty-five-coin-tube-202433b0/
