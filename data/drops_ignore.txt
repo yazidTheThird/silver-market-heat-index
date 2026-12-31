@@ -1668,6 +1668,7 @@ https://www.chards.co.uk/2016-the-last-round-pound-one-pound-bu-coin/690
 https://www.chards.co.uk/2016-the-queens-90th-birthday-five-pounds-crown-bu-coin/657
 https://www.chards.co.uk/2016-the-queens-90th-birthday-twenty-pounds-bu-coin/659
 https://www.chards.co.uk/2017-12-sided-design-one-pound-bu-coin/1921
+https://www.chards.co.uk/2017-coin-yearbook/2079
 https://www.chards.co.uk/2017-gold-britannia-one-ounce-bullion-coin/883
 https://www.chards.co.uk/2017-gold-kangaroo-nugget-half-ounce-bullion-coin/782
 https://www.chards.co.uk/2017-gold-kangaroo-nugget-one-ounce-bullion-coin/783
@@ -5108,6 +5109,8 @@ https://www.royalmint.com/collect/archive/2018/Frankenstein-2018-UK-Brilliant-Un
 https://www.royalmint.com/collect/archive/2018/Game-of-Thrones-House-Stark-Brilliant-Uncirculated-Medal-Cover/
 https://www.royalmint.com/collect/archive/2018/Game-of-Thrones-House-Targaryen-Brilliant-Uncirculated-Medal-Cover/
 https://www.royalmint.com/collect/archive/2018/My-First-Coins-Baby-Journal-2018/
+https://www.royalmint.com/collect/archive/2018/RAF-Centenary-Badge-2018-UK-2-Pound-Brilliant-Uncirculated-Coin/
+https://www.royalmint.com/collect/archive/2018/RAF-Centenary-Sea-King-2018-UK-2-Brilliant-Uncirculated-Coin/
 https://www.royalmint.com/collect/archive/2018/RAF-Centenary-Spitfire-2018-UK-2-Pound-Brilliant-Uncirculated-Coin/
 https://www.royalmint.com/collect/archive/2018/Sapphire-Coronation-2018-Celebration-Sovereign/
 https://www.royalmint.com/collect/archive/2018/american-eagle-2018-1oz-gold-coin/
@@ -5148,6 +5151,13 @@ https://www.royalmint.com/collect/archive/2018/paddington-at-buckingham-palace-b
 https://www.royalmint.com/collect/archive/2018/paddington-at-the-station-brilliant-uncirculated-coin/
 https://www.royalmint.com/collect/archive/2018/peter-rabbit-2018-uk-50p-brilliant-uncirculated-coin/
 https://www.royalmint.com/collect/archive/2018/prince-george-birthday-brilliant-uncirculated-coin/
+https://www.royalmint.com/collect/archive/2018/prince-george-birthday-celebration-sovereign/
+https://www.royalmint.com/collect/archive/2018/queens-beasts-2018-griffin-10oz-silver-coin/
+https://www.royalmint.com/collect/archive/2018/queens-beasts-2018-griffin-1oz-platinum-coin/
+https://www.royalmint.com/collect/archive/2018/queens-beasts-2018-red-dragon-10oz-silver-coin/
+https://www.royalmint.com/collect/archive/2018/queens-beasts-2018-red-dragon-1oz-platinum-coin/
+https://www.royalmint.com/collect/archive/2018/queens-beasts-2018-unicorn-2oz-silver-coin/
+https://www.royalmint.com/collect/archive/2018/raf-centenary-lightning-II-2018-uk-2-pound-brilliant-uncirculated-coin/
 https://www.royalmint.com/collect/archive/2018/raf-centenary-vulcan-2018-uk-2-pound-brilliant-uncirculated-coin/
 https://www.royalmint.com/collect/archive/2018/s00042s--australian-nugget-2018-1-oz-silver-twenty-five-coin-tube-5e8e6ed7/
 https://www.royalmint.com/collect/archive/2018/scm1m18s--canadian-maple-leaf-2018-1-oz-silver-twenty-five-coin-tube-202433b0/
@@ -5156,6 +5166,10 @@ https://www.royalmint.com/collect/archive/2018/so18s--american-eagle-2018-1-oz-s
 https://www.royalmint.com/collect/archive/2018/south-african-krugerrand-2018-1oz-gold-coin/
 https://www.royalmint.com/collect/archive/2018/south-african-krugerrand-2018-1oz-gold-fifteen-coin-tube/
 https://www.royalmint.com/collect/archive/2018/sovereign-2018-gold-coin/
+https://www.royalmint.com/collect/archive/2019/christmas-minty-piggy-bank/
+https://www.royalmint.com/collect/archive/2019/d-double-decker-bus-2019-uk-10p-uncirculated-coin/
+https://www.royalmint.com/collect/archive/2019/e-english-breakfast-2019-uk-10p-uncirculated-coin/
+https://www.royalmint.com/collect/archive/2019/f-fish-and-chips-2019-uk-10p-uncirculated-coin/
 https://www.royalmint.com/collect/archive/2025-uk-coins/
 https://www.royalmint.com/collect/archive/2025-uk-coins/harry-potter-the-patronus-2025-fifty-pence-brilliant-uncirculated-coin/
 https://www.royalmint.com/collect/archive/2025-uk-coins/the-flying-car-2025-50p-brilliant-uncirculated-coin/
